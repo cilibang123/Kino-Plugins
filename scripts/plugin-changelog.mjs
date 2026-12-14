@@ -240,14 +240,14 @@ export function parseChangelog(markdown) {
 }
 
 /**
- * Extracts and sanitizes the release notes section matching `version` (returns `null` if absent).
+ * Extracts and sanitizes the release notes section matching `version` (returns `null` if absent or empty).
  */
 export function extractChangelogSection(markdown, version) {
   const target = String(version ?? "").trim().replace(/^v/, "");
   if (!target) return null;
   const { sections } = parseChangelog(markdown);
   const found = sections.find((sec) => sec.version === target);
-  return found ? found.notes : null;
+  return found && found.notes ? found.notes : null;
 }
 
 /**

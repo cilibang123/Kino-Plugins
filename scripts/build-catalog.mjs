@@ -15,6 +15,12 @@ import {
   validatePluginId,
   verifySignatureEd25519,
 } from "./pack-kplugin.mjs";
+import {
+  compareChangelogSemverAsc,
+  isPlaceholderReleaseNotes,
+  MAX_RELEASE_NOTES_CHARS,
+  sanitizeReleaseNotes,
+} from "./plugin-changelog.mjs";
 import crypto from "node:crypto";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -121,6 +127,28 @@ const RFC3339_RE =
   /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,9})?(?:Z|[+-]\d{2}:\d{2})$/;
 const SHA256_RE = /^[a-f0-9]{64}$/;
 const SLUG_RE = /^[a-z][a-z0-9_-]{0,63}$/;
+const STRIP_CONTROL_AND_BIDI_RE =
+  /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/g;
+
+function countCodePoints(str) {
+  let count = 0;
+  for (const _ of str) {
+    count += 1;
+  }
+  return count;
+}
+
+function sanitizeNotesUnbounded(raw) {
+  let text = String(raw);
+  if (text.startsWith("\uFEFF")) {
+    text = text.slice(1);
+  }
+  text = text.replace(/\r\n?/g, "\n");
+  text = text.replace(/\t/g, "  ");
+  text = text.replace(STRIP_CONTROL_AND_BIDI_RE, "");
+  text = text.replace(/\n{3,}/g, "\n\n");
+  return text.trim();
+}
 
 const FORBIDDEN_RAW_KEY_FLAGS = new Set([
   "--signing-key",
@@ -342,6 +370,19 @@ export function validatePluginEntry(entry, filename, { allowOfficial = false } =
     }
     seenVersions.add(v.version);
 
+    if (i > 0) {
+      const prevVersion = entry.versions[i - 1].version;
+      const cmp = compareChangelogSemverAsc(prevVersion, v.version);
+      if (cmp === 0) {
+        throw new Error(`${filename}: 存在重复 SemVer 优先级版本 "${prevVersion}" 与 "${v.version}"`);
+      }
+      if (cmp < 0) {
+        throw new Error(
+          `${filename}: versions 未按 SemVer 严格降序排列（"${prevVersion}" 出现在 "${v.version}" 之前）`,
+        );
+      }
+    }
+
     if (typeof v.prerelease !== "boolean") {
       throw new Error(`${ctx}.prerelease 必须是布尔值`);
     }
@@ -356,8 +397,26 @@ export function validatePluginEntry(entry, filename, { allowOfficial = false } =
     if (v.yanked !== null && (typeof v.yanked !== "string" || !v.yanked.trim() || v.yanked.length > 300)) {
       throw new Error(`${ctx}.yanked 必须是 null 或不超过 300 字的非空撤回原因`);
     }
-    if (typeof v.notes !== "string" || v.notes.length > 4000) {
-      throw new Error(`${ctx}.notes 必须是字符串（≤ 4000 字符）`);
+    if (typeof v.notes !== "string") {
+      throw new Error(`${ctx}.notes 必须是字符串（≤ ${MAX_RELEASE_NOTES_CHARS} 字符）`);
+    }
+    const cleanedUnbounded = sanitizeNotesUnbounded(v.notes);
+    const notesCharCount = countCodePoints(cleanedUnbounded);
+    if (notesCharCount > MAX_RELEASE_NOTES_CHARS) {
+      throw new Error(
+        `${ctx}.notes 清洗后长度为 ${notesCharCount} 个 Unicode 字符，超过上限 ${MAX_RELEASE_NOTES_CHARS} 字符`,
+      );
+    }
+    const cleanedNotes = sanitizeReleaseNotes(v.notes);
+    if (v.yanked === null) {
+      if (notesCharCount === 0) {
+        throw new Error(`${ctx}.notes 不能为空（非撤回版本必须提供 1..=${MAX_RELEASE_NOTES_CHARS} 字符的有效更新说明）`);
+      }
+      if (isPlaceholderReleaseNotes(cleanedNotes)) {
+        throw new Error(
+          `${ctx}.notes 不能使用占位词（如 TODO / TBD / N/A / ... / 无 / 待补充 / Official release）`,
+        );
+      }
     }
     if (v.runtime !== "wasm" && v.runtime !== "exec") {
       throw new Error(`${ctx}.runtime 必须是 "wasm" 或 "exec"`);
@@ -488,7 +547,7 @@ export function validatePluginEntry(entry, filename, { allowOfficial = false } =
       prerelease: v.prerelease,
       released_at: v.released_at,
       yanked: v.yanked,
-      notes: v.notes,
+      notes: cleanedNotes,
       runtime: v.runtime,
       ...(v.protocol !== undefined ? { protocol: v.protocol } : {}),
       ...(v.min_contract !== undefined ? { min_contract: v.min_contract } : {}),

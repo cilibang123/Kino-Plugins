@@ -50,30 +50,6 @@ function makeValidCommunityEntry(overrides = {}) {
     latest: "1.1.0",
     versions: [
       {
-        version: "1.0.0",
-        prerelease: false,
-        released_at: "2026-12-01T10:00:00Z",
-        yanked: "存在边界问题，请升级至 1.1.0",
-        notes: "首发版本",
-        runtime: "wasm",
-        min_contract: "^2.0",
-        capabilities: ["scheduled_task"],
-        permissions_summary: {
-          network: true,
-          operations: ["notify:send"],
-          paths: [],
-          callbacks: [],
-        },
-        artifacts: [
-          {
-            platform: "any",
-            url: "https://github.com/alice/kino-demo-task/releases/download/v1.0.0/alice-demo-task-1.0.0-any.kplugin",
-            sha256: "a".repeat(64),
-            size: 48120,
-          },
-        ],
-      },
-      {
         version: "1.2.0-beta.1",
         prerelease: true,
         released_at: "2026-12-08T10:00:00Z",
@@ -125,6 +101,30 @@ function makeValidCommunityEntry(overrides = {}) {
             url: "https://github.com/alice/kino-demo-task/releases/download/v1.1.0/alice-demo-task-1.1.0-any.kplugin",
             sha256: "d".repeat(64),
             size: 51200,
+          },
+        ],
+      },
+      {
+        version: "1.0.0",
+        prerelease: false,
+        released_at: "2026-12-01T10:00:00Z",
+        yanked: "存在边界问题，请升级至 1.1.0",
+        notes: "首发版本",
+        runtime: "wasm",
+        min_contract: "^2.0",
+        capabilities: ["scheduled_task"],
+        permissions_summary: {
+          network: true,
+          operations: ["notify:send"],
+          paths: [],
+          callbacks: [],
+        },
+        artifacts: [
+          {
+            platform: "any",
+            url: "https://github.com/alice/kino-demo-task/releases/download/v1.0.0/alice-demo-task-1.0.0-any.kplugin",
+            sha256: "a".repeat(64),
+            size: 48120,
           },
         ],
       },
@@ -279,7 +279,7 @@ describe("build-catalog.mjs", () => {
 
     // Non-HTTPS artifact URL rejected
     const httpEntry = makeValidCommunityEntry();
-    httpEntry.versions[2].artifacts[0].url = "http://example.com/releases/v1.1.0/a.kplugin";
+    httpEntry.versions[1].artifacts[0].url = "http://example.com/releases/v1.1.0/a.kplugin";
     assert.throws(
       () => validatePluginEntry(httpEntry, `${httpEntry.id}.json`),
       /必须使用 https:\/\//,
@@ -287,7 +287,7 @@ describe("build-catalog.mjs", () => {
 
     // Mutable /releases/latest/ URL rejected
     const latestUrlEntry = makeValidCommunityEntry();
-    latestUrlEntry.versions[2].artifacts[0].url =
+    latestUrlEntry.versions[1].artifacts[0].url =
       "https://github.com/alice/repo/releases/latest/download/a.kplugin";
     assert.throws(
       () => validatePluginEntry(latestUrlEntry, `${latestUrlEntry.id}.json`),
@@ -296,7 +296,7 @@ describe("build-catalog.mjs", () => {
 
     // Bad SHA-256 (uppercase / short) rejected
     const badShaEntry = makeValidCommunityEntry();
-    badShaEntry.versions[2].artifacts[0].sha256 = "A".repeat(64);
+    badShaEntry.versions[1].artifacts[0].sha256 = "A".repeat(64);
     assert.throws(
       () => validatePluginEntry(badShaEntry, `${badShaEntry.id}.json`),
       /64 位小写十六进制/,
@@ -304,7 +304,7 @@ describe("build-catalog.mjs", () => {
 
     // Oversized package > 50 MiB rejected
     const hugeEntry = makeValidCommunityEntry();
-    hugeEntry.versions[2].artifacts[0].size = MAX_PACKAGE_BYTES + 1;
+    hugeEntry.versions[1].artifacts[0].size = MAX_PACKAGE_BYTES + 1;
     assert.throws(
       () => validatePluginEntry(hugeEntry, `${hugeEntry.id}.json`),
       /50 MiB/,
@@ -319,7 +319,7 @@ describe("build-catalog.mjs", () => {
 
     // Duplicate SemVer rejected
     const dupVer = makeValidCommunityEntry();
-    dupVer.versions.push({ ...dupVer.versions[2] });
+    dupVer.versions.push({ ...dupVer.versions[1] });
     assert.throws(
       () => validatePluginEntry(dupVer, `${dupVer.id}.json`),
       /重复版本号/,
@@ -335,7 +335,7 @@ describe("build-catalog.mjs", () => {
 
     // Kebab-case capability rejected with snake_case hint
     const kebabCap = makeValidCommunityEntry();
-    kebabCap.versions[2].capabilities = ["segment-provider"];
+    kebabCap.versions[1].capabilities = ["segment-provider"];
     assert.throws(
       () => validatePluginEntry(kebabCap, `${kebabCap.id}.json`),
       /snake_case.*segment_provider/,
@@ -344,42 +344,42 @@ describe("build-catalog.mjs", () => {
     // WASM accepts wasm32-wasip2 and rejects linux-x86_64 & protocol;
     // exec accepts kprc (or omitted protocol) + linux-x86_64/linux-aarch64 and rejects oneshot / any / wasm32-wasip2
     const wasmTargetEntry = makeValidCommunityEntry();
-    wasmTargetEntry.versions[2].artifacts[0].platform = "wasm32-wasip2";
+    wasmTargetEntry.versions[1].artifacts[0].platform = "wasm32-wasip2";
     assert.equal(
       validatePluginEntry(wasmTargetEntry, `${wasmTargetEntry.id}.json`).versions[1].artifacts[0].platform,
       "wasm32-wasip2",
     );
 
     const execOmittedProtocol = makeValidCommunityEntry();
-    delete execOmittedProtocol.versions[1].protocol;
+    delete execOmittedProtocol.versions[0].protocol;
     assert.equal(
       validatePluginEntry(execOmittedProtocol, `${execOmittedProtocol.id}.json`).versions[0].runtime,
       "exec",
     );
 
     const badWasmPlatform = makeValidCommunityEntry();
-    badWasmPlatform.versions[2].artifacts[0].platform = "linux-x86_64";
+    badWasmPlatform.versions[1].artifacts[0].platform = "linux-x86_64";
     assert.throws(
       () => validatePluginEntry(badWasmPlatform, `${badWasmPlatform.id}.json`),
       /wasm 运行时插件仅允许/,
     );
 
     const badWasmProtocol = makeValidCommunityEntry();
-    badWasmProtocol.versions[2].protocol = "kprc";
+    badWasmProtocol.versions[1].protocol = "kprc";
     assert.throws(
       () => validatePluginEntry(badWasmProtocol, `${badWasmProtocol.id}.json`),
       /protocol 仅适用于 runtime = "exec"/,
     );
 
     const badExecOneshot = makeValidCommunityEntry();
-    badExecOneshot.versions[1].protocol = "oneshot";
+    badExecOneshot.versions[0].protocol = "oneshot";
     assert.throws(
       () => validatePluginEntry(badExecOneshot, `${badExecOneshot.id}.json`),
       /protocol 仅支持 "kprc"/,
     );
 
     const badExecAnyPlatform = makeValidCommunityEntry();
-    badExecAnyPlatform.versions[1].artifacts = [
+    badExecAnyPlatform.versions[0].artifacts = [
       {
         platform: "any",
         url: "https://github.com/alice/kino-demo-task/releases/download/v1.2.0-beta.1/alice-demo-task-1.2.0-beta.1-any.kplugin",
@@ -393,11 +393,58 @@ describe("build-catalog.mjs", () => {
     );
 
     const badExecWasmPlatform = makeValidCommunityEntry();
-    badExecWasmPlatform.versions[1].artifacts[0].platform = "wasm32-wasip2";
+    badExecWasmPlatform.versions[0].artifacts[0].platform = "wasm32-wasip2";
     assert.throws(
       () => validatePluginEntry(badExecWasmPlatform, `${badExecWasmPlatform.id}.json`),
       /exec 运行时插件仅允许 platform = "linux-x86_64" 或 "linux-aarch64"/,
     );
+  });
+
+  it("enforces release notes length/placeholder rules and strict descending SemVer version order", () => {
+    // Non-descending versions order rejected
+    const outOfOrder = makeValidCommunityEntry();
+    outOfOrder.versions = [outOfOrder.versions[2], outOfOrder.versions[1], outOfOrder.versions[0]];
+    assert.throws(
+      () => validatePluginEntry(outOfOrder, `${outOfOrder.id}.json`),
+      /未按 SemVer 严格降序排列/,
+    );
+
+    // Empty / control-only notes on non-yanked version rejected
+    for (const emptyNotes of ["", "   \n\t  ", "\uFEFF\u200E\x00"]) {
+      const e = makeValidCommunityEntry();
+      e.versions[1].notes = emptyNotes;
+      assert.throws(() => validatePluginEntry(e, `${e.id}.json`), /notes 不能为空/);
+    }
+
+    // Placeholder notes on non-yanked version rejected
+    for (const ph of [
+      "TODO",
+      "TBD",
+      "N/A",
+      "...",
+      "无",
+      "待补充",
+      "Official release plugins-v2.0.0",
+      "- TODO",
+    ]) {
+      const e = makeValidCommunityEntry();
+      e.versions[1].notes = ph;
+      assert.throws(() => validatePluginEntry(e, `${e.id}.json`), /不能使用占位词/);
+    }
+
+    // Oversized notes (> 4000 Unicode code points) rejected; 4000 Unicode code points accepted
+    const exact4000 = makeValidCommunityEntry();
+    exact4000.versions[1].notes = "🚀".repeat(4000);
+    assert.equal(validatePluginEntry(exact4000, `${exact4000.id}.json`).versions[1].notes.length, 8000);
+
+    const over4000 = makeValidCommunityEntry();
+    over4000.versions[1].notes = "文".repeat(4001);
+    assert.throws(() => validatePluginEntry(over4000, `${over4000.id}.json`), /超过上限 4000 字符/);
+
+    // Yanked version may have empty/placeholder notes, still bounded by 4000 chars
+    const yankedEmpty = makeValidCommunityEntry();
+    yankedEmpty.versions[2].notes = "";
+    assert.equal(validatePluginEntry(yankedEmpty, `${yankedEmpty.id}.json`).versions[2].notes, "");
   });
 
   it("signs index.json with ephemeral Ed25519 key pair and verifies index.json.sig", () => {
@@ -579,6 +626,10 @@ display-name = "原生同步任务"
 `,
         );
         writeFileSync(path.join(pluginDir, "bin", "plugin"), makeMinimalElf64(eMachine));
+        writeFileSync(
+          path.join(pluginDir, "CHANGELOG.md"),
+          "# Changelog\n\n## 0.2.0 (2026-12-10)\n- 支持双架构原生 KPRC 二进制与 Ed25519 验签\n",
+        );
 
         const outPath = path.join(dir, `example-rust-kprc-0.2.0-${arch}.kplugin`);
         const res = packKplugin({
@@ -757,6 +808,85 @@ display-name = "测试任务"
       assert.throws(() => parsePackCliArgs(["--private-key", "xxx"]), /禁止通过命令行参数传递私钥/);
     });
   });
+
+  it("enforces tiered CHANGELOG.md gate (--signing-key-file / --require-changelog vs local unsigned warn)", () => {
+    withTempDir((dir) => {
+      const pluginDir = path.join(dir, "changelog-gate-plugin");
+      mkdirSync(pluginDir, { recursive: true });
+      writeFileSync(
+        path.join(pluginDir, "kino-plugin.toml"),
+        `[plugin]
+id = "test-changelog-gate"
+name = "Changelog 门禁测试"
+version = "0.1.0"
+description = "测试分级更新日志校验"
+publisher = "Test"
+contract = "^2.0"
+runtime = "wasm"
+
+[permissions]
+network = false
+
+[provides.scheduled-task]
+key = "run"
+display-name = "测试任务"
+`,
+      );
+      writeFileSync(path.join(pluginDir, "plugin.wasm"), makeMinimalWasm());
+
+      const { privateKey } = crypto.generateKeyPairSync("ed25519");
+      const privPath = path.join(dir, "gate.pem");
+      writeFileSync(privPath, privateKey.export({ type: "pkcs8", format: "pem" }), { mode: 0o600 });
+      chmodSync(privPath, 0o600);
+
+      // 1. Local unsigned build without CHANGELOG.md emits [WARN] and succeeds
+      const warnings = [];
+      const unsignedOut = path.join(dir, "unsigned.kplugin");
+      const unsignedRes = packKplugin(
+        { pluginDir, out: unsignedOut },
+        { warn: (m) => warnings.push(m) },
+      );
+      assert.equal(unsignedRes.signed, false);
+      assert.equal(warnings.length, 1);
+      assert.match(warnings[0], /\[WARN\].*CHANGELOG\.md/);
+
+      // 2. --require-changelog without CHANGELOG.md fails hard
+      assert.throws(
+        () => packKplugin({ pluginDir, out: path.join(dir, "req.kplugin"), requireChangelog: true }),
+        /要求插件根目录存在合法 CHANGELOG\.md/,
+      );
+
+      // 3. --signing-key-file without CHANGELOG.md fails hard
+      assert.throws(
+        () => packKplugin({ pluginDir, out: path.join(dir, "sig.kplugin"), signingKeyFile: privPath }),
+        /要求插件根目录存在合法 CHANGELOG\.md/,
+      );
+
+      // 4. Present but invalid CHANGELOG.md fails hard even for unsigned local build
+      writeFileSync(path.join(pluginDir, "CHANGELOG.md"), "## 0.1.0 (2026-12-10)\nTODO\n");
+      assert.throws(
+        () => packKplugin({ pluginDir, out: path.join(dir, "bad-cl.kplugin") }),
+        /不能使用占位词/,
+      );
+
+      // 5. Valid CHANGELOG.md passes --require-changelog and embeds CHANGELOG.md into archive
+      writeFileSync(
+        path.join(pluginDir, "CHANGELOG.md"),
+        "# Changelog\n\n## 0.1.0 (2026-12-10)\n- 首发版本并启用更新日志门禁\n",
+      );
+      const strictOut = path.join(dir, "strict.kplugin");
+      const strictRes = packKplugin({ pluginDir, out: strictOut, requireChangelog: true });
+      assert.ok(strictRes.entries.includes("CHANGELOG.md"));
+
+      // 6. CLI flag parsing for --require-changelog
+      const parsedArgs = parsePackCliArgs(["--plugin-dir", pluginDir, "--require-changelog"]);
+      assert.equal(parsedArgs.requireChangelog, true);
+      assert.throws(
+        () => parsePackCliArgs(["--plugin-dir", pluginDir, "--require-changelog=true"]),
+        /--require-changelog 不接受参数值/,
+      );
+    });
+  });
 });
 
 describe("plugin icon asset validation", () => {
@@ -820,7 +950,7 @@ describe("plugin icon asset validation", () => {
 
   it("accepts Plan 106 coarse-grained host API scopes in permissions_summary.operations", () => {
     const entry = makeValidCommunityEntry();
-    entry.versions[2].permissions_summary.operations = [
+    entry.versions[1].permissions_summary.operations = [
       "library:read",
       "library:write",
       "subscriptions:read",
@@ -839,7 +969,7 @@ describe("plugin icon asset validation", () => {
 
     // 4 strictly narrower least-privilege operations remain allowed
     const narrow = makeValidCommunityEntry();
-    narrow.versions[2].permissions_summary.operations = [
+    narrow.versions[1].permissions_summary.operations = [
       "sources.pt.list",
       "p115.accounts.list",
       "p115.recyclebin.list",
@@ -864,7 +994,7 @@ describe("plugin icon asset validation", () => {
       "sources.pt.proxy",
     ]) {
       const bad = makeValidCommunityEntry();
-      bad.versions[2].permissions_summary.operations = [removedOp];
+      bad.versions[1].permissions_summary.operations = [removedOp];
       assert.throws(
         () => validatePluginEntry(bad, `${bad.id}.json`),
         /包含未知宿主操作/,

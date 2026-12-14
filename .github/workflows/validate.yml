@@ -70,8 +70,8 @@ jobs:
             ' "${changed}"
           fi
 
-      - name: Run unit tests (catalog, Ed25519 signature, packager)
-        run: node --test scripts/build-catalog.test.mjs
+      - name: Run unit tests (catalog, Ed25519 signature, packager, release ingester)
+        run: node --test scripts/*.test.mjs
 
       - name: Check Markdown documentation links and anchors
         run: node scripts/check-doc-links.mjs

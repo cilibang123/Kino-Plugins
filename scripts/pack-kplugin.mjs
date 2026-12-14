@@ -17,6 +17,7 @@ import {
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import zlib from "node:zlib";
+import { checkPluginDirChangelog } from "./plugin-changelog.mjs";
 
 export const MAX_PACKAGE_BYTES = 50 * 1024 * 1024;
 export const MAX_ARCHIVE_ENTRIES = 5_000;
@@ -639,7 +640,7 @@ function collectOptionalEntries(pluginDir) {
   return entries;
 }
 
-export function packKplugin(options) {
+export function packKplugin(options, { warn } = {}) {
   const pluginDir = path.resolve(options.pluginDir);
   if (!existsSync(pluginDir) || !statSync(pluginDir).isDirectory()) {
     throw new Error(`插件目录不存在或不是目录: ${pluginDir}`);
@@ -653,6 +654,14 @@ export function packKplugin(options) {
   }
   const manifestBytes = readFileSync(manifestPath);
   const manifest = parseManifestSummary(manifestBytes);
+
+  const warnFn = options.warn ?? warn;
+  checkPluginDirChangelog({
+    pluginDir,
+    pluginVersion: manifest.version,
+    requireChangelog: Boolean(options.signingKeyFile || options.requireChangelog),
+    ...(warnFn ? { warn: warnFn } : {}),
+  });
 
   let artifactEntry;
   if (manifest.runtime === "wasm") {
@@ -734,6 +743,7 @@ export function parseCliArgs(argv) {
     manifestPath: null,
     wasmPath: null,
     binPath: null,
+    requireChangelog: false,
     json: false,
   };
 
@@ -772,6 +782,10 @@ export function parseCliArgs(argv) {
       case "--bin-path":
         opts.binPath = nextValue();
         break;
+      case "--require-changelog":
+        if (eqIdx !== -1) throw new Error("--require-changelog 不接受参数值");
+        opts.requireChangelog = true;
+        break;
       case "--json":
         if (eqIdx !== -1) throw new Error("--json 不接受参数值");
         opts.json = true;
@@ -779,7 +793,7 @@ export function parseCliArgs(argv) {
       case "--help":
       case "-h":
         console.log(
-          "用法: node scripts/pack-kplugin.mjs --plugin-dir <DIR> [--out <FILE.kplugin>] [--wasm-path <WASM>] [--bin-path <BIN>] [--manifest-path <TOML>] [--signing-key-file <PEM>] [--json]",
+          "用法: node scripts/pack-kplugin.mjs --plugin-dir <DIR> [--out <FILE.kplugin>] [--wasm-path <WASM>] [--bin-path <BIN>] [--manifest-path <TOML>] [--signing-key-file <PEM>] [--require-changelog] [--json]",
         );
         process.exit(0);
         break;

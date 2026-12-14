@@ -45,8 +45,11 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Run catalog & packager unit tests
-        run: node --test scripts/build-catalog.test.mjs
+      - name: Run catalog, packager & release ingester unit tests
+        run: node --test scripts/*.test.mjs
+
+      - name: Verify catalog integrity
+        run: node scripts/build-catalog.mjs --allow-official --check
 
       - name: Verify documentation links
         run: node scripts/check-doc-links.mjs
@@ -118,11 +121,14 @@ jobs:
             echo "正在校验官方插件包: ${name}"
             node --input-type=module -e '
               import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+              import path from "node:path";
               import { inspectKpluginArchive, parseManifestSummary } from "./scripts/pack-kplugin.mjs";
+              import { extractPackageReleaseNotes } from "./scripts/plugin-changelog.mjs";
               const entries = inspectKpluginArchive(readFileSync(process.argv[1]));
               const manifestRaw = entries.get("kino-plugin.toml");
               if (!manifestRaw) throw new Error("缺少 kino-plugin.toml");
               const m = parseManifestSummary(manifestRaw);
+              extractPackageReleaseNotes(entries, m.version, path.basename(process.argv[1]), true);
               if (m.runtime === "exec") {
                 const bin = entries.get("bin/plugin");
                 if (!bin) throw new Error("exec 包缺少 bin/plugin");
@@ -130,7 +136,7 @@ jobs:
                 writeFileSync(`${process.argv[2]}/plugin`, bin);
                 writeFileSync(`${process.argv[2]}/arch`, m.arch ?? "");
               }
-              console.log(`  manifest ok: id=${m.id} version=${m.version} runtime=${m.runtime} platform=${m.platform}`);
+              console.log(`  manifest & changelog ok: id=${m.id} version=${m.version} runtime=${m.runtime} platform=${m.platform}`);
             ' "${pkg}" "${RUNNER_TEMP}/unpacked/${name}"
 
             bin_file="${RUNNER_TEMP}/unpacked/${name}/plugin"
@@ -186,37 +192,36 @@ jobs:
           printf '%s\n' "${SIGNING_KEY_PEM}" > "${key_file}"
           chmod 600 "${key_file}"
 
-          mkdir -p "${RUNNER_TEMP}/signed-dist"
+          mkdir -p "${RUNNER_TEMP}/signed-dist" "${RUNNER_TEMP}/repack"
           for pkg in "${ARTIFACTS_DIR}"/*.kplugin; do
             name="$(basename "${pkg}")"
+            repack_dir="${RUNNER_TEMP}/repack/${name%.kplugin}"
             out_pkg="${RUNNER_TEMP}/signed-dist/${name}"
+            rm -rf "${repack_dir}"
+            mkdir -p "${repack_dir}"
             node --input-type=module -e '
-              import { readFileSync, writeFileSync } from "node:fs";
-              import {
-                buildPkzip2,
-                computeSha256Sums,
-                inspectKpluginArchive,
-                readCheckedSigningKeyPem,
-                signBytesEd25519,
-              } from "./scripts/pack-kplugin.mjs";
+              import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+              import path from "node:path";
+              import { inspectKpluginArchive } from "./scripts/pack-kplugin.mjs";
 
-              const srcEntriesMap = inspectKpluginArchive(readFileSync(process.argv[1]));
-              const contentEntries = [];
-              for (const [p, data] of srcEntriesMap.entries()) {
-                if (p === "SHA256SUMS" || p === "SIGNATURE") continue;
-                contentEntries.push({ path: p, data });
+              const entries = inspectKpluginArchive(readFileSync(process.argv[1]));
+              const root = path.resolve(process.argv[2]);
+              for (const [relPath, data] of entries.entries()) {
+                if (relPath === "SHA256SUMS" || relPath === "SIGNATURE") continue;
+                const dest = path.resolve(root, relPath);
+                if (!dest.startsWith(`${root}${path.sep}`)) {
+                  throw new Error(`非法归档路径越界: ${relPath}`);
+                }
+                mkdirSync(path.dirname(dest), { recursive: true });
+                writeFileSync(dest, data);
               }
-              const sha256Sums = computeSha256Sums(contentEntries);
-              const pem = readCheckedSigningKeyPem(process.argv[3]);
-              const signed = signBytesEd25519(sha256Sums, pem);
-              const archive = buildPkzip2([
-                ...contentEntries,
-                { path: "SHA256SUMS", data: sha256Sums },
-                { path: "SIGNATURE", data: signed.signatureJson },
-              ]);
-              writeFileSync(process.argv[2], archive);
-              console.log(`已签发 ${process.argv[2]} (key_id=${signed.keyId}, size=${archive.length})`);
-            ' "${pkg}" "${out_pkg}" "${key_file}"
+            ' "${pkg}" "${repack_dir}"
+            node scripts/pack-kplugin.mjs \
+              --plugin-dir "${repack_dir}" \
+              --signing-key-file "${key_file}" \
+              --require-changelog \
+              --out "${out_pkg}"
+            rm -rf "${repack_dir}"
           done
 
           (cd "${RUNNER_TEMP}/signed-dist" && sha256sum *.kplugin > SHA256SUMS)
@@ -264,18 +269,6 @@ jobs:
           name: signed-official-kplugins
           path: dist
 
-      - name: Publish public GitHub Release
-        if: needs.verify-and-sign.outputs.dry_run != 'true'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ needs.verify-and-sign.outputs.release_tag }}
-          name: Ying Official Plugins ${{ needs.verify-and-sign.outputs.release_tag }}
-          generate_release_notes: true
-          make_latest: true
-          files: |
-            dist/*.kplugin
-            dist/SHA256SUMS
-
       - name: Detect optional deploy key
         id: deploy_key_check
         if: needs.verify-and-sign.outputs.dry_run != 'true'
@@ -302,7 +295,7 @@ jobs:
           mkdir -p ~/.ssh
           ssh-keyscan github.com >> ~/.ssh/known_hosts
 
-      - name: Update plugins/*.json and sign index.json + index.json.sig
+      - name: Ingest releases into plugins/*.json, generate release notes, and sign index.json
         shell: bash
         env:
           RELEASE_TAG: ${{ needs.verify-and-sign.outputs.release_tag }}
@@ -322,93 +315,71 @@ jobs:
             git switch main
           fi
 
-          # 将 dist/*.kplugin 的最新 Release URL、SHA-256 与字节大小同步写入 plugins/<id>.json
+          # 按 (plugin_id, version) 分组调用 scripts/ingest-release.mjs：
+          # 强制执行不可变 SemVer 门禁、真实 permissions_summary/capabilities 提取与 CHANGELOG 校验，
+          # 并通过 --release-notes-out 汇总真实 GitHub Release 正文。
+          mkdir -p "${RUNNER_TEMP}/release-notes"
           node --input-type=module -e '
-            import crypto from "node:crypto";
-            import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+            import { execFileSync } from "node:child_process";
+            import { readdirSync, readFileSync, writeFileSync } from "node:fs";
             import path from "node:path";
-            import { inspectKpluginArchive, parseManifestSummary } from "./scripts/pack-kplugin.mjs";
+            import { inspectKpluginArchive } from "./scripts/pack-kplugin.mjs";
+            import { parseManifestForIngest } from "./scripts/ingest-release.mjs";
 
             const releaseTag = process.env.RELEASE_TAG;
             const repoSlug = process.env.REPO_SLUG;
+            const runnerTemp = process.env.RUNNER_TEMP;
             const releaseBase = `https://github.com/${repoSlug}/releases/download/${releaseTag}`;
             const nowIso = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
             const distFiles = readdirSync("dist").filter((f) => f.endsWith(".kplugin")).sort();
+            if (distFiles.length === 0) {
+              throw new Error("dist 目录中未找到任何 .kplugin 文件");
+            }
 
             const grouped = new Map();
             for (const file of distFiles) {
-              const bytes = readFileSync(path.join("dist", file));
-              const entries = inspectKpluginArchive(bytes);
-              const manifest = parseManifestSummary(entries.get("kino-plugin.toml"));
-              const sha256 = crypto.createHash("sha256").update(bytes).digest("hex");
+              const pkgPath = path.join("dist", file);
+              const entries = inspectKpluginArchive(readFileSync(pkgPath));
+              const manifestRaw = entries.get("kino-plugin.toml");
+              if (!manifestRaw) throw new Error(`${file} 缺少 kino-plugin.toml`);
+              const manifest = parseManifestForIngest(manifestRaw);
               const key = `${manifest.id}@${manifest.version}`;
               if (!grouped.has(key)) {
-                grouped.set(key, { manifest, artifacts: [] });
+                grouped.set(key, { id: manifest.id, version: manifest.version, files: [] });
               }
-              grouped.get(key).artifacts.push({
-                platform: manifest.platform,
-                url: `${releaseBase}/${file}`,
-                sha256,
-                size: bytes.length,
-              });
+              grouped.get(key).files.push({ pkgPath, url: `${releaseBase}/${file}` });
             }
 
-            function inferCategory(caps) {
-              if (caps.includes("notify_channel")) return "notify";
-              if (caps.includes("subtitle_provider")) return "subtitle";
-              if (caps.includes("segment_provider")) return "media";
-              if (caps.includes("resource_source")) return "resource";
-              if (caps.includes("scheduled_task")) return "automation";
-              return "tools";
+            const sections = [];
+            for (const key of [...grouped.keys()].sort()) {
+              const group = grouped.get(key);
+              const notesPath = path.join(runnerTemp, "release-notes", `${group.id}-${group.version}.md`);
+              const args = ["scripts/ingest-release.mjs"];
+              for (const item of group.files) {
+                args.push("--artifact", `${item.pkgPath}=${item.url}`);
+              }
+              args.push(
+                "--plugins-dir",
+                "plugins",
+                "--release-notes-out",
+                notesPath,
+                "--released-at",
+                nowIso,
+                "--repository",
+                `https://github.com/${repoSlug}`,
+                "--origin",
+                "official",
+                "--json",
+              );
+              const stdout = execFileSync(process.execPath, args, { encoding: "utf8" });
+              const result = JSON.parse(stdout);
+              const body = readFileSync(notesPath, "utf8").trim();
+              sections.push(`## ${result.name} (\`${result.id}\` v${result.version})\n\n${body}`);
+              console.log(`ingested ${result.id}@${result.version} (${result.action}): ${result.artifacts.map((a) => a.platform).join(", ")}`);
             }
 
-            for (const { manifest, artifacts } of grouped.values()) {
-              const caps = manifest.provides.map((s) => s.replace(/^provides\./, "").replaceAll("-", "_"));
-              const entryPath = path.join("plugins", `${manifest.id}.json`);
-              const existing = existsSync(entryPath)
-                ? JSON.parse(readFileSync(entryPath, "utf8"))
-                : {
-                    id: manifest.id,
-                    name: manifest.name,
-                    summary: manifest.description.slice(0, 160),
-                    description: manifest.description,
-                    category: inferCategory(caps),
-                    author: "Ying Official",
-                    homepage: `https://github.com/${repoSlug}`,
-                    source: null,
-                    license: "Proprietary",
-                    origin: "official",
-                    latest: manifest.version,
-                    versions: [],
-                  };
-              const isPre = manifest.version.includes("-");
-              const prev = existing.versions.find((v) => v.version === manifest.version);
-              const nextVer = {
-                version: manifest.version,
-                prerelease: isPre,
-                released_at: prev?.released_at ?? nowIso,
-                yanked: null,
-                notes: prev?.notes ?? `Official release ${releaseTag}`,
-                runtime: manifest.runtime,
-                ...(manifest.protocol ? { protocol: manifest.protocol } : {}),
-                capabilities: prev?.capabilities ?? caps,
-                permissions_summary: prev?.permissions_summary ?? {
-                  network: false,
-                  operations: [],
-                  paths: [],
-                  callbacks: [],
-                },
-                artifacts,
-              };
-              existing.versions = [
-                ...existing.versions.filter((v) => v.version !== manifest.version),
-                nextVer,
-              ];
-              if (!isPre) {
-                existing.latest = manifest.version;
-              }
-              writeFileSync(entryPath, `${JSON.stringify(existing, null, 2)}\n`);
-            }
+            const releaseBody = `# Ying Official Plugins ${releaseTag}\n\n${sections.join("\n\n")}\n`;
+            writeFileSync(path.join(runnerTemp, "release-notes.md"), releaseBody, "utf8");
           '
 
           key_file="${RUNNER_TEMP}/kino-official-ed25519.pem"
@@ -421,10 +392,29 @@ jobs:
           node scripts/build-catalog.mjs --allow-official --check
 
           if [[ "${DRY_RUN}" == "true" ]]; then
-            echo "dry_run=true：已完成官方索引构建与签名演练，跳过 git push。"
+            echo "dry_run=true：已完成官方索引构建、不可变门禁校验与签名演练，跳过发布与 git push。"
             exit 0
           fi
 
+      - name: Publish public GitHub Release
+        if: needs.verify-and-sign.outputs.dry_run != 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ needs.verify-and-sign.outputs.release_tag }}
+          name: Ying Official Plugins ${{ needs.verify-and-sign.outputs.release_tag }}
+          body_path: ${{ runner.temp }}/release-notes.md
+          make_latest: true
+          files: |
+            dist/*.kplugin
+            dist/SHA256SUMS
+
+      - name: Commit and push updated catalog to main
+        if: needs.verify-and-sign.outputs.dry_run != 'true'
+        shell: bash
+        env:
+          RELEASE_TAG: ${{ needs.verify-and-sign.outputs.release_tag }}
+        run: |
+          set -euo pipefail
           git config user.name "kino-release[bot]"
           git config user.email "kino-release[bot]@users.noreply.github.com"
           git add plugins index.json index.json.sig

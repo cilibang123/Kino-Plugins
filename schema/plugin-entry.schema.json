@@ -276,6 +276,7 @@
         },
         "notes": {
           "type": "string",
+          "description": "Sanitized release notes extracted from CHANGELOG.md (1..=4000 Unicode characters for non-yanked versions; placeholders forbidden).",
           "maxLength": 4000
         },
         "runtime": {
@@ -343,6 +344,21 @@
                     "platform": { "enum": ["linux-x86_64", "linux-aarch64"] }
                   }
                 }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": { "yanked": { "type": "null" } },
+            "required": ["yanked"]
+          },
+          "then": {
+            "properties": {
+              "notes": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
               }
             }
           }

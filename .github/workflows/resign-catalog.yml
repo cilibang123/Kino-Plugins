@@ -1,0 +1,133 @@
+name: Re-sign catalog index
+
+# 纯目录元数据更新后的云端一键重签流水线（不重打 .kplugin 包、不新建 GitHub Release）：
+# 1. 适用场景：修改 plugins/*.json 中的简介/展示文案、图标、分类等元数据后，在 Actions 页面手动触发。
+# 2. 前置约定：复用受保护环境 `official-release`（仅限 main 分支）中的 `KINO_OFFICIAL_SIGNING_KEY_PEM`
+#    与可选 `KINO_PLUGINS_DEPLOY_KEY`（未配置时回退使用 GITHUB_TOKEN）。
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "仅演练构建、签名与校验，不提交也不推回 main"
+        required: false
+        default: false
+        type: boolean
+      commit_message:
+        description: "可选提交信息（留空使用默认信息）"
+        required: false
+        default: "chore(catalog): rebuild and re-sign index.json"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ying-plugins-resign-catalog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  resign:
+    name: Rebuild and Ed25519-sign index.json
+    runs-on: ubuntu-latest
+    environment: official-release
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository with full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run unit tests and check documentation links
+        run: |
+          node --test scripts/*.test.mjs
+          node scripts/check-doc-links.mjs
+
+      - name: Detect optional deploy key
+        id: deploy_key_check
+        if: inputs.dry_run != true
+        shell: bash
+        env:
+          DEPLOY_KEY: ${{ secrets.KINO_PLUGINS_DEPLOY_KEY }}
+        run: |
+          set +x
+          if [[ -n "${DEPLOY_KEY:-}" ]]; then
+            echo "has_deploy_key=true" >> "${GITHUB_OUTPUT}"
+          else
+            echo "has_deploy_key=false" >> "${GITHUB_OUTPUT}"
+          fi
+
+      - name: Load optional deploy key for pushing back to main
+        if: inputs.dry_run != true && steps.deploy_key_check.outputs.has_deploy_key == 'true'
+        uses: webfactory/ssh-agent@v0.9.1
+        with:
+          ssh-private-key: ${{ secrets.KINO_PLUGINS_DEPLOY_KEY }}
+
+      - name: Trust GitHub SSH host when using deploy key
+        if: inputs.dry_run != true && steps.deploy_key_check.outputs.has_deploy_key == 'true'
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan github.com >> ~/.ssh/known_hosts
+
+      - name: Rebuild and sign index.json with official Ed25519 key
+        shell: bash
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          SIGNING_KEY_PEM: ${{ secrets.KINO_OFFICIAL_SIGNING_KEY_PEM }}
+          HAS_DEPLOY_KEY: ${{ steps.deploy_key_check.outputs.has_deploy_key }}
+          REPO_SLUG: ${{ github.repository }}
+        run: |
+          set +x
+          set -euo pipefail
+
+          if [[ -z "${SIGNING_KEY_PEM:-}" ]]; then
+            echo "错误：未在 official-release 环境中配置 Secret KINO_OFFICIAL_SIGNING_KEY_PEM" >&2
+            exit 1
+          fi
+
+          if [[ "${DRY_RUN}" != "true" ]]; then
+            if [[ "${HAS_DEPLOY_KEY}" == "true" ]]; then
+              git remote set-url origin "git@github.com:${REPO_SLUG}.git"
+            fi
+            git fetch origin main
+            git switch main
+          fi
+
+          key_file="${RUNNER_TEMP}/kino-official-ed25519.pem"
+          trap 'rm -f "${key_file}"' EXIT
+          umask 077
+          printf '%s\n' "${SIGNING_KEY_PEM}" > "${key_file}"
+          chmod 600 "${key_file}"
+
+          node scripts/build-catalog.mjs --allow-official --signing-key-file "${key_file}"
+          node scripts/build-catalog.mjs --allow-official --check
+
+      - name: Cleanup temporary signing key
+        if: always()
+        shell: bash
+        run: rm -f "${RUNNER_TEMP}/kino-official-ed25519.pem"
+
+      - name: Commit and push signed index.json to main
+        if: inputs.dry_run != true
+        shell: bash
+        env:
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+        run: |
+          set -euo pipefail
+          msg="${COMMIT_MESSAGE:-chore(catalog): rebuild and re-sign index.json}"
+          git config user.name "kino-release[bot]"
+          git config user.email "kino-release[bot]@users.noreply.github.com"
+          git add index.json index.json.sig
+          if ! git diff --cached --quiet; then
+            git commit -m "${msg}"
+            git push origin main
+          else
+            echo "index.json 与 index.json.sig 无变动，跳过提交。"
+          fi

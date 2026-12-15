@@ -1,8 +1,8 @@
 {
   "id": "kino-r",
   "name": "R 渠道源",
-  "summary": "接入 R 四模式网盘资源检索、积分防重安全解锁与每日自动签到",
-  "description": "接入 R 四模式网盘资源检索、积分防重安全解锁与每日自动签到",
+  "summary": "接入 R 渠道多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
+  "description": "接入 R 渠道多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
   "category": "resource",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

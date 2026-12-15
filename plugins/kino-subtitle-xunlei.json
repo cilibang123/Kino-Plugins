@@ -1,8 +1,8 @@
 {
   "id": "kino-subtitle-xunlei",
   "name": "迅雷字幕源",
-  "summary": "通过迅雷字幕接口在线搜索并下载影视外挂字幕",
-  "description": "通过迅雷字幕接口在线搜索并下载影视外挂字幕",
+  "summary": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
+  "description": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
   "category": "subtitle",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

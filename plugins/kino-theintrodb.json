@@ -1,8 +1,8 @@
 {
   "id": "kino-theintrodb",
   "name": "TheIntroDB 片头片尾",
-  "summary": "通过 TheIntroDB 查询影视片头、回顾、片尾与预告时间点",
-  "description": "通过 TheIntroDB 查询影视片头、回顾、片尾与预告时间点",
+  "summary": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
+  "description": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
   "category": "media",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

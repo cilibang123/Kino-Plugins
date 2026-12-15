@@ -1,7 +1,7 @@
 {
   "id": "kino-tg-collector",
   "name": "Telegram 频道资源采集",
-  "summary": "采集 Telegram 公开与私有频道中的 115 分享、磁力与 ed2k 资源，支持 HTTP/SOCKS5 代理自动桥接与 115 离线直投",
+  "summary": "采集 Telegram 公开与私有频道里的 115 分享、磁力与电驴链接，支持代理接入与离线直投。",
   "description": "采集 Telegram 公开与私有频道中的 115 分享、磁力与 ed2k 资源，支持 HTTP/SOCKS5 代理自动桥接与 115 离线直投",
   "category": "resource",
   "author": "Ying",

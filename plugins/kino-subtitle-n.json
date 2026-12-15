@@ -1,8 +1,8 @@
 {
   "id": "kino-subtitle-n",
   "name": "Fn 字幕源",
-  "summary": "通过在线字幕接口搜索并下载影视外挂字幕",
-  "description": "通过在线字幕接口搜索并下载影视外挂字幕",
+  "summary": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
+  "description": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
   "category": "subtitle",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

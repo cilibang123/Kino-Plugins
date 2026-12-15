@@ -1,8 +1,8 @@
 {
   "id": "bark",
   "name": "Bark 通知",
-  "summary": "把 Ying 通知通过 Bark 推送到 Apple 设备",
-  "description": "把 Ying 通知通过 Bark 推送到 Apple 设备",
+  "summary": "通过 Bark 将入库、追更、下载与系统通知即时推送到 iPhone、iPad 或 Mac 等苹果设备。",
+  "description": "通过 Bark 将入库、追更、下载与系统通知即时推送到 iPhone、iPad 或 Mac 等苹果设备。",
   "category": "notify",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

@@ -1,7 +1,7 @@
 {
   "id": "kino-pt-checkin",
   "name": "PT 站点签到",
-  "summary": "通过主程序受控代理对已勾选 PT 站点执行每日签到与保活，支持通用 NexusPHP 与 M-Team",
+  "summary": "对已勾选的 PT 站点每日自动签到与保活，兼容常见 NexusPHP 与 M-Team 站点。",
   "description": "通过主程序受控代理对已勾选 PT 站点执行每日签到与保活，支持通用 NexusPHP 与 M-Team",
   "category": "automation",
   "author": "Ying",

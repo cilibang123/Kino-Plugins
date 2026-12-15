@@ -1,8 +1,8 @@
 {
   "id": "kino-subtitle-assrt",
   "name": "射手网字幕源",
-  "summary": "通过射手网（assrt.net）在线搜索并下载影视外挂字幕",
-  "description": "通过射手网（assrt.net）在线搜索并下载影视外挂字幕",
+  "summary": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
+  "description": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
   "category": "subtitle",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

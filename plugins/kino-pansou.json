@@ -1,7 +1,7 @@
 {
   "id": "kino-pansou",
   "name": "盘搜网盘搜索",
-  "summary": "接入自建 PanSou 盘搜 API，支持全站资源搜索与交互式一键转存 115 及 115 离线下载",
+  "summary": "接入自建 PanSou 盘搜服务，支持全站网盘资源快速搜索、一键转存与 115 离线下载。",
   "description": "对接自建 PanSou 盘搜 API，支持全站网盘资源搜索与交互式快捷检索面板：结果一键复制、触发 115 转存或提交 115 离线下载，完整适配 PanSou 健康与鉴权探测并在 25 秒交互预算内安全返回。",
   "category": "resource",
   "author": "Ying",

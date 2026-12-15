@@ -1,8 +1,8 @@
 {
   "id": "webhook",
   "name": "通用 Webhook 通知",
-  "summary": "将 Ying 通知通过 HTTP Webhook 推送到自定义端点",
-  "description": "将 Ying 通知通过 HTTP Webhook 推送到自定义端点",
+  "summary": "通过自定义 HTTP Webhook 将影视入库、追更与异常提醒推送到任意第三方服务或机器人。",
+  "description": "通过自定义 HTTP Webhook 将影视入库、追更与异常提醒推送到任意第三方服务或机器人。",
   "category": "notify",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

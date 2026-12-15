@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T19:57:00Z",
+  "generated_at": "2026-12-15T16:47:12Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Ying-Plugins",
@@ -8,8 +8,8 @@
     {
       "id": "bark",
       "name": "Bark 通知",
-      "summary": "把 Ying 通知通过 Bark 推送到 Apple 设备",
-      "description": "把 Ying 通知通过 Bark 推送到 Apple 设备",
+      "summary": "通过 Bark 将入库、追更、下载与系统通知即时推送到 iPhone、iPad 或 Mac 等苹果设备。",
+      "description": "通过 Bark 将入库、追更、下载与系统通知即时推送到 iPhone、iPad 或 Mac 等苹果设备。",
       "category": "notify",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -54,7 +54,7 @@
     {
       "id": "kino-ai-translator",
       "name": "AI 简介翻译",
-      "summary": "将外文影视标题与简介译为简体中文，支持本地繁转简、质量把关与留底恢复",
+      "summary": "调用大模型将外文片名与剧情简介译为简体中文，支持本地繁转简、留底恢复与手动锁定保护。",
       "description": "把外文标题和简介翻译成简体中文：繁体本地转简、质量把关、写入前留底可恢复，只改刮削来的字段，不动手改和锁定的。",
       "category": "media",
       "author": "Ying",
@@ -104,7 +104,7 @@
     {
       "id": "kino-douban-cn",
       "name": "豆瓣中文信息",
-      "summary": "依据豆瓣号与 IMDb 号补全中文简介、演职员中文名与角色，可选用豆瓣评分",
+      "summary": "按豆瓣号与 IMDb 号自动补全影片中文简介、演职员中文名与角色信息，可选同步豆瓣评分。",
       "description": "按豆瓣补全电影和剧集的中文简介、演职员中文名与角色，可选用豆瓣评分；只认条目已有的豆瓣号和 IMDb 号，其余在面板里手动绑定。",
       "category": "media",
       "author": "Ying",
@@ -154,7 +154,7 @@
     {
       "id": "kino-douban-wish",
       "name": "豆瓣想看自动订阅",
-      "summary": "定时或手动同步豆瓣公开「想看」收藏并自动创建 Kino 订阅，歧义条目支持面板一键订阅",
+      "summary": "定时或手动同步豆瓣「想看」列表并自动加入追更订阅，重名影片可在面板里一键确认。",
       "description": "定时或手动同步一个或多个豆瓣账号的「想看」列表并自动创建 Kino 订阅：支持首次基线防刷屏、多季剧集合并更新与已完成订阅重激活、在库影片自动去重、可选密文 Cookie、403 限流保护与歧义条目面板一键触发原生订阅。",
       "category": "automation",
       "author": "Ying",
@@ -206,8 +206,8 @@
     {
       "id": "kino-p115-checkin",
       "name": "115 账号签到",
-      "summary": "通过主程序受控积分签到代理为 115 账号执行每日幂等签到、余额回查与异常通知",
-      "description": "通过主程序受控积分签到代理为 115 账号执行每日幂等签到、余额回查与异常通知",
+      "summary": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
+      "description": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
       "category": "automation",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -256,7 +256,7 @@
     {
       "id": "kino-p115-recyclebin",
       "name": "115 回收站清空",
-      "summary": "按保留天数定时或手动清理指定 115 账号的回收站条目（出厂不选账号、默认预演且关闭定时）",
+      "summary": "按保留天数定时或手动清理指定 115 账号回收站，支持先预演再清空，避免误删网盘文件。",
       "description": "按保留天数定时或手动清理指定 115 账号的回收站条目（出厂不选账号、默认预演且关闭定时）",
       "category": "automation",
       "author": "Ying",
@@ -307,7 +307,7 @@
     {
       "id": "kino-pansou",
       "name": "盘搜网盘搜索",
-      "summary": "接入自建 PanSou 盘搜 API，支持全站资源搜索与交互式一键转存 115 及 115 离线下载",
+      "summary": "接入自建 PanSou 盘搜服务，支持全站网盘资源快速搜索、一键转存与 115 离线下载。",
       "description": "对接自建 PanSou 盘搜 API，支持全站网盘资源搜索与交互式快捷检索面板：结果一键复制、触发 115 转存或提交 115 离线下载，完整适配 PanSou 健康与鉴权探测并在 25 秒交互预算内安全返回。",
       "category": "resource",
       "author": "Ying",
@@ -354,7 +354,7 @@
     {
       "id": "kino-pt-checkin",
       "name": "PT 站点签到",
-      "summary": "通过主程序受控代理对已勾选 PT 站点执行每日签到与保活，支持通用 NexusPHP 与 M-Team",
+      "summary": "对已勾选的 PT 站点每日自动签到与保活，兼容常见 NexusPHP 与 M-Team 站点。",
       "description": "通过主程序受控代理对已勾选 PT 站点执行每日签到与保活，支持通用 NexusPHP 与 M-Team",
       "category": "automation",
       "author": "Ying",
@@ -404,8 +404,8 @@
     {
       "id": "kino-r",
       "name": "R 渠道源",
-      "summary": "接入 R 四模式网盘资源检索、积分防重安全解锁与每日自动签到",
-      "description": "接入 R 四模式网盘资源检索、积分防重安全解锁与每日自动签到",
+      "summary": "接入 R 渠道多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
+      "description": "接入 R 渠道多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
       "category": "resource",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -456,7 +456,7 @@
     {
       "id": "kino-subscribe-digest",
       "name": "订阅追更与入库日报",
-      "summary": "监听媒体入库、订阅满足与下载完成领域事件，按滚动时间窗定时或手动推送中文追更简报",
+      "summary": "自动汇总近期影片入库、追更完成与下载进度，支持按周期定时推送或随时预览日报。",
       "description": "免出网纯站内事件聚合插件：监听媒体入库、订阅满足、下载完成与订阅变更四类领域事件，按 1～14 天真实滚动时间窗汇总中文追更入库简报与在追订阅全量概览，并在管理视图支持内联预览、立即推送、清空统计与一键跳转影片详情。",
       "category": "automation",
       "author": "Ying",
@@ -507,8 +507,8 @@
     {
       "id": "kino-subtitle-assrt",
       "name": "射手网字幕源",
-      "summary": "通过射手网（assrt.net）在线搜索并下载影视外挂字幕",
-      "description": "通过射手网（assrt.net）在线搜索并下载影视外挂字幕",
+      "summary": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
+      "description": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
       "category": "subtitle",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -553,8 +553,8 @@
     {
       "id": "kino-subtitle-n",
       "name": "Fn 字幕源",
-      "summary": "通过在线字幕接口搜索并下载影视外挂字幕",
-      "description": "通过在线字幕接口搜索并下载影视外挂字幕",
+      "summary": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
+      "description": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
       "category": "subtitle",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -599,8 +599,8 @@
     {
       "id": "kino-subtitle-xunlei",
       "name": "迅雷字幕源",
-      "summary": "通过迅雷字幕接口在线搜索并下载影视外挂字幕",
-      "description": "通过迅雷字幕接口在线搜索并下载影视外挂字幕",
+      "summary": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
+      "description": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
       "category": "subtitle",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -645,7 +645,7 @@
     {
       "id": "kino-tg-collector",
       "name": "Telegram 频道资源采集",
-      "summary": "采集 Telegram 公开与私有频道中的 115 分享、磁力与 ed2k 资源，支持 HTTP/SOCKS5 代理自动桥接与 115 离线直投",
+      "summary": "采集 Telegram 公开与私有频道里的 115 分享、磁力与电驴链接，支持代理接入与离线直投。",
       "description": "采集 Telegram 公开与私有频道中的 115 分享、磁力与 ed2k 资源，支持 HTTP/SOCKS5 代理自动桥接与 115 离线直投",
       "category": "resource",
       "author": "Ying",
@@ -698,8 +698,8 @@
     {
       "id": "kino-theintrodb",
       "name": "TheIntroDB 片头片尾",
-      "summary": "通过 TheIntroDB 查询影视片头、回顾、片尾与预告时间点",
-      "description": "通过 TheIntroDB 查询影视片头、回顾、片尾与预告时间点",
+      "summary": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
+      "description": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
       "category": "media",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
@@ -744,8 +744,8 @@
     {
       "id": "webhook",
       "name": "通用 Webhook 通知",
-      "summary": "将 Ying 通知通过 HTTP Webhook 推送到自定义端点",
-      "description": "将 Ying 通知通过 HTTP Webhook 推送到自定义端点",
+      "summary": "通过自定义 HTTP Webhook 将影视入库、追更与异常提醒推送到任意第三方服务或机器人。",
+      "description": "通过自定义 HTTP Webhook 将影视入库、追更与异常提醒推送到任意第三方服务或机器人。",
       "category": "notify",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",

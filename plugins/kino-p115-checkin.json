@@ -1,8 +1,8 @@
 {
   "id": "kino-p115-checkin",
   "name": "115 账号签到",
-  "summary": "通过主程序受控积分签到代理为 115 账号执行每日幂等签到、余额回查与异常通知",
-  "description": "通过主程序受控积分签到代理为 115 账号执行每日幂等签到、余额回查与异常通知",
+  "summary": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
+  "description": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
   "category": "automation",
   "author": "Ying",
   "homepage": "https://github.com/cilibang123/Ying-Plugins",

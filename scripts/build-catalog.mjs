@@ -24,7 +24,7 @@ import {
 import crypto from "node:crypto";
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-export const DEFAULT_REPOSITORY_URL = "https://github.com/cilibang123/Ying-Plugins";
+export const DEFAULT_REPOSITORY_URL = "https://github.com/cilibang123/Kino-Plugins";
 export const INDEX_SCHEMA_VERSION = 1;
 export const MAX_INDEX_BYTES = 4 * 1024 * 1024;
 export const MAX_SIG_BYTES = 4 * 1024;

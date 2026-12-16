@@ -10,7 +10,7 @@ import { buildPkzip2, computeSha256Sums, packKplugin } from "./pack-kplugin.mjs"
 const TEST_TMP_BASE = process.env.CANVAS_TASK_ARTIFACTS || os.tmpdir();
 
 function withTempDir(fn) {
-  const dir = mkdtempSync(path.join(TEST_TMP_BASE, "ying-ingest-test-"));
+  const dir = mkdtempSync(path.join(TEST_TMP_BASE, "kino-ingest-test-"));
   try {
     return fn(dir);
   } finally {
@@ -48,7 +48,7 @@ id = "${id}"
 name = "${name}"
 version = "${version}"
 description = "测试用 WASM 插件描述"
-publisher = "Ying"
+publisher = "Kino"
 contract = "^2.0"
 runtime = "wasm"
 
@@ -88,7 +88,7 @@ id = "${id}"
 name = "${name}"
 version = "${version}"
 description = "测试用原生 Exec/KPRC 插件"
-publisher = "Ying"
+publisher = "Kino"
 contract = "^2.0"
 runtime = "exec"
 protocol = "kprc"
@@ -155,7 +155,7 @@ describe("ingest-release.mjs", () => {
         artifacts: [
           {
             packagePath: pkg100,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.0.0/kino-demo-wasm-1.0.0-any.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.0.0/kino-demo-wasm-1.0.0-any.kplugin",
           },
         ],
         pluginsDir,
@@ -172,9 +172,9 @@ describe("ingest-release.mjs", () => {
       const entryPath = path.join(pluginsDir, "kino-demo-wasm.json");
       const doc1 = JSON.parse(readFileSync(entryPath, "utf8"));
       doc1.summary = "手工润色后的精简摘要";
-      doc1.author = "Ying Core";
+      doc1.author = "Kino Core";
       doc1.icon = {
-        url: "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-demo-wasm.png",
+        url: "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-demo-wasm.png",
         sha256: "a".repeat(64),
         size: 12345,
       };
@@ -190,7 +190,7 @@ describe("ingest-release.mjs", () => {
         artifacts: [
           {
             packagePath: pkgPre,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.2.0-beta.1/kino-demo-wasm-1.2.0-beta.1-any.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.2.0-beta.1/kino-demo-wasm-1.2.0-beta.1-any.kplugin",
           },
         ],
         pluginsDir,
@@ -207,7 +207,7 @@ describe("ingest-release.mjs", () => {
         artifacts: [
           {
             packagePath: pkg110,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.1.0/kino-demo-wasm-1.1.0-any.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.1.0/kino-demo-wasm-1.1.0-any.kplugin",
           },
         ],
         pluginsDir,
@@ -220,7 +220,7 @@ describe("ingest-release.mjs", () => {
 
       const finalDoc = JSON.parse(readFileSync(entryPath, "utf8"));
       assert.equal(finalDoc.summary, "手工润色后的精简摘要");
-      assert.equal(finalDoc.author, "Ying Core");
+      assert.equal(finalDoc.author, "Kino Core");
       assert.deepEqual(finalDoc.icon, doc1.icon);
       assert.equal(finalDoc.latest, "1.1.0");
       assert.deepEqual(
@@ -280,7 +280,7 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: pkg,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-perm-check-0.2.0-any.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-perm-check-0.2.0-any.kplugin",
           },
         ],
         pluginsDir,
@@ -327,11 +327,11 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: pkgX64,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-exec-demo-0.3.0-linux-x86_64.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-exec-demo-0.3.0-linux-x86_64.kplugin",
           },
           {
             packagePath: pkgArm64,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-exec-demo-0.3.0-linux-aarch64.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-exec-demo-0.3.0-linux-aarch64.kplugin",
           },
         ],
         pluginsDir,
@@ -374,7 +374,7 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: pkg040X64,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.2.0/kino-exec-demo-0.4.0-linux-x86_64.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-exec-demo-0.4.0-linux-x86_64.kplugin",
           },
         ],
         pluginsDir,
@@ -386,7 +386,7 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: pkg040Arm64,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.2.0/kino-exec-demo-0.4.0-linux-aarch64.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-exec-demo-0.4.0-linux-aarch64.kplugin",
           },
         ],
         pluginsDir,
@@ -431,11 +431,11 @@ display-name = "同步任务"
             artifacts: [
               {
                 packagePath: pkgX64,
-                url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-x86_64.kplugin",
+                url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-x86_64.kplugin",
               },
               {
                 packagePath: pkgArm64,
-                url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-aarch64.kplugin",
+                url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-aarch64.kplugin",
               },
             ],
             pluginsDir,
@@ -449,7 +449,7 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: pkgX64,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-x86_64.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-x86_64.kplugin",
           },
         ],
         pluginsDir,
@@ -460,7 +460,7 @@ display-name = "同步任务"
             artifacts: [
               {
                 packagePath: pkgArm64,
-                url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-aarch64.kplugin",
+                url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-mismatch-notes-0.5.0-linux-aarch64.kplugin",
               },
             ],
             pluginsDir,
@@ -484,7 +484,7 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: wasmPkg,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.0.0/kino-immut-wasm-1.0.0-any.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.0.0/kino-immut-wasm-1.0.0-any.kplugin",
           },
         ],
         pluginsDir,
@@ -495,7 +495,7 @@ display-name = "同步任务"
             artifacts: [
               {
                 packagePath: wasmPkg,
-                url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.0.1/kino-immut-wasm-1.0.0-any.kplugin",
+                url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.0.1/kino-immut-wasm-1.0.0-any.kplugin",
               },
             ],
             pluginsDir,
@@ -515,7 +515,7 @@ display-name = "同步任务"
         artifacts: [
           {
             packagePath: execPkg,
-            url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.0.0/kino-immut-exec-1.0.0-linux-x86_64.kplugin",
+            url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.0.0/kino-immut-exec-1.0.0-linux-x86_64.kplugin",
           },
         ],
         pluginsDir,
@@ -526,7 +526,7 @@ display-name = "同步任务"
             artifacts: [
               {
                 packagePath: execPkg,
-                url: "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.0.1/kino-immut-exec-1.0.0-linux-x86_64.kplugin",
+                url: "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.0.1/kino-immut-exec-1.0.0-linux-x86_64.kplugin",
               },
             ],
             pluginsDir,
@@ -544,7 +544,7 @@ id = "kino-bad-log"
 name = "坏日志测试"
 version = "1.0.0"
 description = "测试 CHANGELOG 硬拒绝"
-publisher = "Ying"
+publisher = "Kino"
 contract = "^2.0"
 runtime = "wasm"
 
@@ -604,7 +604,7 @@ display-name = "任务"
               artifacts: [
                 {
                   packagePath: pkgPath,
-                  url: `https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v1.0.0/kino-bad-log-${i}.kplugin`,
+                  url: `https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v1.0.0/kino-bad-log-${i}.kplugin`,
                 },
               ],
               pluginsDir,
@@ -660,7 +660,7 @@ id = "kino-bad-exec"
 name = "Bad"
 version = "0.1.0"
 description = "desc"
-publisher = "Ying"
+publisher = "Kino"
 runtime = "exec"
 protocol = "oneshot"
 arch = "linux-x86_64"

@@ -4,8 +4,8 @@
   "summary": "自动汇总近期影片入库、追更完成与下载进度，支持按周期定时推送或随时预览日报。",
   "description": "免出网纯站内事件聚合插件：监听媒体入库、订阅满足、下载完成与订阅变更四类领域事件，按 1～14 天真实滚动时间窗汇总中文追更入库简报与在追订阅全量概览，并在管理视图支持内联预览、立即推送、清空统计与一键跳转影片详情。",
   "category": "automation",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -36,7 +36,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subscribe-digest-0.1.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subscribe-digest-0.1.0-any.kplugin",
           "sha256": "4fe532a8fa3f42bef476ddcaf5b0923995146c97f679bd80ddc6d80fa0e3a82d",
           "size": 267343
         }
@@ -44,7 +44,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subscribe-digest.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subscribe-digest.png",
     "sha256": "97b8ffaa760535a90f9c7bd84474e6ad41aedd8962dd944778e07d13b31e9629",
     "size": 153096
   }

@@ -1,9 +1,9 @@
-# Ying Plugins
+# Kino Plugins
 
-**Ying**（底层服务端引擎与插件契约代号 Kino）官方插件二进制分发门户、纯 Rust 双轨开发模板与公开插件市场索引仓库（`cilibang123/Ying-Plugins`）。
+**Kino** 官方插件二进制分发门户、纯 Rust 双轨开发模板与公开插件市场索引仓库（`cilibang123/Kino-Plugins`）。
 
-- **定位与分仓边界**：本仓库专用于 **Ying（通用影视 / 家庭亲友 / NAS 场景）** 的官方闭源插件分发与合规社区插件索引；未来 R18 独立姐妹产品 **Momo** 将另建独立仓库 **`Momo-Plugins`**，不在本仓库混放。
-- **闭源二进制分发**：所有官方插件源码均保留在私有主仓内，本仓库仅公开发布经编译与 Ed25519 签名的 `.kplugin` 二进制成品及 `index.json` / `index.json.sig`，支持 Ying 实例免登录一键安装；第三方开发者也可直接在此查阅文档、独立打包并提交社区插件 PR。
+- **定位与分仓边界**：本仓库专用于 **Kino（通用影视 / 家庭亲友 / NAS 场景）** 的官方闭源插件分发与合规社区插件索引；未来 R18 独立姐妹产品 **Momo** 将另建独立仓库 **`Momo-Plugins`**，不在本仓库混放。
+- **闭源二进制分发**：所有官方插件源码均保留在私有主仓内，本仓库仅公开发布经编译与 Ed25519 签名的 `.kplugin` 二进制成品及 `index.json` / `index.json.sig`，支持 Kino 实例免登录一键安装；第三方开发者也可直接在此查阅文档、独立打包并提交社区插件 PR。
 
 ## 开发者入口
 
@@ -56,13 +56,13 @@ Kino 插件市场采用 `schema = 1` 多版本索引格式，支持版本历史�
 官方市场索引地址：
 
 ```text
-https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/index.json
+https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/index.json
 ```
 
 官方索引配套签名地址（由 Kino 内置官方公钥验签并做 `generated_at` 防回放校验）：
 
 ```text
-https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/index.json.sig
+https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/index.json.sig
 ```
 
 ## 责任与安全边界
@@ -78,5 +78,5 @@ https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/index.json.sig
 ## 许可证
 
 - **本仓库工具与文档**：校验脚本、打包工具、JSON Schema、开发文档与极简示例模板采用 [MIT License](LICENSE)。
-- **官方插件二进制成品（`origin = "official"`）**：闭源专有软件，源码保留于私有主仓，按 [官方插件专有许可（All Rights Reserved）](LICENSE-OFFICIAL-PLUGINS.md) 仅通过本仓库 Release 分发 `.kplugin` 二进制包，免费授权于合法 Ying/Kino 实例安装使用，禁止反编译与未授权二次分发。
+- **官方插件二进制成品（`origin = "official"`）**：闭源专有软件，源码保留于私有主仓，按 [官方插件专有许可（All Rights Reserved）](LICENSE-OFFICIAL-PLUGINS.md) 仅通过本仓库 Release 分发 `.kplugin` 二进制包，免费授权于合法 Kino 实例安装使用，禁止反编译与未授权二次分发。
 - **第三方社区插件（`origin = "community"`）**：各自沿用其作者声明的许可证。

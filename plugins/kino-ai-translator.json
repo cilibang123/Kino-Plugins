@@ -4,8 +4,8 @@
   "summary": "调用大模型将外文片名与剧情简介译为简体中文，支持本地繁转简、留底恢复与手动锁定保护。",
   "description": "把外文标题和简介翻译成简体中文：繁体本地转简、质量把关、写入前留底可恢复，只改刮削来的字段，不动手改和锁定的。",
   "category": "media",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -35,7 +35,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-ai-translator-0.1.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-ai-translator-0.1.0-any.kplugin",
           "sha256": "e6844fe31545a5caf304d21f85a1b5db737667bcdfe926df9a961c4cf5fb372a",
           "size": 332576
         }
@@ -43,7 +43,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-ai-translator.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-ai-translator.png",
     "sha256": "4557b71d84e8fcc7c8a3a9365a02fe98e9ae82ea4a90d4aa8eb45d826be7e409",
     "size": 123438
   }

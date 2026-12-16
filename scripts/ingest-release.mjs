@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Immutable SemVer release ingester for Ying-Plugins `plugins/<id>.json`.
+// Immutable SemVer release ingester for Kino-Plugins `plugins/<id>.json`.
 // Zero external dependencies (Node 20+ ESM):
 // - Inspects one or more `.kplugin` packages belonging to the same `(plugin_id, version)`
 // - Verifies archive integrity (`SHA256SUMS`), `kino-plugin.toml`, and `CHANGELOG.md`
@@ -638,7 +638,7 @@ export function ingestRelease(options) {
       summary: primary.manifest.summary,
       description: primary.manifest.description,
       category: primary.manifest.category,
-      author: options.author ?? primary.manifest.publisher ?? "Ying Official",
+      author: options.author ?? primary.manifest.publisher ?? "Kino Official",
       homepage: defaultHomepage,
       source: defaultSource,
       license: defaultLicense,

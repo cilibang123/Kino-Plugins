@@ -4,8 +4,8 @@
   "summary": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
   "description": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
   "category": "subtitle",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -31,7 +31,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-assrt-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-assrt-1.0.0-any.kplugin",
           "sha256": "04ff9093279411aea166dc477dd0e942c26cb499dce3a6882e2cd86805fb550d",
           "size": 269149
         }
@@ -39,7 +39,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subtitle-assrt.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-assrt.png",
     "sha256": "06b15787d52179f972e52c6afa84ba5eea3b4dd981813a04a8c14d091c57d7a8",
     "size": 190123
   }

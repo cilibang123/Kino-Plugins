@@ -4,8 +4,8 @@
   "summary": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
   "description": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
   "category": "media",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -31,7 +31,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-theintrodb-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-theintrodb-1.0.0-any.kplugin",
           "sha256": "7f37e4af30a9d50b754381528f41b753eae02e8eae56b14b9f3878cb0d6c0af2",
           "size": 141162
         }
@@ -39,7 +39,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-theintrodb.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-theintrodb.png",
     "sha256": "4db64ddc4f6b28f42a119039bdd5e135699db812d5dddb40239dd3cd310d9ed8",
     "size": 85213
   }

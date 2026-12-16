@@ -1,10 +1,10 @@
-# Ying 插件商店上架指南
+# Kino 插件商店上架指南
 
-本文说明第三方社区作者如何向 `cilibang123/Ying-Plugins` 公开插件市场提交首次上架、发布新版本以及撤回问题版本（底层运行协议与清单字段沿用 `kino-plugin.toml`）。插件清单规范、运行协议与打包方法请先阅读[插件开发指南](docs/PLUGIN_DEVELOPMENT.md)。
+本文说明第三方社区作者如何向 `cilibang123/Kino-Plugins` 公开插件市场提交首次上架、发布新版本以及撤回问题版本（底层运行协议与清单字段沿用 `kino-plugin.toml`）。插件清单规范、运行协议与打包方法请先阅读[插件开发指南](docs/PLUGIN_DEVELOPMENT.md)。
 
-> **收录范围说明**：本仓库面向 Ying 通用影音与家庭/亲友 NAS 场景，不收录 R18 成人内容插件（未来由独立仓库 `Momo-Plugins` 承载）。
+> **收录范围说明**：本仓库面向 Kino 通用影音与家庭/亲友 NAS 场景，不收录 R18 成人内容插件（未来由独立仓库 `Momo-Plugins` 承载）。
 >
-> **不想提 PR 审核、想自己建私人/独立插件仓库？** 直接跳到文末 [第 6 节：3 步自建个人第三方 GitHub 插件源（免私钥、免提 PR）](#6-3-步自建个人第三方-github-插件源免私钥免提-pr)，用户只需把你的 GitHub 仓库地址贴进 Ying 插件市场即可一键安装。
+> **不想提 PR 审核、想自己建私人/独立插件仓库？** 直接跳到文末 [第 6 节：3 步自建个人第三方 GitHub 插件源（免私钥、免提 PR）](#6-3-步自建个人第三方-github-插件源免私钥免提-pr)，用户只需把你的 GitHub 仓库地址贴进 Kino 插件市场即可一键安装。
 
 ---
 
@@ -149,10 +149,10 @@
 
 ## 6. 3 步自建个人第三方 GitHub 插件源（免私钥、免提 PR）
 
-如果你只是自己写了个插件给个人 NAS 或亲友圈使用，或者想维护一个独立的第三方插件源，**完全不需要向 `cilibang123/Ying-Plugins` 提交 PR，也不需要准备 Ed25519 签名私钥**（Ying 自定义源默认 `allow_unsigned = true`，会在界面清晰标明「自定义源 · 未签名索引」并依然完整走权限预览与管理员批准抽屉）：
+如果你只是自己写了个插件给个人 NAS 或亲友圈使用，或者想维护一个独立的第三方插件源，**完全不需要向 `cilibang123/Kino-Plugins` 提交 PR，也不需要准备 Ed25519 签名私钥**（Kino 自定义源默认 `allow_unsigned = true`，会在界面清晰标明「自定义源 · 未签名索引」并依然完整走权限预览与管理员批准抽屉）：
 
 1. **建公开 GitHub 仓库并发布 `.kplugin` Release**
-   - 在你的 GitHub 账号下新建公开仓库（例如 `https://github.com/alice/my-ying-plugins`）。
+   - 在你的 GitHub 账号下新建公开仓库（例如 `https://github.com/alice/my-kino-plugins`）。
    - 用本仓库自带脚本 `node scripts/pack-kplugin.mjs` 把你的插件打包成 `.kplugin`，创建一个版本化 Release（例如 `v1.0.0`）并上传 `.kplugin`。
 2. **在仓库根目录放一份 `index.json`**
    - 直接复制本仓库的 `scripts/build-catalog.mjs` 与 `plugins/<你的插件ID>.json` 模板（`origin` 填 `"community"`，禁止使用官方保留 ID），运行：
@@ -160,9 +160,9 @@
      node scripts/build-catalog.mjs
      ```
    - 推送生成的 `index.json` 到仓库默认分支（`main` 或 `master`）根目录即可，**无需生成 `index.json.sig`**。
-3. **在 Ying 插件市场一键贴入你的 GitHub 仓库**
-   - 打开 Ying「设置 → 插件 → 插件市场 → 添加自定义源」；
-   - 直接粘贴仓库地址（支持 `https://github.com/alice/my-ying-plugins`、`alice/my-ying-plugins` 简写，或具体分支 `/tree/<branch>`，也支持直接填 `https://raw.githubusercontent.com/.../index.json`）；
-   - 名称可留空（系统自动取 `alice/my-ying-plugins`），保存后刷新即可一键安装、升级和卸载你的插件。
+3. **在 Kino 插件市场一键贴入你的 GitHub 仓库**
+   - 打开 Kino「设置 → 插件 → 插件市场 → 添加自定义源」；
+   - 直接粘贴仓库地址（支持 `https://github.com/alice/my-kino-plugins`、`alice/my-kino-plugins` 简写，或具体分支 `/tree/<branch>`，也支持直接填 `https://raw.githubusercontent.com/.../index.json`）；
+   - 名称可留空（系统自动取 `alice/my-kino-plugins`），保存后刷新即可一键安装、升级和卸载你的插件。
 
-> **安全边界提示**：自定义源依然受 Ying 宿主强校验保护——禁止冒用官方保留 ID（`kino`、`kino-*`、`kino_*`、`bark`、`telegram`、`wecom`、`webhook`）、校验 `.kplugin` 的精确 `sha256` 与 `size`、校验包内 `kino-plugin.toml` 与索引一致，并且原生 `exec` 插件安装时必须由管理员显式知情确认。
+> **安全边界提示**：自定义源依然受 Kino 宿主强校验保护——禁止冒用官方保留 ID（`kino`、`kino-*`、`kino_*`、`bark`、`telegram`、`wecom`、`webhook`）、校验 `.kplugin` 的精确 `sha256` 与 `size`、校验包内 `kino-plugin.toml` 与索引一致，并且原生 `exec` 插件安装时必须由管理员显式知情确认。

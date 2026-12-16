@@ -4,8 +4,8 @@
   "summary": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
   "description": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
   "category": "automation",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -35,7 +35,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-p115-checkin-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-p115-checkin-1.0.0-any.kplugin",
           "sha256": "a049127df7547412d0a597237b929c5c7500055c52df8973acf95ac1b4b363e6",
           "size": 132638
         }
@@ -43,7 +43,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-p115-checkin.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-p115-checkin.png",
     "sha256": "0a922e29ca67422ad88595d0bfa8228f8323e1b90ff76fe4bb2e91a8b82afebf",
     "size": 26821
   }

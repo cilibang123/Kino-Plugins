@@ -4,8 +4,8 @@
   "summary": "定时或手动同步豆瓣「想看」列表并自动加入追更订阅，重名影片可在面板里一键确认。",
   "description": "定时或手动同步一个或多个豆瓣账号的「想看」列表并自动创建 Kino 订阅：支持首次基线防刷屏、多季剧集合并更新与已完成订阅重激活、在库影片自动去重、可选密文 Cookie、403 限流保护与歧义条目面板一键触发原生订阅。",
   "category": "automation",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -37,7 +37,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-douban-wish-0.1.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-douban-wish-0.1.0-any.kplugin",
           "sha256": "ad98c3774fe388be6f17312df41f3688c53e648a38b4639c34a34972d9d403e6",
           "size": 292452
         }
@@ -45,7 +45,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-douban-wish.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-douban-wish.png",
     "sha256": "14262437bc335b95da729803fbbc61c4456df538d4e9514454d13d32afac20a3",
     "size": 152298
   }

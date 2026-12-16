@@ -2,7 +2,7 @@
 
 ## 报告安全漏洞
 
-请通过 [GitHub Security Advisory](https://github.com/cilibang123/Ying-Plugins/security/advisories/new) 私下报告可能影响用户或插件供应链的安全问题，包括但不限于：
+请通过 [GitHub Security Advisory](https://github.com/cilibang123/Kino-Plugins/security/advisories/new) 私下报告可能影响用户或插件供应链的安全问题，包括但不限于：
 
 - 官方 Ed25519 签名校验绕过、包内容替换或 `index.json` 防回放绕过；
 - 社区插件存在隐蔽恶意代码、未披露数据上传、凭据窃取或越权读写；

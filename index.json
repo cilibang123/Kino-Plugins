@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T05:41:20Z",
-  "signed": true,
-  "key_id": "63d605b71d11da68",
-  "repository": "https://github.com/cilibang123/Ying-Plugins",
+  "generated_at": "2026-12-16T19:18:37Z",
+  "signed": false,
+  "key_id": null,
+  "repository": "https://github.com/cilibang123/Kino-Plugins",
   "plugins": [
     {
       "id": "bark",
@@ -11,12 +11,12 @@
       "summary": "通过 Bark 将入库、追更、下载与系统通知即时推送到 iPhone、iPad 或 Mac 等苹果设备。",
       "description": "通过 Bark 将入库、追更、下载与系统通知即时推送到 iPhone、iPad 或 Mac 等苹果设备。",
       "category": "notify",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/bark.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/bark.png",
         "sha256": "abeb242b6b09987314bf2dc68c148d6b89f1879d9bf3bf4b55b4cdb52f0fd00e",
         "size": 11132
       },
@@ -43,7 +43,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/bark-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/bark-1.0.0-any.kplugin",
               "sha256": "ef1dd7a065c3c978c3eaff162f72320829a6275951e42a56ba72cf844bb6150a",
               "size": 71703
             }
@@ -57,12 +57,12 @@
       "summary": "调用大模型将外文片名与剧情简介译为简体中文，支持本地繁转简、留底恢复与手动锁定保护。",
       "description": "把外文标题和简介翻译成简体中文：繁体本地转简、质量把关、写入前留底可恢复，只改刮削来的字段，不动手改和锁定的。",
       "category": "media",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-ai-translator.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-ai-translator.png",
         "sha256": "4557b71d84e8fcc7c8a3a9365a02fe98e9ae82ea4a90d4aa8eb45d826be7e409",
         "size": 123438
       },
@@ -93,7 +93,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-ai-translator-0.1.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-ai-translator-0.1.0-any.kplugin",
               "sha256": "e6844fe31545a5caf304d21f85a1b5db737667bcdfe926df9a961c4cf5fb372a",
               "size": 332576
             }
@@ -107,12 +107,12 @@
       "summary": "按豆瓣号与 IMDb 号自动补全影片中文简介、演职员中文名与角色信息，可选同步豆瓣评分。",
       "description": "按豆瓣补全电影和剧集的中文简介、演职员中文名与角色，可选用豆瓣评分；只认条目已有的豆瓣号和 IMDb 号，其余在面板里手动绑定。",
       "category": "media",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-douban-cn.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-douban-cn.png",
         "sha256": "63c5bc0852591621f5a261764f90cdffc706cf98c425e1b210c8a5ae4c884b4f",
         "size": 111815
       },
@@ -143,7 +143,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-douban-cn-0.1.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-douban-cn-0.1.0-any.kplugin",
               "sha256": "6d03ca7370975445e852220ec86b2e40538ab34e4b373b3fa79ec02cf5d1013b",
               "size": 359919
             }
@@ -157,12 +157,12 @@
       "summary": "定时或手动同步豆瓣「想看」列表并自动加入追更订阅，重名影片可在面板里一键确认。",
       "description": "定时或手动同步一个或多个豆瓣账号的「想看」列表并自动创建 Kino 订阅：支持首次基线防刷屏、多季剧集合并更新与已完成订阅重激活、在库影片自动去重、可选密文 Cookie、403 限流保护与歧义条目面板一键触发原生订阅。",
       "category": "automation",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-douban-wish.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-douban-wish.png",
         "sha256": "14262437bc335b95da729803fbbc61c4456df538d4e9514454d13d32afac20a3",
         "size": 152298
       },
@@ -195,7 +195,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-douban-wish-0.1.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-douban-wish-0.1.0-any.kplugin",
               "sha256": "ad98c3774fe388be6f17312df41f3688c53e648a38b4639c34a34972d9d403e6",
               "size": 292452
             }
@@ -209,12 +209,12 @@
       "summary": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
       "description": "为已启用的 115 网盘账号每日自动签到领空间与积分，支持余额记录查看与失败异常提醒。",
       "category": "automation",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-p115-checkin.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-p115-checkin.png",
         "sha256": "0a922e29ca67422ad88595d0bfa8228f8323e1b90ff76fe4bb2e91a8b82afebf",
         "size": 26821
       },
@@ -245,7 +245,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-p115-checkin-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-p115-checkin-1.0.0-any.kplugin",
               "sha256": "a049127df7547412d0a597237b929c5c7500055c52df8973acf95ac1b4b363e6",
               "size": 132638
             }
@@ -259,12 +259,12 @@
       "summary": "按保留天数定时或手动清理指定 115 账号回收站，支持先预演再清空，避免误删网盘文件。",
       "description": "按保留天数定时或手动清理指定 115 账号的回收站条目（出厂不选账号、默认预演且关闭定时）",
       "category": "automation",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-p115-recyclebin.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-p115-recyclebin.png",
         "sha256": "22a89d260264dc252e9541534d7fbbc7c9cd826c2cc53cefe9e6d010e84fd467",
         "size": 27579
       },
@@ -296,7 +296,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-p115-recyclebin-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-p115-recyclebin-1.0.0-any.kplugin",
               "sha256": "e8440d6f8290ce192ef6988bf3c1b5c59b6c53bf65d0d5bb5a7db3287a9a0c49",
               "size": 117386
             }
@@ -310,12 +310,12 @@
       "summary": "接入自建 PanSou 盘搜服务，支持全站网盘资源快速搜索、一键转存与 115 离线下载。",
       "description": "对接自建 PanSou 盘搜 API，支持全站网盘资源搜索与交互式快捷检索面板：结果一键复制、触发 115 转存或提交 115 离线下载，完整适配 PanSou 健康与鉴权探测并在 25 秒交互预算内安全返回。",
       "category": "resource",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-pansou.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-pansou.png",
         "sha256": "e99ba5f9d7f1392430e5964555d3dde52c3104c0687e8f9196cc203303367ee7",
         "size": 167347
       },
@@ -343,7 +343,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-pansou-0.1.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-pansou-0.1.0-any.kplugin",
               "sha256": "f43c67c9caf8d2bb4cf6b7e4d5c3371aab0ba2f311a54978a5a38fee974bab3c",
               "size": 303101
             }
@@ -357,12 +357,12 @@
       "summary": "对已勾选的 PT 站点每日自动签到与保活，兼容常见 NexusPHP 与 M-Team 站点。",
       "description": "通过主程序受控代理对已勾选 PT 站点执行每日签到与保活，支持通用 NexusPHP 与 M-Team",
       "category": "automation",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-pt-checkin.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-pt-checkin.png",
         "sha256": "304097104b74ecb34f27c9ae4ed2e4c008377311e0e83be262e8143c7c80c292",
         "size": 35790
       },
@@ -393,7 +393,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-pt-checkin-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-pt-checkin-1.0.0-any.kplugin",
               "sha256": "f2df771874ea1aaedbb9d55141e587b8c0e291b0ee030bbd746623e9dbff567d",
               "size": 151678
             }
@@ -407,12 +407,12 @@
       "summary": "接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
       "description": "接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
       "category": "resource",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-re0.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-re0.png",
         "sha256": "b1806e3474572b70f21058bca8816d0b4593c1c2a009e607ac649cdcffd01364",
         "size": 215675
       },
@@ -445,7 +445,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
               "sha256": "9ce42eff9837aa177df545e067c355e2c99332ddf3e3b2d95e016a8f355562a9",
               "size": 504337
             }
@@ -459,12 +459,12 @@
       "summary": "自动汇总近期影片入库、追更完成与下载进度，支持按周期定时推送或随时预览日报。",
       "description": "免出网纯站内事件聚合插件：监听媒体入库、订阅满足、下载完成与订阅变更四类领域事件，按 1～14 天真实滚动时间窗汇总中文追更入库简报与在追订阅全量概览，并在管理视图支持内联预览、立即推送、清空统计与一键跳转影片详情。",
       "category": "automation",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subscribe-digest.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subscribe-digest.png",
         "sha256": "97b8ffaa760535a90f9c7bd84474e6ad41aedd8962dd944778e07d13b31e9629",
         "size": 153096
       },
@@ -496,7 +496,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subscribe-digest-0.1.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subscribe-digest-0.1.0-any.kplugin",
               "sha256": "4fe532a8fa3f42bef476ddcaf5b0923995146c97f679bd80ddc6d80fa0e3a82d",
               "size": 267343
             }
@@ -510,12 +510,12 @@
       "summary": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
       "description": "接入射手网（assrt.net）字幕库，按片名在线搜索、匹配并一键下载影视外挂字幕。",
       "category": "subtitle",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subtitle-assrt.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-assrt.png",
         "sha256": "06b15787d52179f972e52c6afa84ba5eea3b4dd981813a04a8c14d091c57d7a8",
         "size": 190123
       },
@@ -542,7 +542,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-assrt-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-assrt-1.0.0-any.kplugin",
               "sha256": "04ff9093279411aea166dc477dd0e942c26cb499dce3a6882e2cd86805fb550d",
               "size": 269149
             }
@@ -556,12 +556,12 @@
       "summary": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
       "description": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
       "category": "subtitle",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subtitle-n.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-n.png",
         "sha256": "736aab18d59a6143776cde434abe89b8093937183b9801f9a7b3779a534d0b16",
         "size": 57302
       },
@@ -588,7 +588,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-n-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-n-1.0.0-any.kplugin",
               "sha256": "ff0f8298f47a924861c1451e1b5a8cb153d2cd652ce3504502ec897ba16cb19f",
               "size": 140928
             }
@@ -602,12 +602,12 @@
       "summary": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
       "description": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
       "category": "subtitle",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subtitle-xunlei.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-xunlei.png",
         "sha256": "f65170374dc3fbbb91b3d81c16a5dd4672f8a3495d960a6318905d59bc889407",
         "size": 124527
       },
@@ -634,7 +634,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-xunlei-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-xunlei-1.0.0-any.kplugin",
               "sha256": "16e7b5eb17685baf213a3dadfb2c5cb0fd745e04a93ab8fbb69c54828e3b0655",
               "size": 200479
             }
@@ -648,12 +648,12 @@
       "summary": "采集 Telegram 公开与私有频道里的 115 分享、磁力与电驴链接，支持代理接入与离线直投。",
       "description": "采集 Telegram 公开与私有频道中的 115 分享、磁力与 ed2k 资源，支持 HTTP/SOCKS5 代理自动桥接与 115 离线直投",
       "category": "resource",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-tg-collector.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-tg-collector.png",
         "sha256": "dc0c1c5de0a197e9861c4f2f3abff4ff830f6378677132ce2069fea5d043713e",
         "size": 17356
       },
@@ -687,7 +687,7 @@
           "artifacts": [
             {
               "platform": "linux-x86_64",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.2/kino-tg-collector-0.1.1-linux-x86_64.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.2/kino-tg-collector-0.1.1-linux-x86_64.kplugin",
               "sha256": "8b9c452604ed982c700dfbe218b9b992191f8a9cea58f4e827dcfaf183109c88",
               "size": 4771370
             }
@@ -720,7 +720,7 @@
           "artifacts": [
             {
               "platform": "linux-x86_64",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-tg-collector-0.1.0-linux-x86_64.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-tg-collector-0.1.0-linux-x86_64.kplugin",
               "sha256": "47f08430fb7c1817a535b161115020d68c0360b3e496ea73add906c92766d35f",
               "size": 4345061
             }
@@ -734,12 +734,12 @@
       "summary": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
       "description": "从 TheIntroDB 获取剧集片头、前情回顾、片尾与彩蛋时间点，观影时自动跳过片头片尾。",
       "category": "media",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-theintrodb.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-theintrodb.png",
         "sha256": "4db64ddc4f6b28f42a119039bdd5e135699db812d5dddb40239dd3cd310d9ed8",
         "size": 85213
       },
@@ -766,7 +766,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-theintrodb-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-theintrodb-1.0.0-any.kplugin",
               "sha256": "7f37e4af30a9d50b754381528f41b753eae02e8eae56b14b9f3878cb0d6c0af2",
               "size": 141162
             }
@@ -780,12 +780,12 @@
       "summary": "通过自定义 HTTP Webhook 将影视入库、追更与异常提醒推送到任意第三方服务或机器人。",
       "description": "通过自定义 HTTP Webhook 将影视入库、追更与异常提醒推送到任意第三方服务或机器人。",
       "category": "notify",
-      "author": "Ying",
-      "homepage": "https://github.com/cilibang123/Ying-Plugins",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/webhook.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/webhook.png",
         "sha256": "68feceeff7b2c2eb1667d6e323d5cfa956dde1f8a3526d9a260fe2010e8f9780",
         "size": 35021
       },
@@ -812,7 +812,7 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/webhook-1.0.0-any.kplugin",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/webhook-1.0.0-any.kplugin",
               "sha256": "5341becd1c30ce5bc209a6d9a2ba8e8e06db4321c8fe754f010da9e02f3ac558",
               "size": 108606
             }

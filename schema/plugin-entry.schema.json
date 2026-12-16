@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/schema/plugin-entry.schema.json",
+  "$id": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/schema/plugin-entry.schema.json",
   "title": "Kino Plugin Market Entry (schema = 1)",
   "description": "Schema for individual plugin catalog entries under plugins/<id>.json compiled into index.json (Kino Plan 105 schema = 1).",
   "type": "object",

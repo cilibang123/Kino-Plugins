@@ -378,7 +378,7 @@ jobs:
               console.log(`ingested ${result.id}@${result.version} (${result.action}): ${result.artifacts.map((a) => a.platform).join(", ")}`);
             }
 
-            const releaseBody = `# Ying Official Plugins ${releaseTag}\n\n${sections.join("\n\n")}\n`;
+            const releaseBody = `# Kino Official Plugins ${releaseTag}\n\n${sections.join("\n\n")}\n`;
             writeFileSync(path.join(runnerTemp, "release-notes.md"), releaseBody, "utf8");
           '
 
@@ -401,7 +401,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ needs.verify-and-sign.outputs.release_tag }}
-          name: Ying Official Plugins ${{ needs.verify-and-sign.outputs.release_tag }}
+          name: Kino Official Plugins ${{ needs.verify-and-sign.outputs.release_tag }}
           body_path: ${{ runner.temp }}/release-notes.md
           make_latest: true
           files: |

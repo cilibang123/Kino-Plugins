@@ -1,6 +1,6 @@
-# Ying 官方插件路线图
+# Kino 官方插件路线图
 
-本文件记录 Ying 官方插件的规划与发布节奏。所有官方插件源码统一在私有主仓库 `sdk/` 下闭源维护（仅使用 Rust WASM 或编译型原生 `exec` 二进制，确保契约零漂移且不泄露源码），通过本仓库 `cilibang123/Ying-Plugins` 的发布流水线完成 Ed25519 签名、GitHub Release 二进制分发以及 `index.json` / `index.json.sig` 自动发布（适用[官方插件专有许可](LICENSE-OFFICIAL-PLUGINS.md)）。未来 R18 独立姐妹产品 **Momo** 将另建独立仓库 `Momo-Plugins`，不在本仓混放。
+本文件记录 Kino 官方插件的规划与发布节奏。所有官方插件源码统一在私有主仓库 `sdk/` 下闭源维护（仅使用 Rust WASM 或编译型原生 `exec` 二进制，确保契约零漂移且不泄露源码），通过本仓库 `cilibang123/Kino-Plugins` 的发布流水线完成 Ed25519 签名、GitHub Release 二进制分发以及 `index.json` / `index.json.sig` 自动发布（适用[官方插件专有许可](LICENSE-OFFICIAL-PLUGINS.md)）。未来 R18 独立姐妹产品 **Momo** 将另建独立仓库 `Momo-Plugins`，不在本仓混放。
 
 ## 第一批（随插件中心二期与插件市场首批上架 · 11 款）
 

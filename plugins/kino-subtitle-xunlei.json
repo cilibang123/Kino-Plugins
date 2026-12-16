@@ -4,8 +4,8 @@
   "summary": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
   "description": "接入迅雷字幕接口，依据视频特征精准匹配多语种外挂字幕，支持在线检索与一键下载。",
   "category": "subtitle",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -31,7 +31,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-xunlei-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-xunlei-1.0.0-any.kplugin",
           "sha256": "16e7b5eb17685baf213a3dadfb2c5cb0fd745e04a93ab8fbb69c54828e3b0655",
           "size": 200479
         }
@@ -39,7 +39,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subtitle-xunlei.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-xunlei.png",
     "sha256": "f65170374dc3fbbb91b3d81c16a5dd4672f8a3495d960a6318905d59bc889407",
     "size": 124527
   }

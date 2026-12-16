@@ -4,8 +4,8 @@
   "summary": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
   "description": "接入在线影视字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
   "category": "subtitle",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -31,7 +31,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-n-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-subtitle-n-1.0.0-any.kplugin",
           "sha256": "ff0f8298f47a924861c1451e1b5a8cb153d2cd652ce3504502ec897ba16cb19f",
           "size": 140928
         }
@@ -39,7 +39,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-subtitle-n.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-n.png",
     "sha256": "736aab18d59a6143776cde434abe89b8093937183b9801f9a7b3779a534d0b16",
     "size": 57302
   }

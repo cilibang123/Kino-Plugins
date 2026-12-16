@@ -1,8 +1,8 @@
-# Ying 官方插件专有许可协议（Proprietary License）
+# Kino 官方插件专有许可协议（Proprietary License）
 
-Copyright (c) 2026 Ying / Kino Project. All Rights Reserved.
+Copyright (c) 2026 Kino Project. All Rights Reserved.
 
-本协议适用于通过 `cilibang123/Ying-Plugins`（GitHub Releases 及官方市场索引 `index.json` / `index.json.sig`）分发的全部**官方插件二进制安装包**（`origin = "official"` 的 `.kplugin` 成品，包括但不限于 `kino-*`、`bark`、`webhook`、`telegram`、`wecom` 等官方保留 ID 的编译产物）。
+本协议适用于通过 `cilibang123/Kino-Plugins`（GitHub Releases 及官方市场索引 `index.json` / `index.json.sig`）分发的全部**官方插件二进制安装包**（`origin = "official"` 的 `.kplugin` 成品，包括但不限于 `kino-*`、`bark`、`webhook`、`telegram`、`wecom` 等官方保留 ID 的编译产物）。
 
 ## 1. 源码保密与闭源分发
 
@@ -13,7 +13,7 @@ Copyright (c) 2026 Ying / Kino Project. All Rights Reserved.
 
 在遵守本协议的前提下，版权方授予你一项非独占、不可转让、免版税的使用许可：
 
-- 仅限在合法部署的 Ying（Kino）媒体服务端实例中下载、安装、升级与运行官方 `.kplugin` 插件包，用于个人或非商业自托管用途。
+- 仅限在合法部署的 Kino 媒体服务端实例中下载、安装、升级与运行官方 `.kplugin` 插件包，用于个人或非商业自托管用途。
 
 ## 3. 限制条款
 

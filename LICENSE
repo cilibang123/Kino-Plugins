@@ -8,7 +8,7 @@ official market index (`origin = "official"`) are closed-source proprietary soft
 governed by `LICENSE-OFFICIAL-PLUGINS.md` (All Rights Reserved).
 Community plugins (`origin = "community"`) are governed by their respective authors' licenses.
 
-Copyright (c) 2026 Ying / Kino contributors
+Copyright (c) 2026 Kino contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

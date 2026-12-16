@@ -4,8 +4,8 @@
   "summary": "按保留天数定时或手动清理指定 115 账号回收站，支持先预演再清空，避免误删网盘文件。",
   "description": "按保留天数定时或手动清理指定 115 账号的回收站条目（出厂不选账号、默认预演且关闭定时）",
   "category": "automation",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -36,7 +36,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-p115-recyclebin-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-p115-recyclebin-1.0.0-any.kplugin",
           "sha256": "e8440d6f8290ce192ef6988bf3c1b5c59b6c53bf65d0d5bb5a7db3287a9a0c49",
           "size": 117386
         }
@@ -44,7 +44,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-p115-recyclebin.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-p115-recyclebin.png",
     "sha256": "22a89d260264dc252e9541534d7fbbc7c9cd826c2cc53cefe9e6d010e84fd467",
     "size": 27579
   }

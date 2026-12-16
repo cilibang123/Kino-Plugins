@@ -23,7 +23,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ying-plugins-resign-catalog-${{ github.ref }}
+  group: kino-plugins-resign-catalog-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

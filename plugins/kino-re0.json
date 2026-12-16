@@ -4,8 +4,8 @@
   "summary": "接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
   "description": "接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
   "category": "resource",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -37,7 +37,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
           "sha256": "9ce42eff9837aa177df545e067c355e2c99332ddf3e3b2d95e016a8f355562a9",
           "size": 504337
         }
@@ -45,7 +45,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-re0.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-re0.png",
     "sha256": "b1806e3474572b70f21058bca8816d0b4593c1c2a009e607ac649cdcffd01364",
     "size": 215675
   }

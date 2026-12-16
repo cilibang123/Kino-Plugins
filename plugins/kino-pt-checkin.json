@@ -4,8 +4,8 @@
   "summary": "对已勾选的 PT 站点每日自动签到与保活，兼容常见 NexusPHP 与 M-Team 站点。",
   "description": "通过主程序受控代理对已勾选 PT 站点执行每日签到与保活，支持通用 NexusPHP 与 M-Team",
   "category": "automation",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -35,7 +35,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-pt-checkin-1.0.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.1/kino-pt-checkin-1.0.0-any.kplugin",
           "sha256": "f2df771874ea1aaedbb9d55141e587b8c0e291b0ee030bbd746623e9dbff567d",
           "size": 151678
         }
@@ -43,7 +43,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-pt-checkin.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-pt-checkin.png",
     "sha256": "304097104b74ecb34f27c9ae4ed2e4c008377311e0e83be262e8143c7c80c292",
     "size": 35790
   }

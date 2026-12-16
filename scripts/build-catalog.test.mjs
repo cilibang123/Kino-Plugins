@@ -27,7 +27,7 @@ const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..
 const TEST_TMP_BASE = process.env.CANVAS_TASK_ARTIFACTS || os.tmpdir();
 
 function withTempDir(fn) {
-  const dir = mkdtempSync(path.join(TEST_TMP_BASE, "ying-plugins-test-"));
+  const dir = mkdtempSync(path.join(TEST_TMP_BASE, "kino-plugins-test-"));
   try {
     return fn(dir);
   } finally {
@@ -186,7 +186,7 @@ describe("build-catalog.mjs", () => {
       const firstRaw = readFileSync(outPath, "utf8");
       const doc = JSON.parse(firstRaw);
       assert.equal(doc.schema, 1);
-      assert.equal(doc.repository, "https://github.com/cilibang123/Ying-Plugins");
+      assert.equal(doc.repository, "https://github.com/cilibang123/Kino-Plugins");
       assert.deepEqual(
         doc.plugins.map((p) => p.id),
         ["alpha-plugin", "zeta-plugin"],
@@ -893,7 +893,7 @@ describe("plugin icon asset validation", () => {
   it("accepts valid icon metadata and rejects oversized, non-HTTPS, or unsupported extensions", () => {
     const valid = makeValidCommunityEntry({
       icon: {
-        url: "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/alice-demo-task.png",
+        url: "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/alice-demo-task.png",
         sha256: "a".repeat(64),
         size: 16384,
       },

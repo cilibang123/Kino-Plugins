@@ -4,8 +4,8 @@
   "summary": "接入自建 PanSou 盘搜服务，支持全站网盘资源快速搜索、一键转存与 115 离线下载。",
   "description": "对接自建 PanSou 盘搜 API，支持全站网盘资源搜索与交互式快捷检索面板：结果一键复制、触发 115 转存或提交 115 离线下载，完整适配 PanSou 健康与鉴权探测并在 25 秒交互预算内安全返回。",
   "category": "resource",
-  "author": "Ying",
-  "homepage": "https://github.com/cilibang123/Ying-Plugins",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
   "source": null,
   "license": "Proprietary",
   "origin": "official",
@@ -32,7 +32,7 @@
       "artifacts": [
         {
           "platform": "any",
-          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.0/kino-pansou-0.1.0-any.kplugin",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-pansou-0.1.0-any.kplugin",
           "sha256": "f43c67c9caf8d2bb4cf6b7e4d5c3371aab0ba2f311a54978a5a38fee974bab3c",
           "size": 303101
         }
@@ -40,7 +40,7 @@
     }
   ],
   "icon": {
-    "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-pansou.png",
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-pansou.png",
     "sha256": "e99ba5f9d7f1392430e5964555d3dde52c3104c0687e8f9196cc203303367ee7",
     "size": 167347
   }

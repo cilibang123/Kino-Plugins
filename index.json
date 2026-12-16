@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T16:47:12Z",
+  "generated_at": "2026-12-16T05:41:20Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Ying-Plugins",
@@ -402,29 +402,29 @@
       ]
     },
     {
-      "id": "kino-r",
-      "name": "R 渠道源",
-      "summary": "接入 R 渠道多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
-      "description": "接入 R 渠道多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
+      "id": "kino-re0",
+      "name": "RE0 资源",
+      "summary": "接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
+      "description": "接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到。",
       "category": "resource",
       "author": "Ying",
       "homepage": "https://github.com/cilibang123/Ying-Plugins",
       "source": null,
       "license": "Proprietary",
       "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-r.png",
+        "url": "https://raw.githubusercontent.com/cilibang123/Ying-Plugins/main/icons/kino-re0.png",
         "sha256": "b1806e3474572b70f21058bca8816d0b4593c1c2a009e607ac649cdcffd01364",
         "size": 215675
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.2.5",
       "versions": [
         {
-          "version": "0.1.0",
+          "version": "0.2.5",
           "prerelease": false,
-          "released_at": "2026-12-10T19:57:00Z",
+          "released_at": "2026-12-16T05:41:20Z",
           "yanked": null,
-          "notes": "Plan 111 权限同步重发（plugins-v2.0.1）：权限清单改用规范 Scope（notify:send），适配最新 Kino 宿主。",
+          "notes": "### 修复与安全\n- **无单位体积精确解析（`D1`）**：修复列表接口返回无单位数字（如 `\"53\"`、`\"119\"`）被按字节误算为 `53 B` / `119 B` 的问题；`0 < amount <= 10_000` 识别为 GiB，纯整数 `>= 1_048_576` 识别为字节，其余安全置 `None`；\n- **多渠道同账号合并与邮箱脱敏**：拉齐 `account_uid` 识别、统一以脱敏标签展示并清除搜索结果中的 `acct:u:<email>` 隐私泄露，同账号跨渠道结果不再重复分裂展示；\n- **未知积分现场只读核价与防误扣（`D5` / `AUDIT-2`）**：列表未知积分改为 `待核价`（周免余量标注 `预计周免`），点击解锁前通过只读 `/api/open/shares/:slug` 实时核价并在 `actual_unlock_points > 0` 时严格禁止周免覆盖，超 `accepted_points` 时返回精确所需积分走二次确认；同步修复按账号粒度隔离解锁缓存（`P1-1`）。",
           "runtime": "wasm",
           "min_contract": "^2.0",
           "capabilities": [
@@ -445,9 +445,9 @@
           "artifacts": [
             {
               "platform": "any",
-              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.1/kino-r-0.1.0-any.kplugin",
-              "sha256": "bbea98e5a7cf83df8ee61cf9e7f78b1925f5eb519e9e87ab47bf11803e7da9ad",
-              "size": 398846
+              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
+              "sha256": "9ce42eff9837aa177df545e067c355e2c99332ddf3e3b2d95e016a8f355562a9",
+              "size": 504337
             }
           ]
         }
@@ -658,8 +658,41 @@
         "size": 17356
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-16T05:41:20Z",
+          "yanked": null,
+          "notes": "### 修复与稳定\n- **SQLite 索引库原子升级（v1 → v2 → v3）**：修复旧版 `catalog.db` 升级时缺失 `tg_channel_resources` 等迁移表导致检索持续报错「来源暂不可用」的问题，全迁移纳入原子事务并在启动/检索路径兜底核验表结构；\n- **脱敏错误透传与频道健康状态**：采集与搜索异常返回脱敏后的清晰原因（屏蔽本机绝对路径），避免黑盒吞错。",
+          "runtime": "exec",
+          "protocol": "kprc",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.offline.submit"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "linux-x86_64",
+              "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.2/kino-tg-collector-0.1.1-linux-x86_64.kplugin",
+              "sha256": "8b9c452604ed982c700dfbe218b9b992191f8a9cea58f4e827dcfaf183109c88",
+              "size": 4771370
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,

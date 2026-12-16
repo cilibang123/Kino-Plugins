@@ -15,7 +15,7 @@
 | `kino-subtitle-n` | Fn 字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 通过在线字幕接口搜索与下载外挂字幕 |
 | `bark` | Bark 通知 | WASM 沙箱（`any`） | `notify_channel` | 通过 Bark 推送通知至 iOS / macOS 设备，支持图片与跳转链接 |
 | `webhook` | 通用 Webhook 通知 | WASM 沙箱（`any`） | `notify_channel` | 支持自定义模板与可选 HMAC-SHA256 签名的通用 HTTP Webhook 通知渠道 |
-| `kino-r` | R 渠道源 | WASM 沙箱（`any`） | `resource_source` / `view` | 接入 R 四模式网盘资源检索、积分防重安全解锁与每日自动签到 |
+| `kino-re0` | RE0 资源 | WASM 沙箱（`any`） | `resource_source` / `scheduled_task` / `view` | 接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到 |
 | `kino-tg-collector` | Telegram 资源采集器 | 原生常驻（`exec` / `kprc`） | `resource_source` / `view` | 基于 MTProto 长连接实时采集频道分享与磁力资源，内置 HTTP CONNECT 代理桥接 |
 
 ## 第二批（核心拆出、媒体补全与追更搜源 · 已上架 5 款）

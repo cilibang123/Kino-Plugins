@@ -9,8 +9,41 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.0",
+  "latest": "0.1.1",
   "versions": [
+    {
+      "version": "0.1.1",
+      "prerelease": false,
+      "released_at": "2026-12-16T05:41:20Z",
+      "yanked": null,
+      "notes": "### 修复与稳定\n- **SQLite 索引库原子升级（v1 → v2 → v3）**：修复旧版 `catalog.db` 升级时缺失 `tg_channel_resources` 等迁移表导致检索持续报错「来源暂不可用」的问题，全迁移纳入原子事务并在启动/检索路径兜底核验表结构；\n- **脱敏错误透传与频道健康状态**：采集与搜索异常返回脱敏后的清晰原因（屏蔽本机绝对路径），避免黑盒吞错。",
+      "runtime": "exec",
+      "protocol": "kprc",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "resource_source",
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "notify:send",
+          "p115.accounts.list",
+          "p115.offline.submit"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "linux-x86_64",
+          "url": "https://github.com/cilibang123/Ying-Plugins/releases/download/plugins-v2.0.2/kino-tg-collector-0.1.1-linux-x86_64.kplugin",
+          "sha256": "8b9c452604ed982c700dfbe218b9b992191f8a9cea58f4e827dcfaf183109c88",
+          "size": 4771370
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "prerelease": false,

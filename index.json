@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T19:18:37Z",
-  "signed": false,
-  "key_id": null,
+  "generated_at": "2026-12-16T19:46:38Z",
+  "signed": true,
+  "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
   "plugins": [
     {

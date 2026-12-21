@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T19:46:38Z",
+  "generated_at": "2026-12-21T18:11:52Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -448,6 +448,56 @@
               "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
               "sha256": "9ce42eff9837aa177df545e067c355e2c99332ddf3e3b2d95e016a8f355562a9",
               "size": 504337
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kino-remote-media-probe",
+      "name": "云盘与 STRM 自动探测",
+      "summary": "按所选媒体库定时或入库触发宿主探测 115 云盘与 STRM 媒体信息及缺省截图，不接触 115 凭据、零额外进程，全程服从主程序 115 风控与播片让路保护。",
+      "description": "按所选媒体库定时或入库触发宿主探测 115 云盘与 STRM 媒体信息及缺省截图，不接触 115 凭据、零额外进程，全程服从主程序 115 风控与播片让路保护。",
+      "category": "automation",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
+      "source": null,
+      "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-remote-media-probe.png",
+        "sha256": "8ccd2ad22a8d01839ce9b54355794c3629dc82799f20d1a55ce2623792b14208",
+        "size": 163650
+      },
+      "origin": "official",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "released_at": "2026-12-21T18:11:32Z",
+          "yanked": null,
+          "notes": "### 新增\n- 发布 Kino 官方纯 WebAssembly（`wasm32-wasip2`）云盘与 STRM 自动探测插件，支持动态勾选参与探测的物理媒体库并自动剔除已删库 ID；\n- 支持安全默认关闭的定时任务（`auto_probe`）、120 秒每库防抖的新片入库增量触发（`library.item.arrived`）以及 L1 视图面板与「立即触发一轮探测」动作按钮，全程服从主程序 115 风控与播片让路保护。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "diagnostics:write",
+              "library:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.3/kino-remote-media-probe-1.0.0-any.kplugin",
+              "sha256": "67ab153bc96f7df73ec370bea23f218894b97048bc05d7632956acd2bb10b60b",
+              "size": 252280
             }
           ]
         }

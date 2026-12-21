@@ -18,7 +18,7 @@
 | `kino-re0` | RE0 资源 | WASM 沙箱（`any`） | `resource_source` / `scheduled_task` / `view` | 接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到 |
 | `kino-tg-collector` | Telegram 资源采集器 | 原生常驻（`exec` / `kprc`） | `resource_source` / `view` | 基于 MTProto 长连接实时采集频道分享与磁力资源，内置 HTTP CONNECT 代理桥接 |
 
-## 第二批（核心拆出、媒体补全与追更搜源 · 已上架 5 款）
+## 第二批（核心拆出、媒体补全与追更搜源 · 已上架 6 款）
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | `kino-pansou` | 盘搜网盘搜索 | WASM 沙箱（`any`） | `resource_source` / `view` | 对接自建 PanSou 盘搜 API，支持全站资源检索与交互式视图一键转存 115 或提交 115 离线下载 |
 | `kino-douban-wish` | 豆瓣想看自动订阅 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 定时或手动同步豆瓣公开「想看」收藏并自动创建 Kino 订阅，歧义或未收录条目支持在视图一键触发原生订阅 |
 | `kino-subscribe-digest` | 订阅追更与入库日报 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 监听媒体入库、订阅满足与下载完成领域事件，按滚动时间窗定时或手动推送中文追更入库日报，并在视图支持预览、立即发送与一键跳转影片详情 |
+| `kino-remote-media-probe` | 云盘与 STRM 自动探测 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 按所选物理媒体库定时或入库触发宿主探测 115 云盘与 STRM 媒体信息及缺省截图，不接触 115 凭据、零额外进程，全程服从主程序 115 风控与播片让路保护 |
 
 ## 后续规划中（欢迎社区共建）
 

@@ -9,8 +9,40 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.5",
+  "latest": "0.2.6",
   "versions": [
+    {
+      "version": "0.2.6",
+      "prerelease": false,
+      "released_at": "2026-12-24T07:06:18Z",
+      "yanked": null,
+      "notes": "### 修复\n- **周免余量不再被轻量刷新清空**：官方渠道的 `/api/open/me` 不带周免字段，签到后和搜索前的轻量刷新会把已知余量清掉，VIP 能免费解锁的资源因此被标成付费；现在缺这几个字段时一律补查 `/vip/weekly-free-quota`。搜索前刷新的剩余时间门槛相应改为 `4500ms`，两次查询和搜索本身各占三分之一。\n- **普通账号不再被标成出错**：没有周免额度的账号查这个接口会收到 `VIP_REQUIRED`，现在当作“没有额度”，不再显示「需要 VIP 权限」，也不会每次搜索都重查。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "resource_source",
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "notify:send"
+        ],
+        "paths": [],
+        "callbacks": [
+          "oauth"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.4/kino-re0-0.2.6-any.kplugin",
+          "sha256": "ebee0d19a416a6b139ddac44ad837d68149ff06343ccd7fe205f8b47868a9ef6",
+          "size": 504552
+        }
+      ]
+    },
     {
       "version": "0.2.5",
       "prerelease": false,

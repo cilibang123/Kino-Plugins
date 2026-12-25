@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-calendar.png",
+    "sha256": "074d123805f0deda517b470cc2ffc36cdf4b0f7c6c665b72d81967bc4530e338",
+    "size": 76009
+  }
 }

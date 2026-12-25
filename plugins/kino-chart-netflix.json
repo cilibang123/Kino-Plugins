@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-netflix.png",
+    "sha256": "f8b1a75df0162020a249dd6235073a54b6ff442fcbefc3f7ef9865cf2108bd74",
+    "size": 71567
+  }
 }

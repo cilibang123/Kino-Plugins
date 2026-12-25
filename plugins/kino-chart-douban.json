@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-douban.png",
+    "sha256": "99bf92a659126c72e03643948d7e745162b4f7be9d50888c5341a0b22ea99ac7",
+    "size": 19496
+  }
 }

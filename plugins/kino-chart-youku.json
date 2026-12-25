@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-youku.png",
+    "sha256": "7f1a18dc05a97d272bdba344b3ea1ba4f5f559621e869dc4e28e8d1748fb74ce",
+    "size": 22291
+  }
 }

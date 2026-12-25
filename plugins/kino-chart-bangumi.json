@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-bangumi.png",
+    "sha256": "f5d8f686cf8b01cb0d773c9efd0927e7755d22694a24cfe25500e22ef7af5dff",
+    "size": 99416
+  }
 }

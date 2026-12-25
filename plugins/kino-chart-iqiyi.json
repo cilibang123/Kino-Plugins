@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-iqiyi.png",
+    "sha256": "31697ecb754ac8006bb7cfc18f9a3f88e9793a9831db0f7d713aa631f78c6271",
+    "size": 193062
+  }
 }

@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-tencent.png",
+    "sha256": "0d99eb3c9514c98caa4459541f089b3e7095223ebbbd90104cf9fbb9f188b0a5",
+    "size": 28406
+  }
 }

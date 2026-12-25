@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-bilibili.png",
+    "sha256": "777d23a9addbbd6a48bdffe5e7f614b91e6ee29fbbe6e1b03a47aaaa574fd171",
+    "size": 35955
+  }
 }

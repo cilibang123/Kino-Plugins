@@ -37,6 +37,7 @@ const PROVIDE_SECTION_TO_CAPABILITY = Object.freeze({
   "provides.segment-provider": "segment_provider",
   "provides.subtitle-provider": "subtitle_provider",
   "provides.resource-source": "resource_source",
+  "provides.chart-source": "chart_source",
   "provides.view": "view",
 });
 
@@ -151,6 +152,7 @@ function inferCategory(capabilities) {
   if (capabilities.includes("subtitle_provider")) return "subtitle";
   if (capabilities.includes("segment_provider")) return "media";
   if (capabilities.includes("resource_source")) return "resource";
+  if (capabilities.includes("chart_source")) return "chart";
   if (capabilities.includes("scheduled_task")) return "automation";
   return "tools";
 }

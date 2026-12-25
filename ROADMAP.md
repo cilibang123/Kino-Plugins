@@ -29,13 +29,31 @@
 | `kino-subscribe-digest` | 订阅追更与入库日报 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 监听媒体入库、订阅满足与下载完成领域事件，按滚动时间窗定时或手动推送中文追更入库日报，并在视图支持预览、立即发送与一键跳转影片详情 |
 | `kino-remote-media-probe` | 云盘与 STRM 自动探测 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 按所选物理媒体库定时或入库触发宿主探测 115 云盘与 STRM 媒体信息及缺省截图，不接触 115 凭据、零额外进程，全程服从主程序 115 风控与播片让路保护 |
 
+## 第三批（平台榜单 · 12 款）
+
+只读平台公开榜单，不需要登录。装上后，发现页左上角多一个来源，设置 › 订阅 › 订阅源里可以按榜单勾选。
+
+| 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
+| --- | --- | --- | --- | --- |
+| `kino-chart-tencent` | 腾讯视频榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、电视剧、综艺与动漫热搜榜 |
+| `kino-chart-iqiyi` | 爱奇艺榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、电视剧、综艺与动漫风云榜 |
+| `kino-chart-youku` | 优酷榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、电视剧与综艺频道页的精选排行榜 |
+| `kino-chart-bilibili` | B 站榜单 | WASM 沙箱（`any`） | `chart_source` | 番剧、国创、电影、电视剧、纪录片与综艺榜单 |
+| `kino-chart-mango` | 芒果 TV 榜单 | WASM 沙箱（`any`） | `chart_source` | 热播剧集、王牌节目与全网热播电影 |
+| `kino-chart-maoyan` | 猫眼榜单 | WASM 沙箱（`any`） | `chart_source` | 电影票房榜与全网剧集热度榜 |
+| `kino-chart-douban` | 豆瓣榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、剧集与综艺榜单，附带豆瓣编号与评分 |
+| `kino-chart-netflix` | Netflix 榜单 | WASM 沙箱（`any`） | `chart_source` | 全球每周 Top 10，分英语与非英语 |
+| `kino-chart-imdb` | IMDb 榜单 | WASM 沙箱（`any`） | `chart_source` | 热门电影、热门剧集与电影 Top 250 |
+| `kino-chart-bangumi` | Bangumi 番剧榜单 | WASM 沙箱（`any`） | `chart_source` | 本季在播番剧清单与评分 |
+| `kino-chart-calendar` | 观影日历榜单 | WASM 沙箱（`any`） | `chart_source` | 已上线的电影数字版与国内平台上线榜单 |
+| `kino-chart-tmdb` | TMDb 榜单 | WASM 沙箱（`any`） | `chart_source` | 复用主程序的 TMDb 数据，提供热门、高分与即将上映 |
+
 ## 后续规划中（欢迎社区共建）
 
 以下方向仍在规划推进中，优先以轻量 WASM 沙箱（确需长连接时采用常驻原生 `exec/kprc`）落地，并欢迎社区共同参与：
 
 | 规划方向 | 预期运行形态 | 核心能力 | 场景说明 |
 | --- | --- | --- | --- |
-| **猫眼 / TMDB 热门榜单订阅** | WASM 沙箱（`any`） | `scheduled_task` | 按评分、地区与类型过滤猫眼票房榜及 TMDB 趋势榜，定时生成追新建议或入库订阅 |
 | **PT 站内信提醒** | WASM 沙箱（`any`） | `scheduled_task` | 定时巡检已启用 PT 站点未读站内信（考核、警告、官方通知），异常直达 Kino 通知渠道 |
 | **什么值得买签到** | WASM 沙箱（`any`） | `scheduled_task` | 每日自动完成值得买日常签到与任务保活，异常时主动发送提醒 |
 | **Seerr（Overseerr / Jellyseerr）接入** | WASM 沙箱（`any`） | `scheduled_task` / `callbacks` | 双向同步 Seerr 用户的求片请求与媒体库入库状态，便于家庭/亲友协同点片 |

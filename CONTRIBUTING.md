@@ -30,8 +30,8 @@
 
 ### 分类（`category`）与能力（`capabilities`）取值
 
-- **`category`（6 选 1）**：`notify`（通知）、`subtitle`（字幕）、`media`（媒体增强/片头片尾）、`resource`（资源源）、`automation`（定时任务与自动化）、`tools`（通用工具）。
-- **`capabilities`（严格 `snake_case`）**：`notify_channel`、`scheduled_task`、`segment_provider`、`subtitle_provider`、`resource_source`、`view`。
+- **`category`（7 选 1）**：`notify`（通知）、`subtitle`（字幕）、`media`（媒体增强/片头片尾）、`resource`（资源源）、`chart`（榜单来源）、`automation`（定时任务与自动化）、`tools`（通用工具）。
+- **`capabilities`（严格 `snake_case`）**：`notify_channel`、`scheduled_task`、`segment_provider`、`subtitle_provider`、`resource_source`、`chart_source`、`view`。
 
 ---
 

@@ -48,6 +48,7 @@ const ALLOWED_CATEGORIES = new Set([
   "subtitle",
   "media",
   "resource",
+  "chart",
   "automation",
   "tools",
 ]);
@@ -59,6 +60,7 @@ const ALLOWED_CAPABILITIES = new Set([
   "segment_provider",
   "subtitle_provider",
   "resource_source",
+  "chart_source",
   "view",
 ]);
 

@@ -58,6 +58,7 @@
         "subtitle",
         "media",
         "resource",
+        "chart",
         "automation",
         "tools"
       ]
@@ -155,6 +156,7 @@
         "segment_provider",
         "subtitle_provider",
         "resource_source",
+        "chart_source",
         "view"
       ]
     },

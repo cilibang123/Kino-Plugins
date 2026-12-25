@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-calendar",
+  "name": "观影日历榜单",
+  "summary": "接入观影日历公开排期数据，提供已上线的电影数字版与国内平台上线榜单，条目附带 IMDb 编号、豆瓣编号、年份与评分。",
+  "description": "接入观影日历公开排期数据，提供已上线的电影数字版与国内平台上线榜单，条目附带 IMDb 编号、豆瓣编号、年份与评分。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入观影日历公开排期接口（`contract ^2.0`），提供电影数字版上线与国内平台上线两类已上线榜单。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-calendar-1.0.0-any.kplugin",
+          "sha256": "70ce2e45e60869ba6954f261a914df67c301e0c5a5e420c0681514d44efc723d",
+          "size": 144683
+        }
+      ]
+    }
+  ]
+}

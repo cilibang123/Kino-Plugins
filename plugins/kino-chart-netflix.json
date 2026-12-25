@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-netflix",
+  "name": "Netflix 榜单",
+  "summary": "接入 Netflix Tudum 全球每周 Top 10 公开数据，提供英语与非英语电影、剧集周榜。",
+  "description": "接入 Netflix Tudum 全球每周 Top 10 公开数据，提供英语与非英语电影、剧集周榜。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入 Netflix Tudum 全球周榜（`contract ^2.0`），支持读取英语电影、非英语电影、英语剧集与非英语剧集四类周榜。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-netflix-1.0.0-any.kplugin",
+          "sha256": "73d53ccf267f81632764830837e72594b425c0793cd4b1b7d1a606fcb6cd070a",
+          "size": 140975
+        }
+      ]
+    }
+  ]
+}

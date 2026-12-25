@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-mango",
+  "name": "芒果 TV 榜单",
+  "summary": "接入芒果 TV 公开频道推荐，提供热播剧集、王牌节目与全网热播电影榜单。",
+  "description": "接入芒果 TV 公开频道推荐，提供热播剧集、王牌节目与全网热播电影榜单。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入芒果 TV 公开频道推荐（`contract ^2.0`），支持热播剧集、王牌节目与全网热播电影，并自动清理片名后的宣传语与表情。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-mango-1.0.0-any.kplugin",
+          "sha256": "204bbb088a890ecbe73de3f4dfd4a4cb438176b2f4909f8b6c1e06aef92980fe",
+          "size": 103914
+        }
+      ]
+    }
+  ]
+}

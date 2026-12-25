@@ -1,0 +1,43 @@
+{
+  "id": "kino-chart-tmdb",
+  "name": "TMDb 榜单",
+  "summary": "复用主程序发现页 TMDb 榜单数据，为订阅源提供电影与剧集热门、高分及即将上映榜单。",
+  "description": "复用主程序发现页 TMDb 榜单数据，为订阅源提供电影与剧集热门、高分及即将上映榜单。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 复用主程序发现页 `discoverShelves` 接口提供 TMDb 榜单（`contract ^2.0`，仅用于订阅源），支持本周热门电影、高分电影、即将上映、本周热门剧集与高分剧集。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-tmdb-1.0.0-any.kplugin",
+          "sha256": "df4d2ad0c126302bb0e6090b9fcc06eaf5d13537b54c1996f804bc0a20119778",
+          "size": 88651
+        }
+      ]
+    }
+  ]
+}

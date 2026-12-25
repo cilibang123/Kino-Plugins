@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-iqiyi",
+  "name": "爱奇艺榜单",
+  "summary": "接入爱奇艺公开风云榜，提供电影、电视剧、综艺与动漫实时热度榜单。",
+  "description": "接入爱奇艺公开风云榜，提供电影、电视剧、综艺与动漫实时热度榜单。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入爱奇艺公开风云榜（`contract ^2.0`），支持读取电影、电视剧、综艺与动漫风云榜，并提取条目年份。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-iqiyi-1.0.0-any.kplugin",
+          "sha256": "04c67586ca08d9ccb315903608fc09958289939f9d25d352bc1b89c701e2c7f3",
+          "size": 254942
+        }
+      ]
+    }
+  ]
+}

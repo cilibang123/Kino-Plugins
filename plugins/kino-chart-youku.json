@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-youku",
+  "name": "优酷榜单",
+  "summary": "接入优酷电影、电视剧与综艺公开频道页的精选排行榜。",
+  "description": "接入优酷电影、电视剧与综艺公开频道页的精选排行榜。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入优酷电影（热度/上新/高分）、电视剧（飙升/高分/港剧）与综艺（新热/飙升）公开频道页精选排行榜（`contract ^2.0`），共 8 个榜单，并复用频道页会话缓存避免重复下载同一页面。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-youku-1.0.0-any.kplugin",
+          "sha256": "c830e840617f304c07a383358ec43843e18f288e56e04465494868a637b6e95e",
+          "size": 90989
+        }
+      ]
+    }
+  ]
+}

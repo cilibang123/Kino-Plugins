@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-douban",
+  "name": "豆瓣榜单",
+  "summary": "接入豆瓣公开电影、剧集与综艺榜单供订阅源使用，附带豆瓣编号、年份与评分。",
+  "description": "接入豆瓣公开电影、剧集与综艺榜单供订阅源使用，附带豆瓣编号、年份与评分。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入豆瓣公开 Rexxar 榜单（`contract ^2.0`，仅用于订阅源 `subscribe-only = true`），支持热门电影、正在上映、一周口碑、Top 250、热门剧集、国内口碑、国外口碑与热门综艺，附带豆瓣编号、年份与评分。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-douban-1.0.0-any.kplugin",
+          "sha256": "b73adcf732ab382640ae9eec70a8e7d15a42aa53f2efe68f7985fd605fa91d9d",
+          "size": 79877
+        }
+      ]
+    }
+  ]
+}

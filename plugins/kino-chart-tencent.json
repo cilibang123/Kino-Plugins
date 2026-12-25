@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-tencent",
+  "name": "腾讯视频榜单",
+  "summary": "接入腾讯视频公开热搜榜，提供电影、电视剧、综艺与动漫热搜榜单。",
+  "description": "接入腾讯视频公开热搜榜，提供电影、电视剧、综艺与动漫热搜榜单。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入腾讯视频公开热搜榜（`contract ^2.0`），支持读取电影、电视剧、综艺与动漫热搜榜。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-tencent-1.0.0-any.kplugin",
+          "sha256": "0515c1c96ebc69c6a4212230c290fd1703d96e69d3d5d509e716d8b7aa305073",
+          "size": 88467
+        }
+      ]
+    }
+  ]
+}

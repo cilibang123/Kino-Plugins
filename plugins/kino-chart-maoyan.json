@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart-maoyan",
+  "name": "猫眼榜单",
+  "summary": "接入猫眼公开电影票房榜与全网剧集热度榜。",
+  "description": "接入猫眼公开电影票房榜与全网剧集热度榜。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2026-12-25T15:47:54Z",
+      "yanked": null,
+      "notes": "### 新增\n- 接入猫眼公开电影票房榜与全网剧集热度榜（`contract ^2.0`），全网剧集热度榜内的电视剧与网剧统一归为剧集。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.1.0/kino-chart-maoyan-1.0.0-any.kplugin",
+          "sha256": "711b8ab87ecfa0d39c5cb52a537b87bf7d163c8f6704e39d1061fe88e7f6a43c",
+          "size": 93205
+        }
+      ]
+    }
+  ]
+}

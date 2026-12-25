@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T15:47:55Z",
+  "generated_at": "2026-12-25T15:48:40Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -111,6 +111,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-bangumi.png",
+        "sha256": "f5d8f686cf8b01cb0d773c9efd0927e7755d22694a24cfe25500e22ef7af5dff",
+        "size": 99416
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -152,6 +157,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-bilibili.png",
+        "sha256": "777d23a9addbbd6a48bdffe5e7f614b91e6ee29fbbe6e1b03a47aaaa574fd171",
+        "size": 35955
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -193,6 +203,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-calendar.png",
+        "sha256": "074d123805f0deda517b470cc2ffc36cdf4b0f7c6c665b72d81967bc4530e338",
+        "size": 76009
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -234,6 +249,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-douban.png",
+        "sha256": "99bf92a659126c72e03643948d7e745162b4f7be9d50888c5341a0b22ea99ac7",
+        "size": 19496
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -275,6 +295,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-imdb.png",
+        "sha256": "745eb1ddbeb3f0fa046f0b03fea7e99038948368f93d969d133bf74c0d8de3fb",
+        "size": 62600
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -316,6 +341,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-iqiyi.png",
+        "sha256": "31697ecb754ac8006bb7cfc18f9a3f88e9793a9831db0f7d713aa631f78c6271",
+        "size": 193062
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -357,6 +387,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-mango.png",
+        "sha256": "bbc67846ba6d2c87d4011f87dda917815ee277b2f0a7b4bbd8486286470bf857",
+        "size": 28467
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -398,6 +433,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-maoyan.png",
+        "sha256": "cbe75bb6670344e2c70e16bc87708edfd77882c2978357f2216424dba1d8f01e",
+        "size": 32881
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -439,6 +479,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-netflix.png",
+        "sha256": "f8b1a75df0162020a249dd6235073a54b6ff442fcbefc3f7ef9865cf2108bd74",
+        "size": 71567
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -480,6 +525,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-tencent.png",
+        "sha256": "0d99eb3c9514c98caa4459541f089b3e7095223ebbbd90104cf9fbb9f188b0a5",
+        "size": 28406
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -521,6 +571,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-tmdb.png",
+        "sha256": "ac3a5c0db1c498ab876d5b66b2c4567041c6217419d97174f22eada1a928ed7d",
+        "size": 34027
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [
@@ -564,6 +619,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart-youku.png",
+        "sha256": "7f1a18dc05a97d272bdba344b3ea1ba4f5f559621e869dc4e28e8d1748fb74ce",
+        "size": 22291
+      },
       "origin": "official",
       "latest": "1.0.0",
       "versions": [

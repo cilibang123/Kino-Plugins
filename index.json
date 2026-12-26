@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T15:48:40Z",
+  "generated_at": "2026-12-26T03:38:44Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -117,8 +117,34 @@
         "size": 99416
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐动画排名、上季新番、本年高分动画、日剧排名与欧美剧排名 5 个榜单。\n- 开放剧集片库筛选，支持按动画/日剧/欧美剧频道、排名/日期排序与年份、月份筛选及翻页。\n- 所有榜单与片库条目补齐 Bangumi 高清封面地址（`images.large`，统一转为 `https`）。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-bangumi-1.1.0-any.kplugin",
+              "sha256": "25424ff43e1722288b45d14562a04386436313618ef3e0e40f8f68609e3515c3",
+              "size": 176153
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -163,8 +189,34 @@
         "size": 35955
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增番剧、国创、电影、电视剧与纪录片五类高分榜，以及国创本周更新榜，并按热门与口碑分组。\n- 新增 B 站片库浏览（`browse`），支持电影及电视剧、番剧、国创、综艺、纪录片频道按排序、风格、地区与年份筛选翻页。\n- 所有榜单与片库条目补齐 HTTPS 竖版封面图，并解析上映年份。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-bilibili-1.1.0-any.kplugin",
+              "sha256": "72841ae609796ee830a993d8abec2228ee45b537f3f5658b1bbefbc912ffbddb",
+              "size": 135094
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -209,8 +261,34 @@
         "size": 76009
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 改进\n- 每部片都带上封面：TMDB 上找不到的片也能看到封面（需要新版 Kino）。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-calendar-1.1.0-any.kplugin",
+              "sha256": "2c014868539ad7956984fb427d643547f82c1652b27979a37ebd60d15a605fc2",
+              "size": 149786
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -255,8 +333,34 @@
         "size": 19496
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 电影新增实时热门、即将上映、高分电影、经典电影、科幻、喜剧、动作与爱情共 8 个榜单，按「热门」「口碑」「类型」分组。\n- 剧集新增实时热门、国产剧、美剧、日剧、韩剧、动画、纪录片与国外综艺共 8 个榜单，按「热门」「口碑」「地区」「类型」分组。\n- 所有榜单条目补齐豆瓣竖版封面地址（`cover.url` / `pic.large` / `pic.normal`，统一转为 `https`）。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-douban-1.1.0-any.kplugin",
+              "sha256": "1858001f2f2fc51cc1908c8815f6a86c349b4df5aa756d1f5c488105f845716b",
+              "size": 85801
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -301,8 +405,34 @@
         "size": 62600
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐剧集 Top 250、英语片高分、北美票房、热门动漫、热门韩剧、热门日剧与热门纪录片共 7 个榜单。\n- 开放 IMDb 电影与剧集片库筛选，支持按热门/评分/上映日期排序及按类型、地区、年代组合筛选与翻页（最多 10 页）。\n- 所有榜单与片库条目补齐 IMDb 竖版封面地址（`poster_url`），取 500 像素宽的小图，不拿原图。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-imdb-1.1.0-any.kplugin",
+              "sha256": "e2a858b9d9f5da1b086de903fb926cf106ca09b9b082d9802126ec7c162e3503",
+              "size": 146179
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -347,8 +477,34 @@
         "size": 193062
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐电影、电视剧、纪录片、综艺与动漫频道的飙升、必看、高分、期待、票房、地区与分类风云榜，并按热门、口碑、地区、类型分组。\n- 所有榜单条目补齐 HTTPS 竖版封面图。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-iqiyi-1.1.0-any.kplugin",
+              "sha256": "7503e08926a889a4b3b8d2dc7c3ff06d22d07042dcae29e1df628a5a7144b464",
+              "size": 262793
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -393,8 +549,34 @@
         "size": 28467
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增芒果 TV 片库浏览（`browse`），支持电影及电视剧、综艺、动漫、纪录片频道按排序、类型、地区与年份筛选翻页。\n- 所有榜单与片库条目补齐 HTTPS 竖版封面图，片库同步提取上映年份。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-mango-1.1.0-any.kplugin",
+              "sha256": "2ba39241408b0896ac681e21c4d9a6268f3611899382d62b68ae77284a347ee1",
+              "size": 124093
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -439,8 +621,34 @@
         "size": 32881
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 改进\n- 电影票房榜按上映天数补上年份，同名的片不再分不清，能认出来的更多，封面也更全。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-maoyan-1.1.0-any.kplugin",
+              "sha256": "f859c8510a8e5de571d1f5f5fb149f745eceed11d3b1b443aded63a318227ec4",
+              "size": 102916
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -485,8 +693,34 @@
         "size": 71567
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增韩国、日本、台湾、香港、美国五个地区的电影与剧集每周 Top 10 地区周榜（共 10 榜），按解析结果轻量化缓存并附带官方剧照。\n- 新增历史最热英语/非英语电影与剧集共 4 个榜单（来自 `most-popular.tsv`）。\n- 全球周榜和历史最热榜从官方榜单页带上剧照。\n- 电影与剧集榜单均按「热门」「地区」分组展示。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-netflix-1.1.0-any.kplugin",
+              "sha256": "7dee4904487340807e0e9bf7e161174b5ff39c07f336df73c1b6a168e3cb447a",
+              "size": 157226
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -531,8 +765,34 @@
         "size": 28406
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增纪录片热搜榜与少儿热搜榜。\n- 新增腾讯视频片库浏览（`browse`），支持电影及电视剧、综艺、动漫、纪录片、少儿频道按排序、类型、地区与年份筛选翻页。\n- 所有榜单与片库条目补齐 HTTPS 封面图与年份，热搜榜按条目编号优先匹配片库竖版海报与年份。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-tencent-1.1.0-any.kplugin",
+              "sha256": "292608c8c5545b0a920572b8a44e5a7c622f191c4d4b62d2331df6c76d91909c",
+              "size": 136572
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -577,8 +837,36 @@
         "size": 34027
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 复用已有 `library:read` 权限下的 `discoverBrowse` 接口，为电影新增热门、今年新片、华语/日本/韩国地区榜及科幻/动作/悬疑/喜剧/爱情/恐怖/动画/犯罪/纪录片类型榜共 14 榜。\n- 为剧集新增热门、今年新剧、国产/美剧/日剧/韩剧/英剧地区榜及动画/悬疑/科幻/喜剧/纪录片/真人秀类型榜共 13 榜。\n- 电影与剧集榜单按「热门」「口碑」「地区」「类型」分组，不新增任何权限。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-tmdb-1.1.0-any.kplugin",
+              "sha256": "a0eb3116032366ae6ca513b5c6a6c21d95fa9725ac6477d4ef2a8e3fff09fb45",
+              "size": 94323
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -625,8 +913,34 @@
         "size": 22291
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 新增\n- 从已有电影、电视剧与综艺频道页扩充 10 个榜单（港片、喜剧、动作、网络电影、即将上映、古装、独播、搞笑、歌舞、期待），共 18 个榜单，并按热门、口碑、类型与地区分组。\n- 所有榜单条目补齐 HTTPS 竖版封面图，并随频道页会话缓存一并复用。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-youku-1.1.0-any.kplugin",
+              "sha256": "17d19516b3facb7d577ee6f2c8f3d0bf0e4440bdb18bce264d5b854796571756",
+              "size": 98621
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -971,8 +1285,40 @@
         "size": 215675
       },
       "origin": "official",
-      "latest": "0.2.6",
+      "latest": "0.2.7",
       "versions": [
+        {
+          "version": "0.2.7",
+          "prerelease": false,
+          "released_at": "2026-12-26T03:38:44Z",
+          "yanked": null,
+          "notes": "### 精简\n- **移除冗余的全局「停用自动签到」配置**：自动签到的总开关已由定时任务本身控制，删除插件配置里重复的全局 `disable_auto_checkin` 开关；各账号在运行视图中的单独签到开关继续保留。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send"
+            ],
+            "paths": [],
+            "callbacks": [
+              "oauth"
+            ]
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-re0-0.2.7-any.kplugin",
+              "sha256": "4440f7328545bd1505f24710ed94f8932e783092338ece3b2c6d5ac0f8f9106d",
+              "size": 504423
+            }
+          ]
+        },
         {
           "version": "0.2.6",
           "prerelease": false,

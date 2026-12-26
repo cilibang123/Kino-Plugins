@@ -9,8 +9,36 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 复用已有 `library:read` 权限下的 `discoverBrowse` 接口，为电影新增热门、今年新片、华语/日本/韩国地区榜及科幻/动作/悬疑/喜剧/爱情/恐怖/动画/犯罪/纪录片类型榜共 14 榜。\n- 为剧集新增热门、今年新剧、国产/美剧/日剧/韩剧/英剧地区榜及动画/悬疑/科幻/喜剧/纪录片/真人秀类型榜共 13 榜。\n- 电影与剧集榜单按「热门」「口碑」「地区」「类型」分组，不新增任何权限。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-tmdb-1.1.0-any.kplugin",
+          "sha256": "a0eb3116032366ae6ca513b5c6a6c21d95fa9725ac6477d4ef2a8e3fff09fb45",
+          "size": 94323
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

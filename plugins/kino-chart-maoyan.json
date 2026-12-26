@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 改进\n- 电影票房榜按上映天数补上年份，同名的片不再分不清，能认出来的更多，封面也更全。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-maoyan-1.1.0-any.kplugin",
+          "sha256": "f859c8510a8e5de571d1f5f5fb149f745eceed11d3b1b443aded63a318227ec4",
+          "size": 102916
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

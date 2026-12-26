@@ -9,8 +9,40 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.6",
+  "latest": "0.2.7",
   "versions": [
+    {
+      "version": "0.2.7",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 精简\n- **移除冗余的全局「停用自动签到」配置**：自动签到的总开关已由定时任务本身控制，删除插件配置里重复的全局 `disable_auto_checkin` 开关；各账号在运行视图中的单独签到开关继续保留。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "resource_source",
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "notify:send"
+        ],
+        "paths": [],
+        "callbacks": [
+          "oauth"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-re0-0.2.7-any.kplugin",
+          "sha256": "4440f7328545bd1505f24710ed94f8932e783092338ece3b2c6d5ac0f8f9106d",
+          "size": 504423
+        }
+      ]
+    },
     {
       "version": "0.2.6",
       "prerelease": false,

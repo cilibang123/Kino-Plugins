@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 改进\n- 每部片都带上封面：TMDB 上找不到的片也能看到封面（需要新版 Kino）。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-calendar-1.1.0-any.kplugin",
+          "sha256": "2c014868539ad7956984fb427d643547f82c1652b27979a37ebd60d15a605fc2",
+          "size": 149786
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

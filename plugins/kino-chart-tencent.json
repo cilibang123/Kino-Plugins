@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增纪录片热搜榜与少儿热搜榜。\n- 新增腾讯视频片库浏览（`browse`），支持电影及电视剧、综艺、动漫、纪录片、少儿频道按排序、类型、地区与年份筛选翻页。\n- 所有榜单与片库条目补齐 HTTPS 封面图与年份，热搜榜按条目编号优先匹配片库竖版海报与年份。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-tencent-1.1.0-any.kplugin",
+          "sha256": "292608c8c5545b0a920572b8a44e5a7c622f191c4d4b62d2331df6c76d91909c",
+          "size": 136572
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

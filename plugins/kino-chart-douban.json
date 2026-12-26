@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 电影新增实时热门、即将上映、高分电影、经典电影、科幻、喜剧、动作与爱情共 8 个榜单，按「热门」「口碑」「类型」分组。\n- 剧集新增实时热门、国产剧、美剧、日剧、韩剧、动画、纪录片与国外综艺共 8 个榜单，按「热门」「口碑」「地区」「类型」分组。\n- 所有榜单条目补齐豆瓣竖版封面地址（`cover.url` / `pic.large` / `pic.normal`，统一转为 `https`）。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-douban-1.1.0-any.kplugin",
+          "sha256": "1858001f2f2fc51cc1908c8815f6a86c349b4df5aa756d1f5c488105f845716b",
+          "size": 85801
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补齐动画排名、上季新番、本年高分动画、日剧排名与欧美剧排名 5 个榜单。\n- 开放剧集片库筛选，支持按动画/日剧/欧美剧频道、排名/日期排序与年份、月份筛选及翻页。\n- 所有榜单与片库条目补齐 Bangumi 高清封面地址（`images.large`，统一转为 `https`）。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-bangumi-1.1.0-any.kplugin",
+          "sha256": "25424ff43e1722288b45d14562a04386436313618ef3e0e40f8f68609e3515c3",
+          "size": 176153
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

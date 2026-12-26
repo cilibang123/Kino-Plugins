@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增韩国、日本、台湾、香港、美国五个地区的电影与剧集每周 Top 10 地区周榜（共 10 榜），按解析结果轻量化缓存并附带官方剧照。\n- 新增历史最热英语/非英语电影与剧集共 4 个榜单（来自 `most-popular.tsv`）。\n- 全球周榜和历史最热榜从官方榜单页带上剧照。\n- 电影与剧集榜单均按「热门」「地区」分组展示。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-netflix-1.1.0-any.kplugin",
+          "sha256": "7dee4904487340807e0e9bf7e161174b5ff39c07f336df73c1b6a168e3cb447a",
+          "size": 157226
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

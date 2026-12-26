@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增芒果 TV 片库浏览（`browse`），支持电影及电视剧、综艺、动漫、纪录片频道按排序、类型、地区与年份筛选翻页。\n- 所有榜单与片库条目补齐 HTTPS 竖版封面图，片库同步提取上映年份。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-mango-1.1.0-any.kplugin",
+          "sha256": "2ba39241408b0896ac681e21c4d9a6268f3611899382d62b68ae77284a347ee1",
+          "size": 124093
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

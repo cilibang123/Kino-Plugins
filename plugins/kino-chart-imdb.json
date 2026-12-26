@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补齐剧集 Top 250、英语片高分、北美票房、热门动漫、热门韩剧、热门日剧与热门纪录片共 7 个榜单。\n- 开放 IMDb 电影与剧集片库筛选，支持按热门/评分/上映日期排序及按类型、地区、年代组合筛选与翻页（最多 10 页）。\n- 所有榜单与片库条目补齐 IMDb 竖版封面地址（`poster_url`），取 500 像素宽的小图，不拿原图。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-imdb-1.1.0-any.kplugin",
+          "sha256": "e2a858b9d9f5da1b086de903fb926cf106ca09b9b082d9802126ec7c162e3503",
+          "size": 146179
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

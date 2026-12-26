@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
   "versions": [
+    {
+      "version": "1.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T03:38:44Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补齐电影、电视剧、纪录片、综艺与动漫频道的飙升、必看、高分、期待、票房、地区与分类风云榜，并按热门、口碑、地区、类型分组。\n- 所有榜单条目补齐 HTTPS 竖版封面图。\n\n### 修复\n- 片名带“普通话”“中配版”“合集”这类尾巴时，按剧名认片。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.2.0/kino-chart-iqiyi-1.1.0-any.kplugin",
+          "sha256": "7503e08926a889a4b3b8d2dc7c3ff06d22d07042dcae29e1df628a5a7144b464",
+          "size": 262793
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

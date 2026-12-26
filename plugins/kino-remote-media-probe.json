@@ -9,8 +9,38 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "versions": [
+    {
+      "version": "1.0.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "diagnostics:write",
+          "library:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-remote-media-probe-1.0.1-any.kplugin",
+          "sha256": "d51aedf4960fdac0c72307f4d5ef1a9e9ab083db871cf6dc6ce96cb2db616f3c",
+          "size": 252730
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

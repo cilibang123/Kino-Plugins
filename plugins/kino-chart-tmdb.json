@@ -9,8 +9,36 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.2.0",
+  "latest": "1.2.1",
   "versions": [
+    {
+      "version": "1.2.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-tmdb-1.2.1-any.kplugin",
+          "sha256": "d5291feeb19f84a4e8412872965889d06ce467f601e3f6d72597d405b88336f3",
+          "size": 93367
+        }
+      ]
+    },
     {
       "version": "1.2.0",
       "prerelease": false,

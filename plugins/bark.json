@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "versions": [
+    {
+      "version": "1.0.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "notify_channel"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/bark-1.0.1-any.kplugin",
+          "sha256": "19391c246b23bcc544da1cd623896b37e9dae53ab5381e8315d6280db8344fd0",
+          "size": 73035
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

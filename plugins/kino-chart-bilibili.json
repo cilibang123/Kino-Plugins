@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.2.0",
+  "latest": "1.2.1",
   "versions": [
+    {
+      "version": "1.2.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-bilibili-1.2.1-any.kplugin",
+          "sha256": "f75f3dd472c7653d68d6203aa0bed21dee1453b6d9edcadd8b127ee65a1a6a63",
+          "size": 138716
+        }
+      ]
+    },
     {
       "version": "1.2.0",
       "prerelease": false,

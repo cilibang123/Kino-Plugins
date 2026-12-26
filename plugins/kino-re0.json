@@ -9,8 +9,40 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.7",
+  "latest": "0.2.8",
   "versions": [
+    {
+      "version": "0.2.8",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：每轮开始范围、每个账号/站点结果、跳过原因、失败原因与排查建议，以及结束汇总都改成清晰中文记录。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "resource_source",
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "notify:send"
+        ],
+        "paths": [],
+        "callbacks": [
+          "oauth"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-re0-0.2.8-any.kplugin",
+          "sha256": "90cdc80277beb6113b226897efac4b3df747794c1cc525dcc2c4d86180a678b8",
+          "size": 505270
+        }
+      ]
+    },
     {
       "version": "0.2.7",
       "prerelease": false,

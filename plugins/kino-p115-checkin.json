@@ -9,8 +9,38 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "versions": [
+    {
+      "version": "1.0.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：每轮开始范围、每个账号/站点结果、跳过原因、失败原因与排查建议，以及结束汇总都改成清晰中文记录。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "scheduled_task"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "notify:send",
+          "p115.accounts.list",
+          "p115:proxy"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-p115-checkin-1.0.1-any.kplugin",
+          "sha256": "baef0e07c578a83f3932fa29dd0c65424f68258b402ab2902048d768483260bb",
+          "size": 133863
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

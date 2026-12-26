@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T12:01:33Z",
+  "generated_at": "2026-12-26T19:50:42Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -21,8 +21,34 @@
         "size": 11132
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "notify_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/bark-1.0.1-any.kplugin",
+              "sha256": "19391c246b23bcc544da1cd623896b37e9dae53ab5381e8315d6280db8344fd0",
+              "size": 73035
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -67,8 +93,38 @@
         "size": 123438
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-ai-translator-0.1.1-any.kplugin",
+              "sha256": "a25c5eee0b46a7c50f8c2790eda79c2c5a925789296b792ce986ea4ab103f858",
+              "size": 333748
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -117,8 +173,34 @@
         "size": 99416
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-bangumi-1.2.1-any.kplugin",
+              "sha256": "b1504210e41ed0f4ab650f75d169910b57586b67b0acc28ad503d31d4138a747",
+              "size": 177180
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -215,8 +297,34 @@
         "size": 35955
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-bilibili-1.2.1-any.kplugin",
+              "sha256": "f75f3dd472c7653d68d6203aa0bed21dee1453b6d9edcadd8b127ee65a1a6a63",
+              "size": 138716
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -313,8 +421,34 @@
         "size": 76009
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-calendar-1.2.1-any.kplugin",
+              "sha256": "c2bbf1be7756f915487a9957f474b67358ae16d5b9a08c72295a4d5c0f86b170",
+              "size": 151843
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -411,8 +545,34 @@
         "size": 19496
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-douban-1.2.1-any.kplugin",
+              "sha256": "3ce81d3f6a343d813903eb135e90c723d8b34f052bfc040e58952721797474c9",
+              "size": 89696
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -509,8 +669,34 @@
         "size": 62600
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-imdb-1.2.1-any.kplugin",
+              "sha256": "b6c771bfc7fae69cd434f20353e8644b2f26bade300aede9850be806e76920ec",
+              "size": 148011
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -607,8 +793,34 @@
         "size": 193062
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-iqiyi-1.2.1-any.kplugin",
+              "sha256": "00b56824a232094e70ce897cada6e8c07ab016ff18699218842a74f9f82d0662",
+              "size": 266216
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -705,8 +917,34 @@
         "size": 28467
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-mango-1.2.1-any.kplugin",
+              "sha256": "b85afbc869c4f89a32c0c3d0dbc71ebc763df5cbab36541706d968abe5c994b0",
+              "size": 127689
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -803,8 +1041,34 @@
         "size": 32881
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-maoyan-1.2.1-any.kplugin",
+              "sha256": "81da50ec7d6c08a3d635e73873c061f530c3c32e94e1af29575aa178a1cd90f5",
+              "size": 126773
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -901,8 +1165,34 @@
         "size": 71567
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-netflix-1.2.1-any.kplugin",
+              "sha256": "0f431bb56207d88ba9211baeafc89af04ea2fe53c54f50470d6e9bcfdd5efb33",
+              "size": 159744
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -999,8 +1289,34 @@
         "size": 28406
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-tencent-1.2.1-any.kplugin",
+              "sha256": "b0cbfd837f8073f42718b1e2e4dd8a23f9437bbda344dd93006367b87337bba4",
+              "size": 140712
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -1097,8 +1413,36 @@
         "size": 34027
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-tmdb-1.2.1-any.kplugin",
+              "sha256": "d5291feeb19f84a4e8412872965889d06ce467f601e3f6d72597d405b88336f3",
+              "size": 93367
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -1201,8 +1545,34 @@
         "size": 22291
       },
       "origin": "official",
-      "latest": "1.2.0",
+      "latest": "1.2.1",
       "versions": [
+        {
+          "version": "1.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-youku-1.2.1-any.kplugin",
+              "sha256": "3a15129b39ed5402bc0d51550a37c13fee7e978761556c763eb3f888293a87b0",
+              "size": 99688
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "prerelease": false,
@@ -1299,8 +1669,38 @@
         "size": 111815
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-douban-cn-0.1.1-any.kplugin",
+              "sha256": "9effe265231ff86005ba379a9f0106ec5fa34c08ac400cca04a50e075ac06c6f",
+              "size": 361618
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -1349,8 +1749,40 @@
         "size": 152298
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "notify:send",
+              "subscriptions:read",
+              "subscriptions:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-douban-wish-0.1.1-any.kplugin",
+              "sha256": "9e7e90397a22aa172cb8f16e5d4785b0a387f235522067e438a9f30122a6a535",
+              "size": 293565
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -1401,8 +1833,38 @@
         "size": 26821
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每轮开始范围、每个账号/站点结果、跳过原因、失败原因与排查建议，以及结束汇总都改成清晰中文记录。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115:proxy"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-p115-checkin-1.0.1-any.kplugin",
+              "sha256": "baef0e07c578a83f3932fa29dd0c65424f68258b402ab2902048d768483260bb",
+              "size": 133863
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -1451,8 +1913,39 @@
         "size": 27579
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.recyclebin.list",
+              "p115:recyclebin"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-p115-recyclebin-1.0.1-any.kplugin",
+              "sha256": "a68d365c54808fc1f4ca546d3be9104591ccb72949b5fd1748ef5d3c5df7bed9",
+              "size": 118965
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -1502,8 +1995,35 @@
         "size": 167347
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "resource_source",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-pansou-0.1.1-any.kplugin",
+              "sha256": "e48843fbd262d77abf9c49b6ad3660c2a21537ca3a0424a49e2fea6feb55707d",
+              "size": 304536
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -1549,8 +2069,38 @@
         "size": 35790
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每轮开始范围、每个账号/站点结果、跳过原因、失败原因与排查建议，以及结束汇总都改成清晰中文记录。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "sources.pt.list",
+              "sources:pt"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-pt-checkin-1.0.1-any.kplugin",
+              "sha256": "75020de2ed1e008c900ef72f0aff18f5d1978477578eb48ef3ee84d253dc1cd4",
+              "size": 171096
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -1599,8 +2149,40 @@
         "size": 215675
       },
       "origin": "official",
-      "latest": "0.2.7",
+      "latest": "0.2.8",
       "versions": [
+        {
+          "version": "0.2.8",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每轮开始范围、每个账号/站点结果、跳过原因、失败原因与排查建议，以及结束汇总都改成清晰中文记录。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send"
+            ],
+            "paths": [],
+            "callbacks": [
+              "oauth"
+            ]
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-re0-0.2.8-any.kplugin",
+              "sha256": "90cdc80277beb6113b226897efac4b3df747794c1cc525dcc2c4d86180a678b8",
+              "size": 505270
+            }
+          ]
+        },
         {
           "version": "0.2.7",
           "prerelease": false,
@@ -1715,8 +2297,38 @@
         "size": 163650
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "diagnostics:write",
+              "library:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-remote-media-probe-1.0.1-any.kplugin",
+              "sha256": "d51aedf4960fdac0c72307f4d5ef1a9e9ab083db871cf6dc6ce96cb2db616f3c",
+              "size": 252730
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -1765,8 +2377,39 @@
         "size": 153096
       },
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read",
+              "notify:send",
+              "subscriptions:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-subscribe-digest-0.1.1-any.kplugin",
+              "sha256": "02580f214b4f15f275dc55fcf4b2f64ec9e95a865dec0d0894ba28046489b9e0",
+              "size": 268196
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -1816,8 +2459,34 @@
         "size": 190123
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清用了哪个搜索词、是否换备用词、原始拿到几条、按集数/时长/格式过滤掉几条，以及实际下载了哪一条字幕。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-subtitle-assrt-1.0.1-any.kplugin",
+              "sha256": "d7eb231294ecdc6217bbc561513def0fb58648bad092657f2179173dd90a0896",
+              "size": 271125
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -1908,8 +2577,34 @@
         "size": 124527
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：现在会写清用了哪个搜索词、是否换备用词、原始拿到几条、按集数/时长/格式过滤掉几条，以及实际下载了哪一条字幕。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-subtitle-xunlei-1.0.1-any.kplugin",
+              "sha256": "37273025decf790888062a8a00d958e692d7eed609142ccd6f5175003a88d8e3",
+              "size": 202386
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -2040,8 +2735,34 @@
         "size": 85213
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "segment_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-theintrodb-1.0.1-any.kplugin",
+              "sha256": "282b461c463cd9313a4ca58cb929619b60455368164dfc61f46597e64c303793",
+              "size": 142669
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
@@ -2086,8 +2807,34 @@
         "size": 35021
       },
       "origin": "official",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "released_at": "2026-12-26T19:50:41Z",
+          "yanked": null,
+          "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "notify_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/webhook-1.0.1-any.kplugin",
+              "sha256": "1a98f972308ff446f8b996c95928a061935fc5a0596262b58bedf441ef86017e",
+              "size": 109832
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "prerelease": false,

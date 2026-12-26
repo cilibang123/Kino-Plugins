@@ -9,8 +9,39 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.0",
+  "latest": "0.1.1",
   "versions": [
+    {
+      "version": "0.1.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read",
+          "notify:send",
+          "subscriptions:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-subscribe-digest-0.1.1-any.kplugin",
+          "sha256": "02580f214b4f15f275dc55fcf4b2f64ec9e95a865dec0d0894ba28046489b9e0",
+          "size": 268196
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "prerelease": false,

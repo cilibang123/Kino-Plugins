@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.2.0",
+  "latest": "1.2.1",
   "versions": [
+    {
+      "version": "1.2.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：现在会写清是否命中缓存、翻了几页、过滤丢弃了几条和原因，页面结构识别不出时也会直接提示卡在哪一步。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-chart-mango-1.2.1-any.kplugin",
+          "sha256": "b85afbc869c4f89a32c0c3d0dbc71ebc763df5cbab36541706d968abe5c994b0",
+          "size": 127689
+        }
+      ]
+    },
     {
       "version": "1.2.0",
       "prerelease": false,

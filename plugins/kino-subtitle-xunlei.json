@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "versions": [
+    {
+      "version": "1.0.1",
+      "prerelease": false,
+      "released_at": "2026-12-26T19:50:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：现在会写清用了哪个搜索词、是否换备用词、原始拿到几条、按集数/时长/格式过滤掉几条，以及实际下载了哪一条字幕。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "subtitle_provider"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.1/kino-subtitle-xunlei-1.0.1-any.kplugin",
+          "sha256": "37273025decf790888062a8a00d958e692d7eed609142ccd6f5175003a88d8e3",
+          "size": 202386
+        }
+      ]
+    },
     {
       "version": "1.0.0",
       "prerelease": false,

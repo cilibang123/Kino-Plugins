@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-tmdb",
   "name": "TMDb 榜单",
-  "summary": "复用主程序发现页 TMDb 榜单数据，为订阅源提供电影与剧集热门、高分及即将上映榜单。",
-  "description": "复用主程序发现页 TMDb 榜单数据，为订阅源提供电影与剧集热门、高分及即将上映榜单。",
+  "summary": "复用主程序发现页 TMDb 榜单与筛选接口，为订阅源提供 32 个电影与剧集热门、口碑、地区及类型榜单。",
+  "description": "复用主程序发现页 TMDb 榜单与筛选接口，为订阅源提供 32 个电影与剧集热门、口碑、地区及类型榜单。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

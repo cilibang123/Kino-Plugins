@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-bilibili",
   "name": "B 站榜单",
-  "summary": "接入哔哩哔哩公开正版影视排行榜，提供番剧、国创、电影、电视剧、纪录片与综艺榜单。",
-  "description": "接入哔哩哔哩公开正版影视排行榜，提供番剧、国创、电影、电视剧、纪录片与综艺榜单。",
+  "summary": "接入哔哩哔哩公开正版影视榜单与片库筛选，提供番剧、国创、电影、电视剧、纪录片与综艺的热门、高分榜及片库浏览。",
+  "description": "接入哔哩哔哩公开正版影视榜单与片库筛选，提供番剧、国创、电影、电视剧、纪录片与综艺的热门、高分榜及片库浏览。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

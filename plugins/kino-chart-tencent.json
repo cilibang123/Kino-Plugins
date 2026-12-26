@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-tencent",
   "name": "腾讯视频榜单",
-  "summary": "接入腾讯视频公开热搜榜，提供电影、电视剧、综艺与动漫热搜榜单。",
-  "description": "接入腾讯视频公开热搜榜，提供电影、电视剧、综艺与动漫热搜榜单。",
+  "summary": "接入腾讯视频公开热搜榜与片库筛选，提供电影、电视剧、综艺、动漫、纪录片与少儿榜单及全片库浏览。",
+  "description": "接入腾讯视频公开热搜榜与片库筛选，提供电影、电视剧、综艺、动漫、纪录片与少儿榜单及全片库浏览。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

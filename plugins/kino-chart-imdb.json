@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-imdb",
   "name": "IMDb 榜单",
-  "summary": "接入 IMDb 公开片单接口，提供热门电影、热门剧集与电影 Top 250 榜单，条目附带 IMDb 编号、年份与评分。",
-  "description": "接入 IMDb 公开片单接口，提供热门电影、热门剧集与电影 Top 250 榜单，条目附带 IMDb 编号、年份与评分。",
+  "summary": "接入 IMDb 公开片单与检索接口，提供电影、剧集、北美票房、动漫、韩日剧与纪录片榜单，并支持按类型、地区与年代筛选片库，附带 IMDb 编号、年份、评分与封面。",
+  "description": "接入 IMDb 公开片单与检索接口，提供电影、剧集、北美票房、动漫、韩日剧与纪录片榜单，并支持按类型、地区与年代筛选片库，附带 IMDb 编号、年份、评分与封面。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

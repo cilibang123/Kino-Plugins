@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-iqiyi",
   "name": "爱奇艺榜单",
-  "summary": "接入爱奇艺公开风云榜，提供电影、电视剧、综艺与动漫实时热度榜单。",
-  "description": "接入爱奇艺公开风云榜，提供电影、电视剧、综艺与动漫实时热度榜单。",
+  "summary": "接入爱奇艺公开风云榜，提供电影、电视剧、纪录片、综艺与动漫的热播、飙升、高分及分类榜单。",
+  "description": "接入爱奇艺公开风云榜，提供电影、电视剧、纪录片、综艺与动漫的热播、飙升、高分及分类榜单。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-mango",
   "name": "芒果 TV 榜单",
-  "summary": "接入芒果 TV 公开频道推荐，提供热播剧集、王牌节目与全网热播电影榜单。",
-  "description": "接入芒果 TV 公开频道推荐，提供热播剧集、王牌节目与全网热播电影榜单。",
+  "summary": "接入芒果 TV 公开频道推荐与片库筛选，提供热播剧集、王牌节目、全网热播电影榜单及全片库浏览。",
+  "description": "接入芒果 TV 公开频道推荐与片库筛选，提供热播剧集、王牌节目、全网热播电影榜单及全片库浏览。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

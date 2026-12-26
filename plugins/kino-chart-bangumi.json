@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-bangumi",
   "name": "Bangumi 番剧榜单",
-  "summary": "接入 Bangumi 每日放送公开接口，提供本季在播番剧清单与评分。",
-  "description": "接入 Bangumi 每日放送公开接口，提供本季在播番剧清单与评分。",
+  "summary": "接入 Bangumi 公开接口，提供本季在播、上季新番、本年高分动画、动画排名与日剧/欧美剧排名，并支持动画剧场版及剧集片库按频道、排序与年月筛选，附带评分与封面。",
+  "description": "接入 Bangumi 公开接口，提供本季在播、上季新番、本年高分动画、动画排名与日剧/欧美剧排名，并支持动画剧场版及剧集片库按频道、排序与年月筛选，附带评分与封面。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

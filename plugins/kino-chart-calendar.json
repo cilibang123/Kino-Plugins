@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T12:00:40Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增「即将上线」榜单：汇总今天以后的电影数字版与国内平台排期，按上线日期从近到远排列。\n- 新增「实体碟发行」榜单：单独收录观影日历中的实体碟发行排期。\n- 全部 4 个榜单统一归入「热门」分组并适配翻页合同。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-calendar-1.2.0-any.kplugin",
+          "sha256": "943236dc3ae395ff485e7c265c001791d4285e4a6992705166bc415dec6d73b7",
+          "size": 150884
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "prerelease": false,

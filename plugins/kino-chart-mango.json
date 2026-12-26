@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T12:00:40Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增最热电影、最热剧集、最热综艺、最热动漫、最热纪录片、最热少儿 6 张最热榜单，支持按页无截断拉取（每页 80 部），均带竖版封面与年份；保留原有 3 张频道推荐榜。\n- 统一剧集与电影榜单分组（剧集 / 综艺 / 动漫 / 纪录片 / 少儿；电影：热门）。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-mango-1.2.0-any.kplugin",
+          "sha256": "75df31e7053b00e774822aa70d3ba630ca9f8372985b5b3b552596a1bda3980c",
+          "size": 123892
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "prerelease": false,

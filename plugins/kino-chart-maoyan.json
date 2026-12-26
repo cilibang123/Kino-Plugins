@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T12:00:40Z",
+      "yanked": null,
+      "notes": "### 新增\n- 电影新增最想看、正在热映、即将上映与最受好评共 4 个官方公开榜单，翻页读全并附带封面、年份与评分。\n- 电影票房榜与全网剧集热度榜批量补齐猫眼竖版封面与上映/开播年份（补封面失败不影响榜单返回）。\n\n### 改进\n- 电影榜按「热门」「口碑」分组，剧集热度榜归入「剧集」组。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-maoyan-1.2.0-any.kplugin",
+          "sha256": "eac595c2043323072939c6131a33ee638c4eeb76f09f9cabeb1fba6bc0676dc5",
+          "size": 125938
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "prerelease": false,

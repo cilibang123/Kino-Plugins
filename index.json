@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T03:39:41Z",
+  "generated_at": "2026-12-26T12:00:41Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -117,8 +117,34 @@
         "size": 99416
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐 Bangumi 官方全部动画与三次元分类及地区排名：电影新增「剧场版动画」「三次元电影」，剧集新增「TV 动画」「OVA」「WEB 动画」「其他动画」「三次元排名」「华语剧排名」「电视剧」「综艺」「演出」「其他三次元」，共提供 18 个榜单并统一分组。\n- 片库筛选同步补齐上述全部动画与三次元频道。\n\n### 改进\n- 全部排名榜单改为按页读取直到平台末尾，「本季在播」第 1 页一次读全。\n- 排名榜单和片库改读 Bangumi 新网站的接口，一页从十几秒缩短到一秒左右；「其他动画」「其他三次元」两张榜新接口没有，仍用原接口。\n- 发现页里的来源名从「Bangumi 番剧」改成「Bangumi」，手机上放得下。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-bangumi-1.2.0-any.kplugin",
+              "sha256": "b7bbbbe7aaeb32e46a1c3d183bace746b83f442f39247966d905b6793911a39b",
+              "size": 178050
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -189,8 +215,34 @@
         "size": 35955
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增「番剧本周更新」「综艺高分榜」「短剧榜」，共接入 15 张正版影视榜单。\n- 高分榜与短剧榜改为按页无截断拉取（高分榜每页 100 部、短剧榜每页 50 部），直到平台没有下一页为止。\n- 统一剧集与电影榜单分组（剧集 / 短剧 / 综艺 / 动漫 / 纪录片，番剧与国创归入动漫；电影：热门 / 口碑）。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-bilibili-1.2.0-any.kplugin",
+              "sha256": "e9630e96cfcd296ac40d521b1cf971dd9c3fdfc07799c6856d8712a41f6ba478",
+              "size": 135697
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -261,8 +313,34 @@
         "size": 76009
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增「即将上线」榜单：汇总今天以后的电影数字版与国内平台排期，按上线日期从近到远排列。\n- 新增「实体碟发行」榜单：单独收录观影日历中的实体碟发行排期。\n- 全部 4 个榜单统一归入「热门」分组并适配翻页合同。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-calendar-1.2.0-any.kplugin",
+              "sha256": "943236dc3ae395ff485e7c265c001791d4285e4a6992705166bc415dec6d73b7",
+              "size": 150884
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -333,8 +411,34 @@
         "size": 19496
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐豆瓣公开合集：电影新增「最新电影」，剧集与综艺新增「热门综艺」「综艺」「国内口碑综艺」「国外口碑综艺」，共提供 29 个榜单。\n\n### 改进\n- 所有榜单按官方 `total` 总数自动翻页读全（如热门电影、高分电影、经典电影、Top 250、热门剧集等不再停留在第一页 50 部），中途翻页失败整张报错、不返回半截数据。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-douban-1.2.0-any.kplugin",
+              "sha256": "76f5458318137be7ff4a4eda6dd693dd1761d58cf185308ca64bd3885a271152",
+              "size": 86752
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -405,8 +509,34 @@
         "size": 62600
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐 IMDb 全部官方榜单：新增最低分 Top 100、印度高分 Top 250、马拉雅拉姆语高分、泰米尔语高分与泰卢固语高分。\n- 按 IMDb 官方完整影视类型补齐 26 个电影类型榜与 26 个剧集类型榜（共 66 榜），统一按「热门」「口碑」「类型」「地区」分组。\n\n### 改进\n- 类型榜与地区榜支持游标缓存按页持续翻页（每页 50 部），直到平台没有下一页；同步放开片库浏览 10 页上限并补齐筛选类型选项。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-imdb-1.2.0-any.kplugin",
+              "sha256": "dfd9398a0b002b8d53645b8757719cd121b3fc2d84940efd3075bfc9f7a3c944",
+              "size": 146256
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -477,8 +607,34 @@
         "size": 193062
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 全部榜单改走爱奇艺分页榜单接口并翻页读完（常见榜单从首屏 25 部扩充至完整 125 部，附带竖版封面与年份）。\n- 按官方榜单导航补齐电影、剧集、动漫的免费/热搜/N刷/云影院票房榜，以及少儿（13 榜）、短剧（12 榜）、中剧（10 榜）与漫剧（4 榜），共 119 张影视榜单。\n\n### 改进\n- 剧集类榜单统一按「剧集」「短剧」「综艺」「动漫」「纪录片」「少儿」分组，每组内风云、飙升、必看、高分排在前面。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-iqiyi-1.2.0-any.kplugin",
+              "sha256": "2aba795776cbbc191c551c613e7e763644913cbb39226f9d34ce445d68a0fafc",
+              "size": 264258
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -549,8 +705,34 @@
         "size": 28467
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增最热电影、最热剧集、最热综艺、最热动漫、最热纪录片、最热少儿 6 张最热榜单，支持按页无截断拉取（每页 80 部），均带竖版封面与年份；保留原有 3 张频道推荐榜。\n- 统一剧集与电影榜单分组（剧集 / 综艺 / 动漫 / 纪录片 / 少儿；电影：热门）。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-mango-1.2.0-any.kplugin",
+              "sha256": "75df31e7053b00e774822aa70d3ba630ca9f8372985b5b3b552596a1bda3980c",
+              "size": 123892
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -621,8 +803,34 @@
         "size": 32881
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 电影新增最想看、正在热映、即将上映与最受好评共 4 个官方公开榜单，翻页读全并附带封面、年份与评分。\n- 电影票房榜与全网剧集热度榜批量补齐猫眼竖版封面与上映/开播年份（补封面失败不影响榜单返回）。\n\n### 改进\n- 电影榜按「热门」「口碑」分组，剧集热度榜归入「剧集」组。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-maoyan-1.2.0-any.kplugin",
+              "sha256": "eac595c2043323072939c6131a33ee638c4eeb76f09f9cabeb1fba6bc0676dc5",
+              "size": 125938
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -693,8 +901,34 @@
         "size": 71567
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 国家与地区周榜从 5 个补齐至 Netflix 官方全部 93 个现行国家与地区（电影与剧集各 1 张，共 194 个榜单），覆盖亚太、欧洲、北美、拉美、中东和非洲。\n- 国家与地区名统一改为中文，中国台湾、中国香港、日本、韩国、美国、英国等常用地区排在各组最前。\n\n### 改进\n- 适配新版翻页合同，并放宽全球榜与官方页封面匹配（兼容标点与引号差异）。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-netflix-1.2.0-any.kplugin",
+              "sha256": "4fd2d24bb230d5d0c6cde43ec319c6891887888f0ec06d012de40ab271bbbc2d",
+              "size": 160669
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -765,8 +999,34 @@
         "size": 28406
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增「短剧热搜榜」，完整覆盖腾讯视频 7 个影视热搜频道。\n- 统一剧集与电影榜单分组（剧集 / 短剧 / 综艺 / 动漫 / 纪录片 / 少儿；电影：热门）。\n\n### 优化\n- 热搜榜按平台总条数完整翻页读取，页间加入平滑间隔，中途页失败整张重试避免返回半张榜。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-tencent-1.2.0-any.kplugin",
+              "sha256": "79e56ace8e808ca198c968cff6a1e7f6e2043bb5c8ae557d37051e34fbe3cc2f",
+              "size": 137415
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -837,8 +1097,36 @@
         "size": 34027
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补齐 TMDb 全部 19 个电影类型（新增冒险、剧情、家庭、奇幻、历史、音乐、电视电影、惊悚、战争、西部）与全部 16 个剧集类型（新增动作冒险、犯罪、剧情、家庭、儿童、新闻、肥皂剧、脱口秀、战争政治、西部）。\n- 补齐常用国家与地区榜：电影新增中国大陆、中国香港、中国台湾、美国、英国、法国、德国、意大利、西班牙、印度、泰国、加拿大、澳大利亚、俄罗斯；剧集新增港剧、台剧、泰剧、法剧、德剧、意大利剧、西班牙剧、印度剧、加拿大剧、澳大利亚剧、俄剧。共提供 77 个榜单。\n\n### 改进\n- 官方榜单与类型/地区榜全部按页返回并放开页数上限（移除最多 3 页限制），由平台返回是否有下一页。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-tmdb-1.2.0-any.kplugin",
+              "sha256": "1466f400ddfb7ed9ce675b476a8d4dc9f40784c09241de3b86af579ce43a09dd",
+              "size": 96179
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,
@@ -913,8 +1201,34 @@
         "size": 22291
       },
       "origin": "official",
-      "latest": "1.1.0",
+      "latest": "1.2.0",
       "versions": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-26T12:00:40Z",
+          "yanked": null,
+          "notes": "### 新增\n- 按优酷官方频道导航补齐电影免费榜，剧集弹幕榜与高清榜，综艺弹幕、德云、嗑糖、晚会榜，纪录片频道全 11 榜，少儿频道 9 榜（除玩具榜外全接），以及动漫频道每周更新表（共 46 个榜单）。\n\n### 改进\n- 剧集类榜单统一按「剧集」「综艺」「动漫」「纪录片」「少儿」分组，每组内热度榜在前、高分榜与分类榜在后。",
+          "runtime": "wasm",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-youku-1.2.0-any.kplugin",
+              "sha256": "43117f43af6d783273d9ac64b18771e25b71a0ce1cdeb4aee273c68f3955c405",
+              "size": 100603
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "prerelease": false,

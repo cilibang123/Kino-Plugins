@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T12:00:40Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增「短剧热搜榜」，完整覆盖腾讯视频 7 个影视热搜频道。\n- 统一剧集与电影榜单分组（剧集 / 短剧 / 综艺 / 动漫 / 纪录片 / 少儿；电影：热门）。\n\n### 优化\n- 热搜榜按平台总条数完整翻页读取，页间加入平滑间隔，中途页失败整张重试避免返回半张榜。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-tencent-1.2.0-any.kplugin",
+          "sha256": "79e56ace8e808ca198c968cff6a1e7f6e2043bb5c8ae557d37051e34fbe3cc2f",
+          "size": 137415
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "prerelease": false,

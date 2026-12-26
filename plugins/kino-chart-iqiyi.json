@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T12:00:40Z",
+      "yanked": null,
+      "notes": "### 新增\n- 全部榜单改走爱奇艺分页榜单接口并翻页读完（常见榜单从首屏 25 部扩充至完整 125 部，附带竖版封面与年份）。\n- 按官方榜单导航补齐电影、剧集、动漫的免费/热搜/N刷/云影院票房榜，以及少儿（13 榜）、短剧（12 榜）、中剧（10 榜）与漫剧（4 榜），共 119 张影视榜单。\n\n### 改进\n- 剧集类榜单统一按「剧集」「短剧」「综艺」「动漫」「纪录片」「少儿」分组，每组内风云、飙升、必看、高分排在前面。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-iqiyi-1.2.0-any.kplugin",
+          "sha256": "2aba795776cbbc191c551c613e7e763644913cbb39226f9d34ce445d68a0fafc",
+          "size": 264258
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "prerelease": false,

@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.1.0",
+  "latest": "1.2.0",
   "versions": [
+    {
+      "version": "1.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-26T12:00:40Z",
+      "yanked": null,
+      "notes": "### 新增\n- 国家与地区周榜从 5 个补齐至 Netflix 官方全部 93 个现行国家与地区（电影与剧集各 1 张，共 194 个榜单），覆盖亚太、欧洲、北美、拉美、中东和非洲。\n- 国家与地区名统一改为中文，中国台湾、中国香港、日本、韩国、美国、英国等常用地区排在各组最前。\n\n### 改进\n- 适配新版翻页合同，并放宽全球榜与官方页封面匹配（兼容标点与引号差异）。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.0/kino-chart-netflix-1.2.0-any.kplugin",
+          "sha256": "4fd2d24bb230d5d0c6cde43ec319c6891887888f0ec06d012de40ab271bbbc2d",
+          "size": 160669
+        }
+      ]
+    },
     {
       "version": "1.1.0",
       "prerelease": false,

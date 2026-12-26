@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-netflix",
   "name": "Netflix 榜单",
-  "summary": "接入 Netflix Tudum 全球每周 Top 10、历史最热与韩日台港美地区周榜公开数据，提供电影与剧集榜单及地区页官方剧照。",
-  "description": "接入 Netflix Tudum 全球每周 Top 10、历史最热与韩日台港美地区周榜公开数据，提供电影与剧集榜单及地区页官方剧照。",
+  "summary": "接入 Netflix Tudum 全球每周 Top 10、历史最热及全部 93 个现行国家与地区周榜公开数据（共 194 榜），按区域分组并提供官方剧照。",
+  "description": "接入 Netflix Tudum 全球每周 Top 10、历史最热及全部 93 个现行国家与地区周榜公开数据（共 194 榜），按区域分组并提供官方剧照。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

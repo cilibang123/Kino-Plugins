@@ -1,8 +1,8 @@
 {
   "id": "kino-chart-maoyan",
   "name": "猫眼榜单",
-  "summary": "接入猫眼公开电影票房榜与全网剧集热度榜。",
-  "description": "接入猫眼公开电影票房榜与全网剧集热度榜。",
+  "summary": "接入猫眼公开电影票房榜、正在热映、最想看、即将上映、最受好评与全网剧集热度榜，全量读取并附带封面与年份。",
+  "description": "接入猫眼公开电影票房榜、正在热映、最想看、即将上映、最受好评与全网剧集热度榜，全量读取并附带封面与年份。",
   "category": "chart",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

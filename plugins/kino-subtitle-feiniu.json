@@ -1,0 +1,41 @@
+{
+  "id": "kino-subtitle-feiniu",
+  "name": "飞牛字幕源",
+  "summary": "接入飞牛在线字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
+  "description": "接入飞牛在线字幕接口，按片名与文件特征自动匹配，支持在线搜索并下载中英外挂字幕。",
+  "category": "subtitle",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.2",
+  "versions": [
+    {
+      "version": "1.0.2",
+      "prerelease": false,
+      "released_at": "2026-12-27T04:32:41Z",
+      "yanked": null,
+      "notes": "### 改进\n- 运行日志更细：现在会写清用了哪个搜索词、是否换备用词、原始拿到几条、按集数/时长/格式过滤掉几条，以及实际下载了哪一条字幕。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "subtitle_provider"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.2/kino-subtitle-feiniu-1.0.2-any.kplugin",
+          "sha256": "7a7bf487847f68d3cfdd64325de8332e8a1c43dd29b2b0afb0807b18d6198471",
+          "size": 142968
+        }
+      ]
+    }
+  ]
+}

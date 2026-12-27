@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T04:33:28Z",
+  "generated_at": "2026-12-27T04:38:49Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -2649,8 +2649,41 @@
         "size": 17356
       },
       "origin": "official",
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "prerelease": false,
+          "released_at": "2026-12-27T04:38:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 去掉插件里单独填的代理地址，改为跟随「设置 → 网络」里的「插件市场与插件出站」代理开关。以前在插件里填过代理的，升级后请到那里打开；\n- 代理连不上时直接报错，不再改走直连。\n\n### 改进\n- 运行日志更细：每一步处理了什么、为什么跳过、降级或失败原因以及本轮汇总都能在运行日志里直接看到；\n- 安装包放宽了系统要求，Debian 12 一类稍旧的系统也能运行。",
+          "runtime": "exec",
+          "protocol": "kprc",
+          "min_contract": "^2.0",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.offline.submit"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "linux-x86_64",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.3/kino-tg-collector-0.1.2-linux-x86_64.kplugin",
+              "sha256": "74722eb670c89c738e6d78da6e3a4e4d44f8625e0618c470e19da9444f80693c",
+              "size": 4756917
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "prerelease": false,

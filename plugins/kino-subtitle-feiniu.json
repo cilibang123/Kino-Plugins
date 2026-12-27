@@ -10,6 +10,11 @@
   "license": "Proprietary",
   "origin": "official",
   "latest": "1.0.2",
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-feiniu.png",
+    "sha256": "736aab18d59a6143776cde434abe89b8093937183b9801f9a7b3779a534d0b16",
+    "size": 57302
+  },
   "versions": [
     {
       "version": "1.0.2",

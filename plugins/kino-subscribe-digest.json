@@ -9,8 +9,39 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.1",
+  "latest": "0.1.2",
   "versions": [
+    {
+      "version": "0.1.2",
+      "prerelease": false,
+      "released_at": "2026-12-28T12:11:48Z",
+      "yanked": null,
+      "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。",
+      "runtime": "wasm",
+      "min_contract": "^3.0",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read",
+          "notify:send",
+          "subscriptions:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-subscribe-digest-0.1.2-any.kplugin",
+          "sha256": "6b81eeeebd6905ab3273c785de664e1b3c69b34506c9929db12bf168bd1f1c8d",
+          "size": 268357
+        }
+      ]
+    },
     {
       "version": "0.1.1",
       "prerelease": false,

@@ -9,13 +9,39 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "icon": {
     "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-subtitle-feiniu.png",
     "sha256": "736aab18d59a6143776cde434abe89b8093937183b9801f9a7b3779a534d0b16",
     "size": 57302
   },
   "versions": [
+    {
+      "version": "1.0.3",
+      "prerelease": false,
+      "released_at": "2026-12-28T12:11:48Z",
+      "yanked": null,
+      "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+      "runtime": "wasm",
+      "min_contract": "^3.0",
+      "capabilities": [
+        "subtitle_provider"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-subtitle-feiniu-1.0.3-any.kplugin",
+          "sha256": "660b0bcd49d285675b8cddfaf36a03da7e1f7427cc2550e8aa6e5fb355515e1b",
+          "size": 143104
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "prerelease": false,

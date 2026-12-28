@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T07:43:20Z",
+  "generated_at": "2026-12-28T12:11:50Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -21,8 +21,34 @@
         "size": 11132
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "notify_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/bark-1.0.2-any.kplugin",
+              "sha256": "f85ec4ac0f1894b9645d71d1facc5d2e5d5d4d2f729cccbd31a144f6e32f4fa8",
+              "size": 73183
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -93,8 +119,38 @@
         "size": 123438
       },
       "origin": "official",
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-ai-translator-0.1.2-any.kplugin",
+              "sha256": "2b1b804576e4fa25e5e3b2f5a19d2480ad02f3e386fa0c79911f29b2a7b9164e",
+              "size": 333999
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "prerelease": false,
@@ -173,8 +229,34 @@
         "size": 99416
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-bangumi-1.2.2-any.kplugin",
+              "sha256": "5aec0534d7087a643293d210d0ab0b2af8ba74b766822ff543203661733fad9e",
+              "size": 177140
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -297,8 +379,34 @@
         "size": 35955
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-bilibili-1.2.2-any.kplugin",
+              "sha256": "87676fd70b116406ea510e289dfb5f7454e857eac691a4da9d59e481792fdcb7",
+              "size": 138844
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -421,8 +529,34 @@
         "size": 76009
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-calendar-1.2.2-any.kplugin",
+              "sha256": "7318dd6fe9daf603f650d809c7bf1ff605a6b047eb95b2f75769b8662b94c524",
+              "size": 152188
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -545,8 +679,34 @@
         "size": 19496
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-douban-1.2.2-any.kplugin",
+              "sha256": "a87318604fb858e1c4828491f991e259bb06d7353dec10d6397133c482b0e007",
+              "size": 90089
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -669,8 +829,34 @@
         "size": 62600
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-imdb-1.2.2-any.kplugin",
+              "sha256": "b4b77ca4fcb6986aeb9398631759b76cfcf60e74d23bdb194cfb28590125d109",
+              "size": 148296
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -793,8 +979,34 @@
         "size": 193062
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-iqiyi-1.2.2-any.kplugin",
+              "sha256": "828d419324306c4d37c233e31494489d4148fb5e69f70d249e330303cee0bfe8",
+              "size": 266482
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -917,8 +1129,34 @@
         "size": 28467
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-mango-1.2.2-any.kplugin",
+              "sha256": "97d048bced9c3adae29900d998797d9b5bf404e04876f6a75645c0f015b5ead7",
+              "size": 127852
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -1041,8 +1279,34 @@
         "size": 32881
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-maoyan-1.2.2-any.kplugin",
+              "sha256": "f9129a8d70d0bfb50fc2023f619dd64d8d9337ee88d33982b20f198d478b2f22",
+              "size": 126933
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -1165,8 +1429,34 @@
         "size": 71567
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-netflix-1.2.2-any.kplugin",
+              "sha256": "71bd30eceb383433dcb5f9ef3ad4d097b4774253e34bb8c0d3edb39a4bc4a226",
+              "size": 159784
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -1289,8 +1579,34 @@
         "size": 28406
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-tencent-1.2.2-any.kplugin",
+              "sha256": "4da062cc19fd9ad802877196d2f07eb614b83d330371afa11af4263d08e8535e",
+              "size": 141366
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -1413,8 +1729,36 @@
         "size": 34027
       },
       "origin": "official",
-      "latest": "1.3.0",
+      "latest": "1.3.1",
       "versions": [
+        {
+          "version": "1.3.1",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-tmdb-1.3.1-any.kplugin",
+              "sha256": "116135bdb7e6371bcc7bd5ed453c4c5e45ad95b1dd1e9779489dc2c4c603310c",
+              "size": 94481
+            }
+          ]
+        },
         {
           "version": "1.3.0",
           "prerelease": false,
@@ -1573,8 +1917,34 @@
         "size": 22291
       },
       "origin": "official",
-      "latest": "1.2.1",
+      "latest": "1.2.2",
       "versions": [
+        {
+          "version": "1.2.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-chart-youku-1.2.2-any.kplugin",
+              "sha256": "ba7abed90ecc75406f19135d27d73adb67694a1ac361d8d265fd1b52025e48d8",
+              "size": 99763
+            }
+          ]
+        },
         {
           "version": "1.2.1",
           "prerelease": false,
@@ -1697,8 +2067,38 @@
         "size": 111815
       },
       "origin": "official",
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-douban-cn-0.1.2-any.kplugin",
+              "sha256": "8200af44bb638c01ed6a75207b50fc2d6b159154a303bb2dc2f528060a111323",
+              "size": 361886
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "prerelease": false,
@@ -1777,8 +2177,40 @@
         "size": 152298
       },
       "origin": "official",
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "notify:send",
+              "subscriptions:read",
+              "subscriptions:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-douban-wish-0.1.2-any.kplugin",
+              "sha256": "92b738336f085ff6bb6492381eb296443cae078aa1327637e652db6ae07dc36b",
+              "size": 294000
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "prerelease": false,
@@ -1861,8 +2293,38 @@
         "size": 26821
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115:proxy"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-p115-checkin-1.0.2-any.kplugin",
+              "sha256": "4bf37744b07f9970f3da6e78850b801ba5ada701df26a1911bc61d9cc7309415",
+              "size": 134032
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -1941,8 +2403,39 @@
         "size": 27579
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.recyclebin.list",
+              "p115:recyclebin"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-p115-recyclebin-1.0.2-any.kplugin",
+              "sha256": "b8005134f25e21791ffee3a3d62624318ac0b1073ec904a0807326bc81f50b53",
+              "size": 119106
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -2023,8 +2516,35 @@
         "size": 167347
       },
       "origin": "official",
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 缺少片名时，可使用任一外部编号搜索，不再仅限 IMDb 编号。\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "resource_source",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-pansou-0.1.2-any.kplugin",
+              "sha256": "dc822cdc7cd3a76697701177b24a928e8b076e8f4e865911e5a93ee7df0670d1",
+              "size": 305915
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "prerelease": false,
@@ -2097,8 +2617,38 @@
         "size": 35790
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "sources.pt.list",
+              "sources:pt"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-pt-checkin-1.0.2-any.kplugin",
+              "sha256": "4e5101b1f2856db290442428b9fa45d2bb21571722f405fd96d2ed4ea7d5a625",
+              "size": 171188
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -2177,8 +2727,40 @@
         "size": 215675
       },
       "origin": "official",
-      "latest": "0.2.8",
+      "latest": "0.2.9",
       "versions": [
+        {
+          "version": "0.2.9",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send"
+            ],
+            "paths": [],
+            "callbacks": [
+              "oauth"
+            ]
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-re0-0.2.9-any.kplugin",
+              "sha256": "c28d78605d3d2216ffec5a8bee8f65fded35b96debcaf87e57461a1c2f23a84e",
+              "size": 506442
+            }
+          ]
+        },
         {
           "version": "0.2.8",
           "prerelease": false,
@@ -2405,8 +2987,39 @@
         "size": 153096
       },
       "origin": "official",
-      "latest": "0.1.1",
+      "latest": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read",
+              "notify:send",
+              "subscriptions:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-subscribe-digest-0.1.2-any.kplugin",
+              "sha256": "6b81eeeebd6905ab3273c785de664e1b3c69b34506c9929db12bf168bd1f1c8d",
+              "size": 268357
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "prerelease": false,
@@ -2487,8 +3100,34 @@
         "size": 190123
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-subtitle-assrt-1.0.2-any.kplugin",
+              "sha256": "c09943eb26b3faa1003ecef72d45dd461fa8d6eac10f01a93e06cb8542543711",
+              "size": 271249
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -2559,8 +3198,34 @@
         "size": 57302
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-subtitle-feiniu-1.0.3-any.kplugin",
+              "sha256": "660b0bcd49d285675b8cddfaf36a03da7e1f7427cc2550e8aa6e5fb355515e1b",
+              "size": 143104
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -2605,8 +3270,34 @@
         "size": 124527
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-subtitle-xunlei-1.0.2-any.kplugin",
+              "sha256": "c481ea1f55c4bc9fa50f7992c042e31e54fb6191477af607626d768f4500ca89",
+              "size": 202522
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -2677,8 +3368,41 @@
         "size": 17356
       },
       "origin": "official",
-      "latest": "0.1.2",
+      "latest": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "exec",
+          "protocol": "kprc",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.offline.submit"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "linux-x86_64",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-tg-collector-0.1.3-linux-x86_64.kplugin",
+              "sha256": "cbe574c4d19814a778180fd05c471e740342cde6b16a5f914980f1f6158d8e13",
+              "size": 4755126
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "prerelease": false,
@@ -2796,8 +3520,34 @@
         "size": 85213
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "segment_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-theintrodb-1.0.2-any.kplugin",
+              "sha256": "1bf303c38087412b0e554fd09876e995b7ea377f5d18a204eb1ba0ce825d3e99",
+              "size": 142759
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -2868,8 +3618,34 @@
         "size": 35021
       },
       "origin": "official",
-      "latest": "1.0.1",
+      "latest": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:11:48Z",
+          "yanked": null,
+          "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "notify_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/webhook-1.0.2-any.kplugin",
+              "sha256": "001942ba2dd84e31c3f3494e51122a3709a2a7cb395552d0174cf769ae100037",
+              "size": 109980
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "prerelease": false,

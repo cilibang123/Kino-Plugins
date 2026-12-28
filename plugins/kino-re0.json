@@ -9,8 +9,40 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.8",
+  "latest": "0.2.9",
   "versions": [
+    {
+      "version": "0.2.9",
+      "prerelease": false,
+      "released_at": "2026-12-28T12:11:48Z",
+      "yanked": null,
+      "notes": "### 变更\n- 适配 Kino 插件接口 3.0，需配合新版 Kino 主程序使用；旧版主程序可继续使用上一版本。\n\n### 改进\n- 界面、配置说明与运行日志的文字改为书面短句，用词与主程序统一。",
+      "runtime": "wasm",
+      "min_contract": "^3.0",
+      "capabilities": [
+        "resource_source",
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "notify:send"
+        ],
+        "paths": [],
+        "callbacks": [
+          "oauth"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.0/kino-re0-0.2.9-any.kplugin",
+          "sha256": "c28d78605d3d2216ffec5a8bee8f65fded35b96debcaf87e57461a1c2f23a84e",
+          "size": 506442
+        }
+      ]
+    },
     {
       "version": "0.2.8",
       "prerelease": false,

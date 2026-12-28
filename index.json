@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T12:11:50Z",
+  "generated_at": "2026-12-28T12:12:40Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -2164,7 +2164,7 @@
     {
       "id": "kino-douban-wish",
       "name": "豆瓣想看自动订阅",
-      "summary": "定时或手动同步豆瓣「想看」列表并自动加入追更订阅，重名影片可在面板里一键确认。",
+      "summary": "定时或手动同步豆瓣「想看」列表并自动加入追更订阅，重名影片可在面板中一键确认。",
       "description": "定时或手动同步一个或多个豆瓣账号的「想看」列表并自动创建 Kino 订阅：支持首次基线防刷屏、多季剧集合并更新与已完成订阅重激活、在库影片自动去重、可选密文 Cookie、403 限流保护与歧义条目面板一键触发原生订阅。",
       "category": "automation",
       "author": "Kino",
@@ -3355,7 +3355,7 @@
     {
       "id": "kino-tg-collector",
       "name": "Telegram 频道资源采集",
-      "summary": "采集 Telegram 公开与私有频道里的 115 分享、磁力与电驴链接，支持代理接入与离线直投。",
+      "summary": "采集 Telegram 公开与私有频道中的 115 分享、磁力与电驴链接，支持代理接入与离线直投。",
       "description": "采集 Telegram 公开与私有频道中的 115 分享、磁力与 ed2k 资源，支持 HTTP/SOCKS5 代理自动桥接与 115 离线直投",
       "category": "resource",
       "author": "Kino",

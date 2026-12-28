@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T12:12:40Z",
+  "generated_at": "2026-12-28T12:34:31Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -679,8 +679,34 @@
         "size": 19496
       },
       "origin": "official",
-      "latest": "1.2.2",
+      "latest": "1.2.3",
       "versions": [
+        {
+          "version": "1.2.3",
+          "prerelease": false,
+          "released_at": "2026-12-28T12:34:31Z",
+          "yanked": null,
+          "notes": "### 改进\n- 榜单名称与主程序发现页统一，例如「喜剧」改为「高分经典喜剧片榜」、「一周口碑」改为「一周口碑电影榜」；榜单内容和地址不变，已添加的订阅源照常使用，原名称保留。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "chart_source"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.1/kino-chart-douban-1.2.3-any.kplugin",
+              "sha256": "535101744b1d4621fedda5878669b96225850c5f6a46953f5feb8ed00f96d4bf",
+              "size": 90261
+            }
+          ]
+        },
         {
           "version": "1.2.2",
           "prerelease": false,

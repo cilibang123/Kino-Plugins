@@ -9,8 +9,36 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.2.1",
+  "latest": "1.3.0",
   "versions": [
+    {
+      "version": "1.3.0",
+      "prerelease": false,
+      "released_at": "2026-12-28T07:42:08Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补齐发现页内置 TMDb 剩余 15 个榜单：电影新增今日热榜、正在热映、近两年高口碑、90 分钟以内、动作与冒险、悬疑惊悚 6 榜；剧集新增今日热榜、今日更新、本周更新、近两年高口碑、已完结迷你剧、华语剧集、Netflix 出品、HBO 出品、悬疑罪案 9 榜。复用已有 `library:read` 权限，全部 41 个内置 TMDb 榜单均可直接订阅，共提供 92 个榜单。",
+      "runtime": "wasm",
+      "min_contract": "^2.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.3.4/kino-chart-tmdb-1.3.0-any.kplugin",
+          "sha256": "febd5bbe44adaedd754acd3bdb32749dbdd02163bf62ebd582be6893a2cd6d61",
+          "size": 94067
+        }
+      ]
+    },
     {
       "version": "1.2.1",
       "prerelease": false,

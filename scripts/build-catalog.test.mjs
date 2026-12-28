@@ -591,7 +591,7 @@ describe("pack-kplugin.mjs", () => {
       assert.ok(wasmEntries.has("kino-plugin.toml"));
       assert.ok(wasmEntries.has("plugin.wasm"));
       assert.ok(wasmEntries.has("SHA256SUMS"));
-      assert.match(wasmEntries.get("kino-plugin.toml").toString("utf8"), /contract = "\^2\.0"/);
+      assert.match(wasmEntries.get("kino-plugin.toml").toString("utf8"), /contract = "\^3\.0"/);
 
       // 2. Pack exec/kprc dual-arch ELFs (linux-x86_64 & linux-aarch64) with Ed25519 signature verification
       const { privateKey, publicKey } = crypto.generateKeyPairSync("ed25519");

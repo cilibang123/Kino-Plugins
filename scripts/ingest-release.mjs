@@ -228,7 +228,7 @@ export function parseManifestForIngest(manifestBytes) {
   const version = str(plugin.version);
   const description = str(plugin.description);
   const publisher = str(plugin.publisher);
-  const contract = str(plugin.contract, "^2.0");
+  const contract = str(plugin.contract, "^3.0");
   const runtime = str(plugin.runtime, "wasm");
   const rawProtocol = Object.hasOwn(plugin, "protocol") ? str(plugin.protocol) : null;
   const arch = Object.hasOwn(plugin, "arch") ? str(plugin.arch) : null;

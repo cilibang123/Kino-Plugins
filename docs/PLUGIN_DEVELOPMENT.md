@@ -2,7 +2,7 @@
 
 本文面向插件开发者，完整说明 Kino 2.0 **纯 Rust 双轨**运行形态选型、`kino-plugin.toml` 清单规范、WASM 沙箱单世界开发模型、KPRC v2 原生常驻协议（Stdin 首帧握手注密）、`.kplugin` 独立打包方法以及发布前验收清单。
 
-- **适用宿主合同**：`contract = "^2.0"`（省略时宿主默认按 `"^2.0"` 解析；旧版 `^1.0` 与 `oneshot` 协议已退役）
+- **适用宿主合同**：`contract = "^3.0"`（省略时宿主默认按 `"^3.0"` 解析；旧版 `^1.0`、`^2.0` 与 `oneshot` 协议已退役）
 - **包格式**：标准 PKZIP 2.0 归档（`.kplugin`，≤ 50 MiB），内置 `kino-plugin.toml` 与 `SHA256SUMS`
 - **目标平台**：WASM 沙箱单包全平台通用（市场索引 `platform = "any"` 或 `"wasm32-wasip2"`）；常驻原生 `exec/kprc` 仅支持 Linux 64 位 ELF（`linux-x86_64` 与 `linux-aarch64`）
 - **热插拔体验**：双轨均支持**免重启热安装 / 热升级**、开发期 `[plugins] dev_dir` 免打包热重载，以及**保留数据 / 彻底清除双卸载模式**
@@ -13,7 +13,7 @@
 
 | 轨道 | 清单声明 | 工具链与产物 | 核心优势 | 适用场景与边界 |
 | --- | --- | --- | --- | --- |
-| **主轨 1：WASM 沙箱**（默认推荐） | `runtime = "wasm"`（可省略）<br>`contract = "^2.0"`（可省略） | Rust + `kino-pdk`（目标 `wasm32-wasip2`，唯一单世界 `kino:plugin@2.0.0`），产物 `plugin.wasm` | 真正 Wasmtime WASI 沙箱隔离、50~100 KB 极小体积、单包 `platform = "any"` 通吃 x86_64 / ARM64，受 `[limits] memory-mb` 硬限制 | 绝大多数场景：通知渠道、定时任务（上限 300 秒）、字幕源、片头片尾源、资源搜索源、声明式管理视图、外部回调端点与领域事件订阅；见 [Rust WASM 示例](../examples/rust-wasm-minimal/) |
+| **主轨 1：WASM 沙箱**（默认推荐） | `runtime = "wasm"`（可省略）<br>`contract = "^3.0"`（可省略） | Rust + `kino-pdk`（目标 `wasm32-wasip2`，唯一单世界 `kino:plugin@2.0.0`），产物 `plugin.wasm` | 真正 Wasmtime WASI 沙箱隔离、50~100 KB 极小体积、单包 `platform = "any"` 通吃 x86_64 / ARM64，受 `[limits] memory-mb` 硬限制 | 绝大多数场景：通知渠道、定时任务（上限 300 秒）、字幕源、片头片尾源、资源搜索源、声明式管理视图、外部回调端点与领域事件订阅；见 [Rust WASM 示例](../examples/rust-wasm-minimal/) |
 | **原生轨 2：常驻原生二进制（`exec/kprc`）** | `runtime = "exec"`<br>`protocol = "kprc"`（可省略）<br>`arch = "linux-x86_64"` 或 `"linux-aarch64"` | Rust + `kino-exec-pdk`，产物 64 位小端 ELF `bin/plugin` | 独立进程组常驻子进程 + 单向 **KPRC v2** stdio 帧协议；凭据仅通过首帧 `stdin` `Handshake` 注入（绝不写入环境变量）；定时任务超时上限放宽至 **86400 秒（24 小时）** | 仅当必须维持长连接（如 Telegram MTProto / WebSocket / 长轮询）、调用系统能力或运行超 5 分钟长耗时任务时选用；属于本机进程，**无 OS 沙箱**，安装时需管理员显式知情确认 |
 
 > **退役说明**：原 `protocol = "oneshot"` 与 `arch = "any"`（Shell / Python 脚本插件）已在合同 2.0 中彻底移除。所有插件统一使用纯 Rust `wasm` 或 `exec/kprc`，并通过统一的宿主 API 网关交互。
@@ -33,7 +33,7 @@
 | `version` | 是 | SemVer（≤ 64 字节，禁 `+build`） | 例如 `1.0.0`、`0.2.0-beta.1` |
 | `description` | 是 | 非空字符串 | 插件功能说明 |
 | `publisher` | 是 | 非空字符串 | 作者或组织名称 |
-| `contract` | 否 | SemVer 范围要求 | 推荐显式填写 `"^2.0"`（省略时宿主与打包脚本默认 `"^2.0"`；显式填写不兼容版本如 `"^1.0"` 会被宿主以 `unsupported_contract` 拒绝） |
+| `contract` | 否 | SemVer 范围要求 | 推荐显式填写 `"^3.0"`（省略时宿主与打包脚本默认 `"^3.0"`；显式填写不兼容版本如 `"^2.0"` 会被宿主以 `unsupported_contract` 拒绝） |
 | `runtime` | 否 | `"wasm"`（默认）或 `"exec"` | 执行运行时类型 |
 | `protocol` | 条件 | `"kprc"`（`exec` 默认） | 仅 `runtime = "exec"` 可声明且**仅允许 `"kprc"`**；`wasm` 禁止声明 |
 | `arch` | 条件 | `"linux-x86_64"` 或 `"linux-aarch64"` | `wasm` 禁止声明；`exec` 必填且必须与 `bin/plugin` ELF64 `e_machine` 严格一致（禁止 `"any"`） |
@@ -216,7 +216,7 @@ description = "接收第三方授权回调"
 
 ```text
 my-plugin-1.0.0-any.kplugin (PKZIP 2.0)
-├── kino-plugin.toml           # 必填：插件清单（contract = "^2.0"）
+├── kino-plugin.toml           # 必填：插件清单（contract = "^3.0"）
 ├── plugin.wasm                # runtime = "wasm" 必填（与 bin/plugin 二选一）
 ├── bin/plugin                 # runtime = "exec" 必填（64 位小端 ELF，与 plugin.wasm 二选一）
 ├── SHA256SUMS                 # 必填：按 UTF-8 路径升序排列的 "<64-hex>  <path>\n"
@@ -275,7 +275,7 @@ node scripts/pack-kplugin.mjs \
 ## 7. 发布前检查清单
 
 - [ ] `[plugin].id` 匹配 `^[a-z][a-z0-9_-]{2,56}$`，未使用点号、保留路由或官方保留 ID
-- [ ] `[plugin].version` 为合法 SemVer（无 `+build` 元数据），`contract = "^2.0"`
+- [ ] `[plugin].version` 为合法 SemVer（无 `+build` 元数据），`contract = "^3.0"`
 - [ ] `wasm` 未声明 `arch`/`protocol`；`exec` 仅使用 `protocol = "kprc"`（可省略），且 `arch`（`linux-x86_64` / `linux-aarch64`）与 64 位小端 ELF `bin/plugin` 严格一致
 - [ ] 最小权限：仅申请实际使用的 `network`、`paths`、`operations`（优先粗粒度 Scope）与 `callbacks`
 - [ ] 所有外部网络请求均设置合理超时，写操作具备幂等与去重保护，遵循零 `unsafe` 规范

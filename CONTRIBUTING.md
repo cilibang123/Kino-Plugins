@@ -58,7 +58,7 @@
 3. 编辑 `plugins/<your-plugin-id>.json`：
    - 将 `id`、`name`、`summary`、`description`、`category`、`author`、`homepage`、`source`、`license` 替换为真实信息；
    - 保持 `"origin": "community"`；
-   - 在 `versions[]` 中填写真实版本号、发布时间（RFC 3339 UTC）、更新说明、`runtime`（`exec` 时 `protocol` 仅支持 `"kprc"`）、`min_contract`（2.0 合同填 `"^2.0"`）、`capabilities`、`permissions_summary` 与 `artifacts[]`；
+   - 在 `versions[]` 中填写真实版本号、发布时间（RFC 3339 UTC）、更新说明、`runtime`（`exec` 时 `protocol` 仅支持 `"kprc"`）、`min_contract`（3.0 合同填 `"^3.0"`）、`capabilities`、`permissions_summary` 与 `artifacts[]`；
    - 将 `latest` 指向 `versions[]` 中最新的未撤回正式版本（`yanked: null`）；
    - 删掉模板中不需要的示例版本。
 4. 在本地重建索引并运行全部校验脚本：
@@ -93,7 +93,7 @@
       "yanked": null,
       "notes": "首发版本：支持每日定时同步与通知推送",
       "runtime": "wasm",
-      "min_contract": "^2.0",
+      "min_contract": "^3.0",
       "capabilities": ["scheduled_task"],
       "permissions_summary": {
         "network": true,

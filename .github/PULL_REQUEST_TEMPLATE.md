@@ -4,7 +4,7 @@
 - 本次版本号：
 - 运行形态：`wasm` / `exec (kprc)`
 - 源码仓库：
-- 最低兼容 Kino 合同版本（`[plugin].contract`）：`^2.0`
+- 最低兼容 Kino 合同版本（`[plugin].contract`）：`^3.0`
 - 已测试平台：`any`（WASM） / `linux-x86_64` / `linux-aarch64`
 
 ## 提交前自查清单

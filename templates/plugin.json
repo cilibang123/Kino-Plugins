@@ -16,9 +16,9 @@
       "prerelease": false,
       "released_at": "2026-12-08T12:00:00Z",
       "yanked": null,
-      "notes": "【WASM 示例】单包全平台通用（runtime = wasm，contract = ^2.0，artifacts 仅需 platform = any）。正式提交前请替换为真实变更说明。",
+      "notes": "【WASM 示例】单包全平台通用（runtime = wasm，contract = ^3.0，artifacts 仅需 platform = any）。正式提交前请替换为真实变更说明。",
       "runtime": "wasm",
-      "min_contract": "^2.0",
+      "min_contract": "^3.0",
       "capabilities": ["scheduled_task"],
       "permissions_summary": {
         "network": true,
@@ -43,7 +43,7 @@
       "notes": "【原生 Exec/KPRC 示例】展示常驻 Rust 原生二进制的双架构产物（linux-x86_64 / linux-aarch64，protocol = kprc）。若仅发 WASM 请删除此版本条目。",
       "runtime": "exec",
       "protocol": "kprc",
-      "min_contract": "^2.0",
+      "min_contract": "^3.0",
       "capabilities": ["scheduled_task"],
       "permissions_summary": {
         "network": true,

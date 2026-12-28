@@ -19,19 +19,19 @@
 | 了解官方插件首批与后续规划 | [官方插件路线图](ROADMAP.md) |
 | 报告安全漏洞或申请紧急下架 | [安全政策](SECURITY.md) |
 
-## 纯 Rust 双轨运行形态快速选型（合同 `^2.0`）
+## 纯 Rust 双轨运行形态快速选型（合同 `^3.0`）
 
 Kino 插件系统在合同 2.0 正式采用**纯 Rust 双轨架构**（**WASM 沙箱** + **常驻原生 `exec/kprc` 二进制**，已移除旧版 `oneshot` 与 `arch = "any"`），两条轨道均通过统一宿主 API 网关交互，并支持**免重启热安装**与**保留数据 / 彻底清除双卸载模式**：
 
 | 运行形态 | 清单声明 | 推荐工具链 | 隔离与分发特点 | 典型适用场景 |
 | --- | --- | --- | --- | --- |
-| **主轨 1：WASM 沙箱**（默认推荐） | `runtime = "wasm"`（可省略）<br>`contract = "^2.0"`（可省略）<br>索引 `platform = "any"` | Rust（`kino-pdk`，目标 `wasm32-wasip2`，单世界 `kino:plugin@2.0.0`） | 50~100 KB 单包全平台通吃，运行在 Wasmtime WASI 沙箱内，受 `[limits] memory-mb` 硬限制 | 签到任务、字幕源、片头片尾、通知渠道、资源源、声明式视图、回调端点与领域事件订阅 |
+| **主轨 1：WASM 沙箱**（默认推荐） | `runtime = "wasm"`（可省略）<br>`contract = "^3.0"`（可省略）<br>索引 `platform = "any"` | Rust（`kino-pdk`，目标 `wasm32-wasip2`，单世界 `kino:plugin@2.0.0`） | 50~100 KB 单包全平台通吃，运行在 Wasmtime WASI 沙箱内，受 `[limits] memory-mb` 硬限制 | 签到任务、字幕源、片头片尾、通知渠道、资源源、声明式视图、回调端点与领域事件订阅 |
 | **原生轨 2：常驻原生二进制（`exec/kprc`）** | `runtime = "exec"`<br>`protocol = "kprc"`（可省略）<br>`arch = "linux-x86_64"` 或 `"linux-aarch64"` | Rust（`kino-exec-pdk`，编译为 64 位小端 ELF 可执行文件） | 独立进程组常驻子进程 + 单向 **KPRC v2** stdio 帧协议；凭据仅经首帧 `stdin` `Handshake` 注入（绝不落环境变量）；定时任务超时上限放宽至 24 小时；本机进程无 OS 沙箱 | Telegram MTProto 长连接采集、持续流式监听、调用系统能力或超 5 分钟长耗时任务 |
 
 首次开发推荐路径：
 
 1. 阅读[插件开发指南](docs/PLUGIN_DEVELOPMENT.md)，依据是否需要长连接或超长任务选定 `wasm` 沙箱或 `exec/kprc` 原生轨道。
-2. 复制[Rust WASM 示例](examples/rust-wasm-minimal/)（或使用主仓 `kino-plugin new` 生成 `wasm` / `kprc` 脚手架），编写 `kino-plugin.toml`（`contract = "^2.0"`）与 Rust 实现代码。
+2. 复制[Rust WASM 示例](examples/rust-wasm-minimal/)（或使用主仓 `kino-plugin new` 生成 `wasm` / `kprc` 脚手架），编写 `kino-plugin.toml`（`contract = "^3.0"`）与 Rust 实现代码。
 3. 使用本仓库自带的独立打包脚本 `node scripts/pack-kplugin.mjs`（或 `kino-plugin pack`）生成 `.kplugin`（**无需克隆 Kino 主仓库**），在本地 Kino 插件中心上传实测。
 4. 在你自己的公开 GitHub 仓库创建版本化 Release，上传 `.kplugin` 与校验值。
 5. 按[商店上架指南](CONTRIBUTING.md)新增 `plugins/<id>.json` 并提交 Pull Request。

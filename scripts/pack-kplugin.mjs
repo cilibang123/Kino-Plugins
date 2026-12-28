@@ -173,7 +173,7 @@ export function parseManifestSummary(manifestBytes) {
   const version = parseTomlSectionString(text, "plugin", "version");
   const description = parseTomlSectionString(text, "plugin", "description");
   const publisher = parseTomlSectionString(text, "plugin", "publisher");
-  const contract = parseTomlSectionString(text, "plugin", "contract") ?? "^2.0";
+  const contract = parseTomlSectionString(text, "plugin", "contract") ?? "^3.0";
   const runtime = parseTomlSectionString(text, "plugin", "runtime") ?? "wasm";
   const protocol = parseTomlSectionString(text, "plugin", "protocol");
   const arch = parseTomlSectionString(text, "plugin", "arch");

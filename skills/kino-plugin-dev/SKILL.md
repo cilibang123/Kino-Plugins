@@ -3,10 +3,10 @@ name: kino-plugin-dev
 description: 用户想为 Kino 编写、调试、打包、升级或排查插件时使用，不管用户是否明说「插件」。覆盖通知通道、定时任务、外部字幕源、片头片尾源、资源搜索源、声明式管理视图与回调端点；涵盖纯 Rust 双轨运行时选型（wasm 单世界 kino:plugin@2.0.0 / exec kprc 常驻二进制）、KPRC v2 Stdin 握手注密、统一宿主 API 网关与粗粒度 Scope、kino-plugin CLI（new/check/dev/pack/schema）、[plugins] dev_dir 本地热重载与安全底线。
 ---
 
-# Kino 插件开发技能指南（纯 Rust 双轨 · 合同 2.0）
+# Kino 插件开发技能指南（纯 Rust 双轨 · 合同 3.0）
 
 你正在协助开发者或用户构建一个 **Kino 插件（`.kplugin`）**。
-插件是一个普通目录，至少包含清单 `kino-plugin.toml`（合同版本 `^2.0`，省略时默认 `^2.0`）与运行产物（`plugin.wasm` 或 `bin/plugin`）。开发期可通过宿主 `[plugins] dev_dir` 免打包自动热重载；发布期用 `kino-plugin pack` 生成确定性 PKZIP 2.0 `.kplugin` 包，经管理员批准权限后热加载，全程无需重启 `kinod`。
+插件是一个普通目录，至少包含清单 `kino-plugin.toml`（合同版本 `^3.0`，省略时默认 `^3.0`）与运行产物（`plugin.wasm` 或 `bin/plugin`）。开发期可通过宿主 `[plugins] dev_dir` 免打包自动热重载；发布期用 `kino-plugin pack` 生成确定性 PKZIP 2.0 `.kplugin` 包，经管理员批准权限后热加载，全程无需重启 `kinod`。
 
 > **单一真源 Schema**：仓库内 `contracts/plugin/v1/kino-plugin.schema.json` 由 `kino-plugin schema` 直接生成，与宿主校验器共享同一份契约定义。编写或审查 `kino-plugin.toml` 时以此为准。
 
@@ -23,7 +23,7 @@ description: 用户想为 Kino 编写、调试、打包、升级或排查插件�
 
 | 轨道 | 清单写法 | 适用场景 | 安全与体验特性 |
 |---|---|---|---|
-| **主轨 1：WebAssembly（默认推荐）** | `runtime = "wasm"`（可省略），`contract = "^2.0"`（可省略） | 通知渠道、定时任务、字幕源、片头片尾源、资源源、声明式视图、Webhook/OAuth 回调、领域事件订阅 | Wasmtime 强沙箱、跨平台单一 `plugin.wasm`、唯一单世界 `kino:plugin@2.0.0`（`extension-plugin-v1`）、受 `[limits] memory-mb` 硬限制、内置定时任务超时上限 `300s` |
+| **主轨 1：WebAssembly（默认推荐）** | `runtime = "wasm"`（可省略），`contract = "^3.0"`（可省略） | 通知渠道、定时任务、字幕源、片头片尾源、资源源、声明式视图、Webhook/OAuth 回调、领域事件订阅 | Wasmtime 强沙箱、跨平台单一 `plugin.wasm`、唯一单世界 `kino:plugin@2.0.0`（`extension-plugin-v1`）、受 `[limits] memory-mb` 硬限制、内置定时任务超时上限 `300s` |
 | **原生轨 2：常驻 Rust 二进制（`exec/kprc`）** | `runtime = "exec"` + `arch = "linux-x86_64"` 或 `"linux-aarch64"`（`protocol` 省略即 `"kprc"`） | 必须维持长连接（如 MTProto / WebSocket / 长轮询）、调用系统能力、或单次定时任务超 5 分钟（最长 **86400 秒 / 24 小时**）的原生编译二进制 | 独立进程组常驻子进程 + 单向 **KPRC v2** stdio 帧协议；凭据仅通过 stdin `Handshake` 帧注入，绝不落环境变量；强制 ELF64 架构校验（不支持 `arch = "any"`）；批准时需管理员勾选信任非沙箱原生程序（官方市场官方签名包除外） |
 
 > **关键提醒**：
@@ -50,7 +50,7 @@ description: 用户想为 Kino 编写、调试、打包、升级或排查插件�
 | 领域事件订阅 | `[subscribes]` | `events` / `handle` | 可靠消费媒体入库、删除、下载完成、订阅与完播事件（可单独声明，无需 `[provides.*]`） |
 
 ### 1.1 反繁琐清单精简规则（写出最干净的 `kino-plugin.toml`）
-- `[plugin].contract` 可省略，默认 `"^2.0"`；显式填写不兼容版本（如 `"^1.0"`）会被宿主以 `unsupported_contract` 拒绝。
+- `[plugin].contract` 可省略，默认 `"^3.0"`；显式填写不兼容版本（如 `"^1.0"` 或 `"^2.0"`）会被宿主以 `unsupported_contract` 拒绝。
 - `runtime = "exec"` 省略 `protocol` 默认即 `"kprc"`；必须显式声明 `arch = "linux-x86_64"` 或 `"linux-aarch64"`。
 - `[provides.notify-channel]` 与 `[provides.subtitle-provider]` 的 `key` 和 `requires-secret` **可省略**（宿主自动按 `plugin.id` 与必填密文字段推导；手写冗余值会给出温和警告，手写冲突值会报错）。
 - `[[config.fields]]` / `[[provides.*.fields]]` 当 `kind = "secret"` 时自动推导 `secret = true`，无需重复写 `secret = true`（显式写 `secret = false` 会被拒绝以防密文降级）。

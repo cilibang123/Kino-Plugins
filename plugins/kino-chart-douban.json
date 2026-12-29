@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.2.3",
+  "latest": "1.3.0",
   "versions": [
+    {
+      "version": "1.3.0",
+      "prerelease": false,
+      "released_at": "2026-12-29T10:18:26Z",
+      "yanked": null,
+      "notes": "### 新增\n- 开放发现页展示与豆瓣片库筛选浏览（移除 `subscribe-only` 限制并启用 `browse = true`），作为发现页榜单、选片筛选与订阅源的统一豆瓣来源。\n- 迁入电影与剧集（电视剧 / 综艺频道切换）的排序、类型、地区与年代筛选条件，完整支持分页加载与豆瓣编号、年份、评分及竖版封面透传。",
+      "runtime": "wasm",
+      "min_contract": "^3.0",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.3/kino-chart-douban-1.3.0-any.kplugin",
+          "sha256": "e296124fb89165ee049b9b9df0df905acd6216dc7b6cea12e1b17cb1ebd8081e",
+          "size": 94255
+        }
+      ]
+    },
     {
       "version": "1.2.3",
       "prerelease": false,

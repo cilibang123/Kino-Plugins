@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "versions": [
+    {
+      "version": "1.0.3",
+      "prerelease": false,
+      "released_at": "2026-12-29T08:10:34Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增 Emby 兼容推送模式（`emby_library_new`），支持新片入库按 Emby `library.new` 协议推送，并提供表单 `data` 字段（兼容 MoviePilot）与纯 JSON 两种载荷格式，同时兼容测试通知（`system.webhooktest`）。\n\n### 改进\n- Emby 兼容模式按严格白名单构造条目字段，不向外暴露宿主机或网盘文件路径；非新片入库事件明确拒绝，避免误发空载荷。",
+      "runtime": "wasm",
+      "min_contract": "^3.0",
+      "capabilities": [
+        "notify_channel"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.2/webhook-1.0.3-any.kplugin",
+          "sha256": "0ec79bc64f032ae1758ca40f626609fb371dfb91cc9b6930ad774811cd89a2e6",
+          "size": 114406
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "prerelease": false,

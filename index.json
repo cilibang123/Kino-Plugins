@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T12:35:12Z",
+  "generated_at": "2026-12-29T08:10:35Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -119,8 +119,39 @@
         "size": 123438
       },
       "origin": "official",
-      "latest": "0.1.2",
+      "latest": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "prerelease": false,
+          "released_at": "2026-12-29T08:10:34Z",
+          "yanked": null,
+          "notes": "### 新增\n- 升级为「AI 资料翻译」，接入全站统一 AI 模型池（`model_id` 与 `ai:complete`），无需重复填写接口地址与密钥，同时保留自定义接口覆盖兼容老配置。\n- 新增演职员姓名与角色名补翻（`translate_people`、`translate_roles`），仅补全空缺外文条目、绝不覆盖豆瓣译名或手工编辑，先译演职员并注入简介提示词与人名核对，支持留底恢复。\n- 适配 Momo 独立视频库（`video`）扫描与补翻；媒体库设置升级为多选下拉并兼容旧版逗号分隔配置。\n- 适配局域网本地大模型长超时（10～240 秒，公网接口由主程序封顶 60 秒）与动态 `max_tokens` 估算，新增关闭思考模式（`disable_thinking`，上游拒收 400 自动降级并记忆兼容状态）及不发送 `temperature`（`omit_temperature`）选项。\n\n### 改进\n- 超过 1500 字的长剧情简介支持按自然段切分翻译再拼接，新增拒答/复读/异常膨胀质量拦截（保留留底且不覆盖手工编辑与锁定值）以及单条超时指数退避冷却，避免慢条目阻塞整轮进度。\n\n### 变更\n- 适配 Kino 插件接口 3.1（`contract = \"^3.1\"`），`base_url` 与 `model` 改为可选。\n\n### 修复\n- 修复统一 AI 模型池返回认证或模型配置错误时永久暂停锁死的问题，在「设置 → AI」修复后下一轮自动恢复运行。",
+          "runtime": "wasm",
+          "min_contract": "^3.1",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "ai:complete",
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.2/kino-ai-translator-0.2.0-any.kplugin",
+              "sha256": "08bd4325a50904b17225cc457158fe7b41569989a81a67eac3272fc324b486fb",
+              "size": 382768
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "prerelease": false,
@@ -3564,8 +3595,34 @@
         "size": 35021
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-29T08:10:34Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增 Emby 兼容推送模式（`emby_library_new`），支持新片入库按 Emby `library.new` 协议推送，并提供表单 `data` 字段（兼容 MoviePilot）与纯 JSON 两种载荷格式，同时兼容测试通知（`system.webhooktest`）。\n\n### 改进\n- Emby 兼容模式按严格白名单构造条目字段，不向外暴露宿主机或网盘文件路径；非新片入库事件明确拒绝，避免误发空载荷。",
+          "runtime": "wasm",
+          "min_contract": "^3.0",
+          "capabilities": [
+            "notify_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.2/webhook-1.0.3-any.kplugin",
+              "sha256": "0ec79bc64f032ae1758ca40f626609fb371dfb91cc9b6930ad774811cd89a2e6",
+              "size": 114406
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,

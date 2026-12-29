@@ -1,0 +1,41 @@
+{
+  "id": "kino-online-m3u",
+  "name": "M3U 直播频道",
+  "summary": "解析标准 M3U 与 M3U8 直播订阅列表或本地文本，支持分组浏览、关键词搜索、同名多线路聚合与纯公网安全代理播放。",
+  "description": "解析标准 M3U 与 M3U8 直播订阅列表或本地文本，支持分组浏览、关键词搜索、同名多线路聚合与纯公网安全代理播放。",
+  "category": "media",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "prerelease": false,
+      "released_at": "2026-12-29T17:50:12Z",
+      "yanked": null,
+      "notes": "### 新增\n- 首个官方纯 Rust WebAssembly（`wasm32-wasip2`）M3U/M3U8 直播频道插件，兼容 Kino 与 Momo 在线频道模块。\n- 支持管理员通过插件配置声明纯公网域名白名单、最多 8 条 M3U 订阅链接（含 `名称|链接` 格式）以及直接粘贴 M3U 文本内容。\n- 完整解析 `#EXTINF` 属性（`tvg-id`、`tvg-name`、`tvg-logo`、`group-title`、`http-user-agent`、`http-referrer`/`http-referer`）、`#EXTGRP` 与 `#EXTVLCOPT`，安全跳过 `#KODIPROP` 与未知注释。\n- 支持同分组同名频道自动聚合为多线路（`线路 1`、`线路 2`…），识别 HLS / FLV / MPEG-TS / MP4 流类型，并按单条优先、插件默认兜底的顺序清洗透传播放请求头。\n- 内置会话缓存（配置变更自动失效、TTL 钳位 60 至 86400 秒）、部分订阅容错与纯公网策略拦截提示，未配置订阅时返回空频道列表且不触发源熔断。",
+      "runtime": "wasm",
+      "min_contract": "^3.1",
+      "capabilities": [
+        "online_channel"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.4/kino-online-m3u-0.1.0-any.kplugin",
+          "sha256": "a72c05e765bc02def23534c5762bdd82eed8f7eb9d4e0f78005b3993efee0149",
+          "size": 110627
+        }
+      ]
+    }
+  ]
+}

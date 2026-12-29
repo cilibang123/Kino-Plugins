@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T10:19:00Z",
+  "generated_at": "2026-12-29T17:50:12Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -2355,6 +2355,88 @@
               "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.0/kino-douban-wish-0.1.0-any.kplugin",
               "sha256": "ad98c3774fe388be6f17312df41f3688c53e648a38b4639c34a34972d9d403e6",
               "size": 292452
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kino-online-js-runner",
+      "name": "在线频道 JS 运行器",
+      "summary": "在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密与 HTML 解析辅助及安全代理播放。",
+      "description": "在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密与 HTML 解析辅助及安全代理播放。",
+      "category": "media",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
+      "source": null,
+      "license": "Proprietary",
+      "origin": "official",
+      "latest": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-29T17:50:12Z",
+          "yanked": null,
+          "notes": "### 新增\n- 首个官方纯 Rust WebAssembly（`wasm32-wasip2`）在线频道 JS 解析运行器插件，内嵌 `boa_engine 0.22.0` 沙箱执行环境，兼容 Kino 与 Momo 在线频道模块。\n- 实施多层沙箱护栏：配置 Boa 递归上限（256）与循环上限（5,000,000），移除 `SharedArrayBuffer` 与 `Atomics`，不暴露浏览器 DOM、宿主文件系统、环境变量与定时器。\n- 提供受限纯公网 `kino.httpFetch`（单次调用最多 10 次、单次超时上限 8 秒、响应体上限 2 MiB 及插件侧域名白名单预检）、纯 Rust 编解码与加解密（Base64/Hex/MD5/SHA-1/SHA-256/HMAC-SHA256/AES-CBC/AES-ECB/AES-GCM/RC4）、纯 Rust HTML 选择器与按脚本 SHA-256 隔离的有界会话缓存。\n- 补齐标准 Web 全局对象：`atob` / `btoa`、`TextEncoder` / `TextDecoder`、基于 `url` crate 的完整 `URL` 与 `URLSearchParams`，以及截断限流转发的 `console.log` / `warn` / `error`。\n- 支持 `KinoOnlineScript v1` 契约全部方法（`listCatalog`、`search`、`getDetail`、`resolvePlayInfo` 及二进制 `resolveImage`），不预置任何默认域名或第三方脚本。",
+          "runtime": "wasm",
+          "min_contract": "^3.1",
+          "capabilities": [
+            "online_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.4/kino-online-js-runner-0.1.0-any.kplugin",
+              "sha256": "0689fcb5727e9ddade91b98b15a5f3c83cac80ab63f26e61229bab305cefedb1",
+              "size": 1193772
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kino-online-m3u",
+      "name": "M3U 直播频道",
+      "summary": "解析标准 M3U 与 M3U8 直播订阅列表或本地文本，支持分组浏览、关键词搜索、同名多线路聚合与纯公网安全代理播放。",
+      "description": "解析标准 M3U 与 M3U8 直播订阅列表或本地文本，支持分组浏览、关键词搜索、同名多线路聚合与纯公网安全代理播放。",
+      "category": "media",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
+      "source": null,
+      "license": "Proprietary",
+      "origin": "official",
+      "latest": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-29T17:50:12Z",
+          "yanked": null,
+          "notes": "### 新增\n- 首个官方纯 Rust WebAssembly（`wasm32-wasip2`）M3U/M3U8 直播频道插件，兼容 Kino 与 Momo 在线频道模块。\n- 支持管理员通过插件配置声明纯公网域名白名单、最多 8 条 M3U 订阅链接（含 `名称|链接` 格式）以及直接粘贴 M3U 文本内容。\n- 完整解析 `#EXTINF` 属性（`tvg-id`、`tvg-name`、`tvg-logo`、`group-title`、`http-user-agent`、`http-referrer`/`http-referer`）、`#EXTGRP` 与 `#EXTVLCOPT`，安全跳过 `#KODIPROP` 与未知注释。\n- 支持同分组同名频道自动聚合为多线路（`线路 1`、`线路 2`…），识别 HLS / FLV / MPEG-TS / MP4 流类型，并按单条优先、插件默认兜底的顺序清洗透传播放请求头。\n- 内置会话缓存（配置变更自动失效、TTL 钳位 60 至 86400 秒）、部分订阅容错与纯公网策略拦截提示，未配置订阅时返回空频道列表且不触发源熔断。",
+          "runtime": "wasm",
+          "min_contract": "^3.1",
+          "capabilities": [
+            "online_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.4/kino-online-m3u-0.1.0-any.kplugin",
+              "sha256": "a72c05e765bc02def23534c5762bdd82eed8f7eb9d4e0f78005b3993efee0149",
+              "size": 110627
             }
           ]
         }

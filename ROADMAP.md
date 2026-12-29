@@ -14,7 +14,7 @@
 | `kino-subtitle-xunlei` | 迅雷字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 对接迅雷字幕接口在线搜索与外挂字幕下载，免令牌开箱即用 |
 | `kino-subtitle-feiniu` | 飞牛字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 通过在线字幕接口搜索与下载外挂字幕 |
 | `bark` | Bark 通知 | WASM 沙箱（`any`） | `notify_channel` | 通过 Bark 推送通知至 iOS / macOS 设备，支持图片与跳转链接 |
-| `webhook` | 通用 Webhook 通知 | WASM 沙箱（`any`） | `notify_channel` | 支持自定义模板与可选 HMAC-SHA256 签名的通用 HTTP Webhook 通知渠道 |
+| `webhook` | 通用 Webhook 通知 | WASM 沙箱（`any`） | `notify_channel` | 支持自定义模板、可选 HMAC-SHA256 签名与 Emby `library.new` 兼容推送（MoviePilot 表单 `data` / 纯 JSON）的通用 HTTP Webhook 通知渠道 |
 | `kino-re0` | RE0 资源 | WASM 沙箱（`any`） | `resource_source` / `scheduled_task` / `view` | 接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到 |
 | `kino-tg-collector` | Telegram 资源采集器 | 原生常驻（`exec` / `kprc`） | `resource_source` / `view` | 基于 MTProto 长连接实时采集频道分享与磁力资源，内置 HTTP CONNECT 代理桥接 |
 
@@ -22,7 +22,7 @@
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
-| `kino-ai-translator` | AI 简介翻译 | WASM 沙箱（`any`） | `scheduled_task` / `view` | OpenAI 兼容接口批量将外文标题与简介译为简体中文，支持本地繁转简、质量把关与留底恢复，仅修改刮削字段、不动手改与锁定值 |
+| `kino-ai-translator` | AI 资料翻译 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 接入全站统一 AI 模型池或自定义 OpenAI 兼容接口，将外文标题、剧情简介及演职员/角色名译为简体中文，支持本地繁转简、长简介分段、质量把关与留底恢复，适配本地大模型长超时与 Momo 视频库 |
 | `kino-douban-cn` | 豆瓣中文信息 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 依据条目已有豆瓣号 / IMDb 号补全电影与剧集的中文简介、演职员中文名与角色，可选用豆瓣评分并支持面板手动搜绑与解绑 |
 | `kino-pansou` | 盘搜网盘搜索 | WASM 沙箱（`any`） | `resource_source` / `view` | 对接自建 PanSou 盘搜 API，支持全站资源检索与交互式视图一键转存 115 或提交 115 离线下载 |
 | `kino-douban-wish` | 豆瓣想看自动订阅 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 定时或手动同步豆瓣公开「想看」收藏并自动创建 Kino 订阅，歧义或未收录条目支持在视图一键触发原生订阅 |

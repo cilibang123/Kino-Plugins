@@ -151,7 +151,7 @@ function parseTomlValue(raw) {
 function inferCategory(capabilities) {
   if (capabilities.includes("notify_channel")) return "notify";
   if (capabilities.includes("subtitle_provider")) return "subtitle";
-  if (capabilities.includes("segment_provider")) return "media";
+  if (capabilities.includes("segment_provider") || capabilities.includes("online_channel")) return "media";
   if (capabilities.includes("resource_source")) return "resource";
   if (capabilities.includes("chart_source")) return "chart";
   if (capabilities.includes("scheduled_task")) return "automation";

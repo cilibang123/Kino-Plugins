@@ -47,6 +47,15 @@
 | `kino-chart-calendar` | 观影日历榜单 | WASM 沙箱（`any`） | `chart_source` | 已上线的电影数字版与国内平台上线榜单 |
 | `kino-chart-tmdb` | TMDb 榜单 | WASM 沙箱（`any`） | `chart_source` | 复用主程序的 TMDb 数据，提供热门、高分与即将上映 |
 
+## 第四批（在线频道 · 2 款）
+
+配合 Kino 插件接口 3.1（`online_channel`），所有外链域名均须由管理员显式审批且限定纯公网访问。
+
+| 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
+| --- | --- | --- | --- | --- |
+| `kino-online-m3u` | M3U 直播频道 | WASM 沙箱（`any`） | `online_channel` | 解析标准 M3U / M3U8 直播订阅列表或本地文本，支持分组浏览、搜索、同名多线路聚合与纯公网安全代理播放 |
+| `kino-online-js-runner` | 在线频道 JS 运行器 | WASM 沙箱（`any`） | `online_channel` | 在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密/HTML 辅助与安全代理播放 |
+
 ## 后续规划中（欢迎社区共建）
 
 以下方向仍在规划推进中，优先以轻量 WASM 沙箱（确需长连接时采用常驻原生 `exec/kprc`）落地，并欢迎社区共同参与：

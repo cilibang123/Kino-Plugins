@@ -40,7 +40,7 @@
 | `kino-chart-bilibili` | B 站榜单 | WASM 沙箱（`any`） | `chart_source` | 番剧、国创、电影、电视剧、纪录片与综艺榜单 |
 | `kino-chart-mango` | 芒果 TV 榜单 | WASM 沙箱（`any`） | `chart_source` | 热播剧集、王牌节目与全网热播电影 |
 | `kino-chart-maoyan` | 猫眼榜单 | WASM 沙箱（`any`） | `chart_source` | 电影票房榜与全网剧集热度榜 |
-| `kino-chart-douban` | 豆瓣榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、剧集与综艺榜单，附带豆瓣编号与评分 |
+| `kino-chart-douban` | 豆瓣榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、剧集、动画、纪录片与综艺共 29 个榜单及片库筛选，附带豆瓣编号与评分 |
 | `kino-chart-netflix` | Netflix 榜单 | WASM 沙箱（`any`） | `chart_source` | 全球每周 Top 10，分英语与非英语 |
 | `kino-chart-imdb` | IMDb 榜单 | WASM 沙箱（`any`） | `chart_source` | 热门电影、热门剧集与电影 Top 250 |
 | `kino-chart-bangumi` | Bangumi 番剧榜单 | WASM 沙箱（`any`） | `chart_source` | 本季在播番剧清单与评分 |

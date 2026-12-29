@@ -56,6 +56,7 @@ const ALLOWED_CATEGORIES = new Set([
 // Strict snake_case aligned with `crates/kino-plugin-contract/src/extension.rs` & 105-1 `build-market-index.mjs`.
 const ALLOWED_CAPABILITIES = new Set([
   "notify_channel",
+  "online_channel",
   "scheduled_task",
   "segment_provider",
   "subtitle_provider",
@@ -82,6 +83,9 @@ const ALLOWED_HOST_OPERATIONS = new Set([
   "sources:read",
   "sources:pt",
   "notify:send",
+  "ai:complete",
+  "subtitles:read_text",
+  "subtitles:write_text",
   // Narrow least-privilege operation names (strictly narrower than coarse scopes, Plan 111 P1-2)
   "sources.pt.list",
   "p115.accounts.list",

@@ -55,6 +55,7 @@ const ALLOWED_ASSET_EXTENSIONS = Object.freeze([
 
 const KNOWN_PROVIDES_SECTIONS = Object.freeze([
   "provides.notify-channel",
+  "provides.online-channel",
   "provides.scheduled-task",
   "provides.segment-provider",
   "provides.subtitle-provider",

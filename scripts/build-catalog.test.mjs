@@ -956,15 +956,23 @@ describe("plugin icon asset validation", () => {
       "subscriptions:read",
       "subscriptions:write",
       "notify:send",
+      "ai:complete",
+      "subtitles:read_text",
+      "subtitles:write_text",
     ];
+    entry.versions[1].capabilities = ["online_channel", "scheduled_task"];
     const validated = validatePluginEntry(entry, `${entry.id}.json`);
     const v110 = validated.versions.find((v) => v.version === "1.1.0");
+    assert.deepEqual(v110.capabilities, ["online_channel", "scheduled_task"]);
     assert.deepEqual(v110.permissions_summary.operations, [
+      "ai:complete",
       "library:read",
       "library:write",
       "notify:send",
       "subscriptions:read",
       "subscriptions:write",
+      "subtitles:read_text",
+      "subtitles:write_text",
     ]);
 
     // 4 strictly narrower least-privilege operations remain allowed

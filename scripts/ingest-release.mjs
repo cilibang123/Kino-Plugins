@@ -33,6 +33,7 @@ const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..
 
 const PROVIDE_SECTION_TO_CAPABILITY = Object.freeze({
   "provides.notify-channel": "notify_channel",
+  "provides.online-channel": "online_channel",
   "provides.scheduled-task": "scheduled_task",
   "provides.segment-provider": "segment_provider",
   "provides.subtitle-provider": "subtitle_provider",

@@ -152,6 +152,7 @@
       "description": "Strict snake_case capability names aligned with kino-plugin-contract (extension.rs) and 105-1 build-market-index.mjs.",
       "enum": [
         "notify_channel",
+        "online_channel",
         "scheduled_task",
         "segment_provider",
         "subtitle_provider",
@@ -178,6 +179,9 @@
         "sources:read",
         "sources:pt",
         "notify:send",
+        "ai:complete",
+        "subtitles:read_text",
+        "subtitles:write_text",
         "sources.pt.list",
         "p115.accounts.list",
         "p115.recyclebin.list",

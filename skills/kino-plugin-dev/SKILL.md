@@ -6,7 +6,7 @@ description: 用户想为 Kino 编写、调试、打包、升级或排查插件�
 # Kino 插件开发技能指南（纯 Rust 双轨 · 合同 3.0）
 
 你正在协助开发者或用户构建一个 **Kino 插件（`.kplugin`）**。
-插件是一个普通目录，至少包含清单 `kino-plugin.toml`（合同版本 `^3.0`，省略时默认 `^3.0`）与运行产物（`plugin.wasm` 或 `bin/plugin`）。开发期可通过宿主 `[plugins] dev_dir` 免打包自动热重载；发布期用 `kino-plugin pack` 生成确定性 PKZIP 2.0 `.kplugin` 包，经管理员批准权限后热加载，全程无需重启 `kinod`。
+插件是一个普通目录，至少包含清单 `kino-plugin.toml`（新版配置页使用 `^3.2`，省略时默认 `^3.0`）与运行产物（`plugin.wasm` 或 `bin/plugin`）。开发期可通过宿主 `[plugins] dev_dir` 免打包自动热重载。发布期用 `kino-plugin pack` 生成确定性 PKZIP 2.0 `.kplugin` 包，经管理员批准权限后热加载，全程无需重启 `kinod`。
 
 > **单一真源 Schema**：仓库内 `contracts/plugin/v1/kino-plugin.schema.json` 由 `kino-plugin schema` 直接生成，与宿主校验器共享同一份契约定义。编写或审查 `kino-plugin.toml` 时以此为准。
 
@@ -50,6 +50,7 @@ description: 用户想为 Kino 编写、调试、打包、升级或排查插件�
 | 领域事件订阅 | `[subscribes]` | `events` / `handle` | 可靠消费媒体入库、删除、下载完成、订阅与完播事件（可单独声明，无需 `[provides.*]`） |
 
 ### 1.1 反繁琐清单精简规则（写出最干净的 `kino-plugin.toml`）
+- 配置页只写「有哪些页、每页哪些字段、名片展示哪几条、单位与显隐条件」，样子由 Kino 统一绘制，不能手写 HTML / CSS；写法见 `docs/PLUGIN_DEVELOPMENT.md` 2.6 节，用到时 `contract = "^3.2"`
 - `[plugin].contract` 可省略，默认 `"^3.0"`；显式填写不兼容版本（如 `"^1.0"` 或 `"^2.0"`）会被宿主以 `unsupported_contract` 拒绝。
 - `runtime = "exec"` 省略 `protocol` 默认即 `"kprc"`；必须显式声明 `arch = "linux-x86_64"` 或 `"linux-aarch64"`。
 - `[provides.notify-channel]` 与 `[provides.subtitle-provider]` 的 `key` 和 `requires-secret` **可省略**（宿主自动按 `plugin.id` 与必填密文字段推导；手写冗余值会给出温和警告，手写冲突值会报错）。

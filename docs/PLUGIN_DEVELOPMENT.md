@@ -2,7 +2,7 @@
 
 本文面向插件开发者，完整说明 Kino 2.0 **纯 Rust 双轨**运行形态选型、`kino-plugin.toml` 清单规范、WASM 沙箱单世界开发模型、KPRC v2 原生常驻协议（Stdin 首帧握手注密）、`.kplugin` 独立打包方法以及发布前验收清单。
 
-- **适用宿主合同**：`contract = "^3.0"`（省略时宿主默认按 `"^3.0"` 解析；旧版 `^1.0`、`^2.0` 与 `oneshot` 协议已退役）
+- **适用宿主合同**为 3.x。使用新版配置页时填写 `contract = "^3.2"`，省略时宿主按 `"^3.0"` 解析。旧版 `^1.0`、`^2.0` 与 `oneshot` 协议已退役。
 - **包格式**：标准 PKZIP 2.0 归档（`.kplugin`，≤ 50 MiB），内置 `kino-plugin.toml` 与 `SHA256SUMS`
 - **目标平台**：WASM 沙箱单包全平台通用（市场索引 `platform = "any"` 或 `"wasm32-wasip2"`）；常驻原生 `exec/kprc` 仅支持 Linux 64 位 ELF（`linux-x86_64` 与 `linux-aarch64`）
 - **热插拔体验**：双轨均支持**免重启热安装 / 热升级**、开发期 `[plugins] dev_dir` 免打包热重载，以及**保留数据 / 彻底清除双卸载模式**
@@ -33,7 +33,7 @@
 | `version` | 是 | SemVer（≤ 64 字节，禁 `+build`） | 例如 `1.0.0`、`0.2.0-beta.1` |
 | `description` | 是 | 非空字符串 | 插件功能说明 |
 | `publisher` | 是 | 非空字符串 | 作者或组织名称 |
-| `contract` | 否 | SemVer 范围要求 | 推荐显式填写 `"^3.0"`（省略时宿主与打包脚本默认 `"^3.0"`；显式填写不兼容版本如 `"^2.0"` 会被宿主以 `unsupported_contract` 拒绝） |
+| `contract` | 否 | SemVer 范围要求 | 按所用功能填写最低版本，新版配置页用 `"^3.2"`。默认值为 `"^3.0"`，不兼容版本如 `"^2.0"` 会被宿主以 `unsupported_contract` 拒绝 |
 | `runtime` | 否 | `"wasm"`（默认）或 `"exec"` | 执行运行时类型 |
 | `protocol` | 条件 | `"kprc"`（`exec` 默认） | 仅 `runtime = "exec"` 可声明且**仅允许 `"kprc"`**；`wasm` 禁止声明 |
 | `arch` | 条件 | `"linux-x86_64"` 或 `"linux-aarch64"` | `wasm` 禁止声明；`exec` 必填且必须与 `bin/plugin` ELF64 `e_machine` 严格一致（禁止 `"any"`） |
@@ -172,8 +172,117 @@ description = "接收第三方授权回调"
 | `secret` | 字符串 | 密文字段（自动推导 `secret = true`，落库加密并在日志脱敏） |
 | `integer` | 整数 | 数值参数 |
 | `boolean` | 布尔值 | 开关项 |
-| `select` | 字符串 | 单选下拉（必须提供非空 `options = [{ value = "...", label = "..." }]`） |
+| `select` | 字符串 | 单选，提供非空 `options = [{ value = "...", label = "..." }]` 或通过 `options-source` 从宿主获取选项 |
 | `multi_select` | 字符串数组 | 多选（仅顶层 `[[config.fields]]` 支持，不可标记 `secret = true`） |
+| `textarea` | 字符串 | 多行文本，可写 `format` 与 `import`（合同 `^3.2`） |
+| `rows` | 对象数组 | 一行一条的小表格，1～3 列（合同 `^3.2`） |
+| `folder` | 字符串 | 选择目录（合同 `^3.2`） |
+
+### 2.6 配置页怎么写（合同 `^3.2`）
+
+插件只需在 `kino-plugin.toml` 里声明「有哪些页、每页放哪些字段、左名片展示哪几条、输入范围与显隐条件」，**最终长什么样一律由 Kino 统一绘制**，不需要也不能手写 HTML / CSS。用到下方任意 3.2 写法时，清单里请把 `contract` 写为 `"^3.2"`。
+
+#### 可直接抄的清单样板
+
+```toml
+[plugin]
+id = "my-checkin"
+name = "示例签到"
+version = "0.1.0"
+description = "按计划定时签到并记录结果。"
+publisher = "YourName"
+contract = "^3.2"
+runtime = "wasm"
+
+[provides.scheduled-task]
+key = "daily_checkin"
+display-name = "每日签到"
+run-label = "立即签到"          # 主动作按钮（≤ 4 个汉字），不写则显示“立即运行”
+default-schedule = "0 9 * * *"
+default-enabled = false
+
+[[config.pages]]                # 右侧页签；有字段时全部归页
+key = "sites"
+name = "站点"                   # 2～4 个字
+items = ["enabled_sites", "site_paths", "request_timeout_secs"]
+
+[[config.pages]]
+key = "auth"
+name = "鉴权"
+items = ["auth_mode", "access_token"]
+
+[[config.pages]]
+key = "schedule"
+name = "定时"
+items = ["@schedule"]           # @schedule 放定时行；@callbacks 放回调地址行
+
+[[config.facts]]                # 左侧名片短句，点击跳到对应行
+label = "站点"
+field = "enabled_sites"         # 或 @schedule、@next_run（不能指密文字段）
+
+[[config.fields]]
+key = "enabled_sites"
+label = "参与签到"              # 2～6 个字，不带括号、单位或“可选”
+kind = "multi_select"
+options-source = "pt_sites"     # libraries / movie_libraries / series_libraries / ai_models / pt_sites / p115_accounts
+default = []
+any = "不处理"                  # 空着时的含义
+max-items = 64
+
+[[config.fields]]
+key = "site_paths"
+label = "签到路径"
+kind = "rows"                   # 一行一条（1～3 列），保存为对象数组 [{ site = "...", path = "..." }]
+columns = [
+  { key = "site", label = "站点", required = true, options-source = "pt_sites" },
+  { key = "path", label = "路径", required = true, placeholder = "/attendance.php" },
+]
+help-text = "不是 /attendance.php 时才填"   # 40 字以内，控件自明时直接删掉
+
+[[config.fields]]
+key = "request_timeout_secs"
+label = "请求超时"
+kind = "integer"
+default = 30
+unit = "秒"                     # 单位画在框内，不要写进名字
+min = 1
+max = 120                       # 另有 step、zero（0 的意思，如“不限”）
+
+[[config.fields]]
+key = "auth_mode"
+label = "鉴权方式"
+kind = "select"
+default = "none"
+options = [
+  { value = "none", label = "无" },
+  { value = "token", label = "令牌" },
+]
+
+[[config.fields]]
+key = "access_token"
+label = "访问令牌"
+kind = "secret"
+required = true                 # 被 when 藏起来时不算漏填
+when = { field = "auth_mode", is = ["token"] }  # 只能指排在它前面的字段；或 filled = true/false
+```
+
+其余可用写法：`kind = "folder"`（选目录）；`multi_select` 不带 `options`/`options-source` 时是「填一个加一个」，加 `ordered = true` 支持拖动排序；`textarea` 支持 `format = "json" | "script"` 与 `import = [".js"]` 导入按钮；单选选项带 `hint` 会画成小卡片。带 `[provides.view]` 的插件可在运行时返回 `facts`（≤ 4 条短句）、`main`（唯一主动作）、`menu`（右上角菜单）、`test`（底栏测试按钮）和 `pages`（填进 `items = []` 的运行期页签）。
+
+#### 样子由 Kino 定
+
+| 事情 | 样子 |
+|---|---|
+| 单选 | 有 `hint` 的画小卡片；五个以内、每个不超过 4 个字的画切换条；其余下拉 |
+| 多选 | 有选项画标签；没选项是填一个加一个 |
+| 开关、数字、文件夹、密钥 | 和正式网站编辑弹窗同一套 |
+| 表格 | 每行操作收进三个点；紧跟在表格后面的按钮就是它的“添加…”；出错的格子才有颜色 |
+| 频率 | 一个下拉，“自定义”才多出一行 |
+| 主动作 | `main` → 没有就看定时任务的 `run-label` → 都没有就不放 |
+| 只有一页 | 用小窗，“启用”是第一行 |
+| 没写 `pages` | 概况（`blocks`）、设置、定时、回调，按这个次序，空的不出现 |
+| 手机 | 名片上的短句收起，页签在上，主动作进三个点 |
+
+提交前请对照样板检查字段名称、单位和说明，并在 Kino 中确认每个字段都出现在预期的页签。
 
 ---
 
@@ -216,7 +325,7 @@ description = "接收第三方授权回调"
 
 ```text
 my-plugin-1.0.0-any.kplugin (PKZIP 2.0)
-├── kino-plugin.toml           # 必填：插件清单（contract = "^3.0"）
+├── kino-plugin.toml           # 必填，使用新版配置页时声明 contract = "^3.2"
 ├── plugin.wasm                # runtime = "wasm" 必填（与 bin/plugin 二选一）
 ├── bin/plugin                 # runtime = "exec" 必填（64 位小端 ELF，与 plugin.wasm 二选一）
 ├── SHA256SUMS                 # 必填：按 UTF-8 路径升序排列的 "<64-hex>  <path>\n"
@@ -275,8 +384,9 @@ node scripts/pack-kplugin.mjs \
 ## 7. 发布前检查清单
 
 - [ ] `[plugin].id` 匹配 `^[a-z][a-z0-9_-]{2,56}$`，未使用点号、保留路由或官方保留 ID
-- [ ] `[plugin].version` 为合法 SemVer（无 `+build` 元数据），`contract = "^3.0"`
+- [ ] `[plugin].version` 为合法 SemVer（无 `+build` 元数据），`contract` 与使用的功能匹配
 - [ ] `wasm` 未声明 `arch`/`protocol`；`exec` 仅使用 `protocol = "kprc"`（可省略），且 `arch`（`linux-x86_64` / `linux-aarch64`）与 64 位小端 ELF `bin/plugin` 严格一致
+- [ ] 配置页按 [2.6 节](#26-配置页怎么写合同-32) 写好分页、单位与显隐条件；用到 3.2 写法时 `contract = "^3.2"`
 - [ ] 最小权限：仅申请实际使用的 `network`、`paths`、`operations`（优先粗粒度 Scope）与 `callbacks`
 - [ ] 所有外部网络请求均设置合理超时，写操作具备幂等与去重保护，遵循零 `unsafe` 规范
 - [ ] 运行期持久化状态仅通过宿主 KV / 密文 KV 或 `Handshake` 下发的专属 `data_dir` 读写，绝不修改插件包目录

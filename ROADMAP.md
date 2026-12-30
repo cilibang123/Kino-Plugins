@@ -56,6 +56,14 @@
 | `kino-online-m3u` | M3U 直播频道 | WASM 沙箱（`any`） | `online_channel` | 解析标准 M3U / M3U8 直播订阅列表或本地文本，支持分组浏览、搜索、同名多线路聚合与纯公网安全代理播放 |
 | `kino-online-js-runner` | 在线频道 JS 运行器 | WASM 沙箱（`any`） | `online_channel` | 在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密/HTML 辅助与安全代理播放 |
 
+## 第五批（弹幕源 · 1 款）
+
+配合 Kino 插件接口 3.0（`danmaku_provider`），采用单插件兼容多后端设计，支持官方弹弹play、自建 `danmu_api` 与各类 Dandanplay v2 兼容代理。
+
+| 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
+| --- | --- | --- | --- | --- |
+| `kino-danmaku-dandanplay` | 弹弹play 兼容弹幕 | WASM 沙箱（`any`） | `danmaku_provider` | 对接弹弹play 开放平台、自建 `danmu_api` 与各类 Dandanplay v2 兼容弹幕源，支持番剧搜索、文件前 16 MiB 指纹与文件名自动匹配及 JSON/XML 双格式弹幕拉取 |
+
 ## 后续规划中（欢迎社区共建）
 
 以下方向仍在规划推进中，优先以轻量 WASM 沙箱（确需长连接时采用常驻原生 `exec/kprc`）落地，并欢迎社区共同参与：

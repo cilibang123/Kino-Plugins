@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T19:30:01Z",
+  "generated_at": "2026-12-30T19:30:40Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -106,13 +106,18 @@
     {
       "id": "kino-ai-subtitle",
       "name": "AI 字幕翻译",
-      "summary": "调用全站 AI 模型池或自定义 OpenAI 兼容接口翻译外文文本字幕，支持规则选源、只读目录预检、术语表统一与跨轮断点续翻。",
-      "description": "调用全站 AI 模型池或自定义 OpenAI 兼容接口翻译外文文本字幕，支持规则选源、只读目录预检、术语表统一与跨轮断点续翻。",
-      "category": "automation",
+      "summary": "把外文字幕翻译成简体或繁体中文，可用全站 AI 模型或自定义接口，支持新片入库后自动翻译。",
+      "description": "自动挑选外文文本字幕，译成简体或繁体中文，在影片所在目录另存为 SRT 文件，原字幕保持不变。可使用「设置 › AI」里的全站模型或兼容 OpenAI 的自定义接口。影片已有人工中文字幕或目录只读时会跳过。自动翻译默认关闭，启用时请同时打开定时任务和「新入库翻译」，并选择媒体库。",
+      "category": "subtitle",
       "author": "Kino",
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-ai-subtitle.png",
+        "sha256": "3b0872fd4ab9b676fcae403f45ad82447b29907fbd933cf6ec64fd95f087606b",
+        "size": 96722
+      },
       "origin": "official",
       "latest": "0.1.1",
       "versions": [

@@ -65,6 +65,14 @@
 | `kino-danmaku-dandanplay` | 弹弹play 兼容弹幕 | WASM 沙箱（`any`） | `danmaku_provider` | 对接弹弹play 开放平台、自建 `danmu_api` 与各类 Dandanplay v2 兼容弹幕源，支持番剧搜索、文件前 16 MiB 指纹与文件名自动匹配及 JSON/XML 双格式弹幕拉取 |
 | `kino-danmaku-public` | 公共弹幕（免 Key） | WASM 沙箱（`any`） | `danmaku_provider` | 直连聚合腾讯视频、爱奇艺、芒果 TV、哔哩哔哩与 Animeko 五大公共弹幕源，免 Key 零配置开箱即用，支持番剧影视搜索、自动匹配与标准 Bilibili XML 弹幕拉取 |
 
+## 第六批（AI 字幕 · 1 款）
+
+使用 Kino 插件接口 3.2，为缺少中文字幕的影片翻译已有的外文文本字幕。
+
+| 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
+| --- | --- | --- | --- | --- |
+| `kino-ai-subtitle` | AI 字幕翻译 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 译文可选简体或繁体中文，另存为 SRT 文件。可用全站 AI 模型或自定义接口，自动翻译默认关闭 |
+
 ## 后续规划中（欢迎社区共建）
 
 以下方向仍在规划推进中，优先以轻量 WASM 沙箱（确需长连接时采用常驻原生 `exec/kprc`）落地，并欢迎社区共同参与：

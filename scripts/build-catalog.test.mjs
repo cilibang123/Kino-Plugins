@@ -960,10 +960,10 @@ describe("plugin icon asset validation", () => {
       "subtitles:read_text",
       "subtitles:write_text",
     ];
-    entry.versions[1].capabilities = ["online_channel", "scheduled_task"];
+    entry.versions[1].capabilities = ["danmaku_provider", "online_channel", "scheduled_task"];
     const validated = validatePluginEntry(entry, `${entry.id}.json`);
     const v110 = validated.versions.find((v) => v.version === "1.1.0");
-    assert.deepEqual(v110.capabilities, ["online_channel", "scheduled_task"]);
+    assert.deepEqual(v110.capabilities, ["danmaku_provider", "online_channel", "scheduled_task"]);
     assert.deepEqual(v110.permissions_summary.operations, [
       "ai:complete",
       "library:read",

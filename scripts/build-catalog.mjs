@@ -60,6 +60,7 @@ const ALLOWED_CAPABILITIES = new Set([
   "scheduled_task",
   "segment_provider",
   "subtitle_provider",
+  "danmaku_provider",
   "resource_source",
   "chart_source",
   "view",

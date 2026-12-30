@@ -37,6 +37,7 @@ const PROVIDE_SECTION_TO_CAPABILITY = Object.freeze({
   "provides.scheduled-task": "scheduled_task",
   "provides.segment-provider": "segment_provider",
   "provides.subtitle-provider": "subtitle_provider",
+  "provides.danmaku-provider": "danmaku_provider",
   "provides.resource-source": "resource_source",
   "provides.chart-source": "chart_source",
   "provides.view": "view",
@@ -151,7 +152,7 @@ function parseTomlValue(raw) {
 function inferCategory(capabilities) {
   if (capabilities.includes("notify_channel")) return "notify";
   if (capabilities.includes("subtitle_provider")) return "subtitle";
-  if (capabilities.includes("segment_provider") || capabilities.includes("online_channel")) return "media";
+  if (capabilities.includes("segment_provider") || capabilities.includes("danmaku_provider") || capabilities.includes("online_channel")) return "media";
   if (capabilities.includes("resource_source")) return "resource";
   if (capabilities.includes("chart_source")) return "chart";
   if (capabilities.includes("scheduled_task")) return "automation";

@@ -49,12 +49,12 @@
 
 ## 第四批（在线频道 · 2 款）
 
-配合 Kino 插件接口 3.1（`online_channel`），所有外链域名均须由管理员显式审批且限定纯公网访问。
+配合 Kino 插件接口 3.1（`online_channel`），默认放行全部公网域名并拦截内网、本机回环与云元数据地址，通过短效播放票据与安全代理播放。
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
 | `kino-online-m3u` | M3U 直播频道 | WASM 沙箱（`any`） | `online_channel` | 解析标准 M3U / M3U8 直播订阅列表或本地文本，支持分组浏览、搜索、同名多线路聚合与纯公网安全代理播放 |
-| `kino-online-js-runner` | 在线频道 JS 运行器 | WASM 沙箱（`any`） | `online_channel` | 在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密/HTML 辅助与安全代理播放 |
+| `kino-online-js-runner` | 在线频道 JS 运行器 | WASM 沙箱（`any`） | `online_channel` | 在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持加解密、HTML 解析辅助与纯公网安全代理播放 |
 
 ## 第五批（弹幕源 · 1 款）
 

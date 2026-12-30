@@ -1,0 +1,47 @@
+{
+  "id": "kino-ai-subtitle",
+  "name": "AI 字幕翻译",
+  "summary": "调用全站 AI 模型池或自定义 OpenAI 兼容接口翻译外文文本字幕，支持规则选源、只读目录预检、术语表统一与跨轮断点续翻。",
+  "description": "调用全站 AI 模型池或自定义 OpenAI 兼容接口翻译外文文本字幕，支持规则选源、只读目录预检、术语表统一与跨轮断点续翻。",
+  "category": "automation",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "0.1.1",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "prerelease": false,
+      "released_at": "2026-12-30T19:30:01Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按接口、字幕、自动、队列、记录分组展示，关键状态收进左侧名片，主动作与次要操作分明。\n- 新增模型来源切换（全站模型 / 自定义接口），按来源自动显示对应设置项；提示词改为多行文本框。\n- 优化记录表与失败清单，出错状态高亮标红、时间列统一放在末尾，连接测试与操作失败时直接提示错误。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "ai:complete",
+          "library:read",
+          "subtitles:read_text",
+          "subtitles:write_text"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.1/kino-ai-subtitle-0.1.1-any.kplugin",
+          "sha256": "e28fdf5b26722ce7e2b450d412fcf8290bca7cebb0b57dbd7cdd14d495865d31",
+          "size": 308207
+        }
+      ]
+    }
+  ]
+}

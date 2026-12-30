@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.0",
+  "latest": "0.2.0",
   "versions": [
+    {
+      "version": "0.2.0",
+      "prerelease": false,
+      "released_at": "2026-12-30T05:58:28Z",
+      "yanked": null,
+      "notes": "### 变更\n- 移除管理员手动维护的域名白名单配置字段，改为依托宿主纯公网出网与代理策略直接放行全部公网 M3U 订阅与直播流域名，同时继续拦截内网、本机回环、链路本地与云元数据地址。",
+      "runtime": "wasm",
+      "min_contract": "^3.1",
+      "capabilities": [
+        "online_channel"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.6/kino-online-m3u-0.2.0-any.kplugin",
+          "sha256": "0de0bc4c0473728f1608e1e770aae9625ebf7c85bf1437f32e3877e145a9dd58",
+          "size": 109144
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "prerelease": false,

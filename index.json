@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T18:55:44Z",
+  "generated_at": "2026-12-30T19:10:28Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -107,7 +107,7 @@
       "id": "kino-ai-translator",
       "name": "AI 资料翻译",
       "summary": "调用全站 AI 模型或自定义接口，将外文片名、剧情简介与演职员信息译为简体中文，支持本地繁转简、留底恢复与锁定保护。",
-      "description": "接入全站统一 AI 模型池或自定义 OpenAI 兼容接口，将外文标题、剧情简介及演职员姓名与角色名译为简体中文；支持本地繁转简、长简介分段翻译、质量把关、写入前留底恢复与手动锁定保护，并适配局域网本地大模型长超时与 Momo 视频库。",
+      "description": "接入全站 AI 模型池或自定义 OpenAI 兼容接口，将外文标题、剧情简介及演职员姓名与角色名译为简体中文。支持本地繁转简、长简介分段翻译、质量检查、写入前备份与恢复、手动锁定保护，也支持独立视频库和响应较慢的局域网模型。",
       "category": "media",
       "author": "Kino",
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
@@ -2175,6 +2175,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-danmaku-dandanplay.png",
+        "sha256": "d6bd4a49efa1eaa1224141b76b23cce0ac4c452b609b6f478b3dd539ae878887",
+        "size": 12596
+      },
       "origin": "official",
       "latest": "0.1.1",
       "versions": [
@@ -2243,6 +2248,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-danmaku-public.png",
+        "sha256": "c4bcbe5118c1dd496deae79672dbb67627cdd979baf9f5b3534ea16b491f991e",
+        "size": 67951
+      },
       "origin": "official",
       "latest": "0.1.1",
       "versions": [
@@ -2598,6 +2608,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-online-js-runner.png",
+        "sha256": "0670fa1ffe3eb6d55232f477988db277d140244e746d3ca8cf6099efe85186b9",
+        "size": 11286
+      },
       "origin": "official",
       "latest": "0.2.1",
       "versions": [
@@ -2691,6 +2706,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-online-m3u.png",
+        "sha256": "eeb16a7b88d59d66e1e353635061cbcb029a48f80da0494f834fcaa6ff6fcd05",
+        "size": 103296
+      },
       "origin": "official",
       "latest": "0.2.1",
       "versions": [

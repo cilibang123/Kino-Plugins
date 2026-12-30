@@ -49,21 +49,20 @@
 
 ## 第四批（在线频道 · 2 款）
 
-配合 Kino 插件接口 3.1（`online_channel`），默认放行全部公网域名并拦截内网、本机回环与云元数据地址，通过短效播放票据与安全代理播放。
+两个插件共用在线频道页，管理员可以按用户设置访问权限。升级到脚本频道 0.3.0 前请先留存原脚本，升级后需要重新导入。
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
 | `kino-online-m3u` | M3U 直播频道 | WASM 沙箱（`any`） | `online_channel` | 解析标准 M3U / M3U8 直播订阅列表或本地文本，支持分组浏览、搜索、同名多线路聚合与纯公网安全代理播放 |
-| `kino-online-js-runner` | 在线频道 JS 运行器 | WASM 沙箱（`any`） | `online_channel` | 在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持加解密、HTML 解析辅助与纯公网安全代理播放 |
+| `kino-online-js-runner` | 脚本频道 | WASM 沙箱（`any`） | `online_channel` | 需要 Kino 插件接口 3.3。可用网址、文件或粘贴添加最多 16 个脚本，支持 Kino 脚本和未加密的 Forward 模块。每个脚本单独显示为一个来源。 |
 
-## 第五批（弹幕源 · 2 款）
+## 第五批（弹幕 · 1 款）
 
-配合 Kino 插件接口 3.0（`danmaku_provider`），同时提供「弹弹play 兼容弹幕」（对接官方/自建 `danmu_api`/Dandanplay v2 代理）与「公共弹幕（免 Key）」（直连聚合五大平台公开弹幕源，开箱即用）。
+“公共弹幕”和“弹弹play 兼容弹幕”已合并。请安装新的“弹幕”插件，需要使用弹弹play 时重新填写接口地址。旧插件的设置不会自动转入。
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
-| `kino-danmaku-dandanplay` | 弹弹play 兼容弹幕 | WASM 沙箱（`any`） | `danmaku_provider` | 对接弹弹play 开放平台、自建 `danmu_api` 与各类 Dandanplay v2 兼容弹幕源，支持番剧搜索、文件前 16 MiB 指纹与文件名自动匹配及 JSON/XML 双格式弹幕拉取 |
-| `kino-danmaku-public` | 公共弹幕（免 Key） | WASM 沙箱（`any`） | `danmaku_provider` | 直连聚合腾讯视频、爱奇艺、芒果 TV、哔哩哔哩与 Animeko 五大公共弹幕源，免 Key 零配置开箱即用，支持番剧影视搜索、自动匹配与标准 Bilibili XML 弹幕拉取 |
+| `kino-danmaku` | 弹幕 | WASM 沙箱（`any`） | `danmaku_provider` | 支持腾讯视频、爱奇艺、芒果 TV、哔哩哔哩和 Animeko。配置弹弹play 后优先匹配，未命中或出错时再查公共来源。多条候选由管理员选择。 |
 
 ## 第六批（AI 字幕 · 1 款）
 

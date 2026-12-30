@@ -1,8 +1,8 @@
 {
   "id": "kino-online-js-runner",
-  "name": "在线频道 JS 运行器",
-  "summary": "在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密与 HTML 解析辅助及安全代理播放。",
-  "description": "在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密与 HTML 解析辅助及安全代理播放。",
+  "name": "脚本频道",
+  "summary": "用脚本添加在线频道，兼容 Kino 脚本和未加密的 Forward 模块。",
+  "description": "用脚本添加在线频道，兼容 Kino 脚本和未加密的 Forward 模块。",
   "category": "media",
   "author": "Kino",
   "homepage": "https://github.com/cilibang123/Kino-Plugins",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T19:40:09Z",
+  "generated_at": "2026-12-30T19:41:22Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -2227,6 +2227,11 @@
       "homepage": "https://github.com/cilibang123/Kino-Plugins",
       "source": null,
       "license": "Proprietary",
+      "icon": {
+        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-danmaku.png",
+        "sha256": "c4bcbe5118c1dd496deae79672dbb67627cdd979baf9f5b3534ea16b491f991e",
+        "size": 67951
+      },
       "origin": "official",
       "latest": "0.1.0",
       "versions": [
@@ -2254,151 +2259,6 @@
               "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.6.0/kino-danmaku-0.1.0-any.kplugin",
               "sha256": "c8bd2989a988d9ae3dfd7b1c30e0345187a4058ee4584b23997ee0ab16770043",
               "size": 420765
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kino-danmaku-dandanplay",
-      "name": "弹弹play 兼容弹幕",
-      "summary": "对接弹弹play 开放平台、自建 danmu_api 与各类 Dandanplay v2 兼容弹幕源，支持番剧搜索、文件指纹与文件名自动匹配及 JSON/XML 双格式弹幕拉取。",
-      "description": "对接弹弹play 开放平台、自建 danmu_api 与各类 Dandanplay v2 兼容弹幕源，支持番剧搜索、文件指纹与文件名自动匹配及 JSON/XML 双格式弹幕拉取。",
-      "category": "media",
-      "author": "Kino",
-      "homepage": "https://github.com/cilibang123/Kino-Plugins",
-      "source": null,
-      "license": "Proprietary",
-      "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-danmaku-dandanplay.png",
-        "sha256": "d6bd4a49efa1eaa1224141b76b23cce0ac4c452b609b6f478b3dd539ae878887",
-        "size": 12596
-      },
-      "origin": "official",
-      "latest": "0.1.1",
-      "versions": [
-        {
-          "version": "0.1.1",
-          "prerelease": false,
-          "released_at": "2026-12-30T18:55:43Z",
-          "yanked": null,
-          "notes": "### 新增\n- 新增连接测试按钮，支持保存前直接检测接口连通性与鉴权配置。\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按连接与弹幕分组，按鉴权方式自动显隐对应输入项，超时字段带单位与上下限校验。",
-          "runtime": "wasm",
-          "min_contract": "^3.2",
-          "capabilities": [
-            "danmaku_provider",
-            "view"
-          ],
-          "permissions_summary": {
-            "network": true,
-            "operations": [],
-            "paths": [],
-            "callbacks": []
-          },
-          "artifacts": [
-            {
-              "platform": "any",
-              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-danmaku-dandanplay-0.1.1-any.kplugin",
-              "sha256": "836d8e9cae82d0bd2730978e279e377463944cf922b9bcd8b552c90291bc3d6e",
-              "size": 195230
-            }
-          ]
-        },
-        {
-          "version": "0.1.0",
-          "prerelease": false,
-          "released_at": "2026-12-30T05:22:58Z",
-          "yanked": null,
-          "notes": "### 新增\n- 首个官方纯 Rust WebAssembly（`wasm32-wasip2`）弹弹play 兼容弹幕插件（`kino-danmaku-dandanplay`），提供 `danmaku_provider` 扩展能力。\n- 单一插件兼容官方弹弹play 开放平台、自建 `danmu_api`（支持路径前缀令牌与局域网服务地址）及各类第三方 Dandanplay v2 兼容代理。\n- 支持无鉴权、`dandanplay_v2`（`X-AppId` / `X-Timestamp` / `X-Signature` SHA-256 + Base64 签名）与 `header_token`（自定义请求头清洗与防注入）三种鉴权方式。\n- 实现番剧/分集搜索（`search`）、文件前 16 MiB MD5 与文件名自动匹配（`match`）及 JSON/XML 双格式弹幕拉取与标准 Bilibili XML 规范化输出（`fetch`，含严格 XML 转义、去 DOCTYPE 与超 4 MiB 均匀抽稀）。\n- 全链路错误文案与运行日志严格脱敏，屏蔽路径前缀令牌、密钥与签名等敏感内容。",
-          "runtime": "wasm",
-          "min_contract": "^3.0",
-          "capabilities": [
-            "danmaku_provider"
-          ],
-          "permissions_summary": {
-            "network": true,
-            "operations": [],
-            "paths": [],
-            "callbacks": []
-          },
-          "artifacts": [
-            {
-              "platform": "any",
-              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.5/kino-danmaku-dandanplay-0.1.0-any.kplugin",
-              "sha256": "da75d0cc28725aed24d298e5c54a8c318427ef9b7abbd5fc5adce37168815901",
-              "size": 174891
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "kino-danmaku-public",
-      "name": "公共弹幕（免 Key）",
-      "summary": "直连聚合腾讯视频、爱奇艺、芒果 TV、哔哩哔哩与 Animeko 五大公共弹幕源，免 Key 零配置开箱即用，支持番剧影视搜索、自动匹配与标准 Bilibili XML 弹幕拉取。",
-      "description": "直连聚合腾讯视频、爱奇艺、芒果 TV、哔哩哔哩与 Animeko 五大公共弹幕源，免 Key 零配置开箱即用，支持番剧影视搜索、自动匹配与标准 Bilibili XML 弹幕拉取。",
-      "category": "media",
-      "author": "Kino",
-      "homepage": "https://github.com/cilibang123/Kino-Plugins",
-      "source": null,
-      "license": "Proprietary",
-      "icon": {
-        "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-danmaku-public.png",
-        "sha256": "c4bcbe5118c1dd496deae79672dbb67627cdd979baf9f5b3534ea16b491f991e",
-        "size": 67951
-      },
-      "origin": "official",
-      "latest": "0.1.1",
-      "versions": [
-        {
-          "version": "0.1.1",
-          "prerelease": false,
-          "released_at": "2026-12-30T18:55:43Z",
-          "yanked": null,
-          "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按来源与限制分组，五个平台开关合并为「弹幕来源」多选标签，数值设置补充单位与范围限制。",
-          "runtime": "wasm",
-          "min_contract": "^3.2",
-          "capabilities": [
-            "danmaku_provider"
-          ],
-          "permissions_summary": {
-            "network": true,
-            "operations": [],
-            "paths": [],
-            "callbacks": []
-          },
-          "artifacts": [
-            {
-              "platform": "any",
-              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-danmaku-public-0.1.1-any.kplugin",
-              "sha256": "096416e6f4aa4352ecca1635746493bd671976bc0f9eb3f0471adc0e112b4fe4",
-              "size": 389072
-            }
-          ]
-        },
-        {
-          "version": "0.1.0",
-          "prerelease": false,
-          "released_at": "2026-12-30T09:40:57Z",
-          "yanked": null,
-          "notes": "### 新增\n- 首个官方免 Key 五源聚合公共弹幕纯 Rust WebAssembly（`wasm32-wasip2`）插件（`kino-danmaku-public`），提供 `danmaku_provider`（`public`）扩展能力，零配置开箱即用。\n- 内置直连聚合腾讯视频、爱奇艺（`_60_.br` Brotli + Protobuf 协议）、芒果 TV（`aphone` 检索 + 静态 CDN JSON）、哔哩哔哩（访客 `buvid3/buvid4` + WBI 签名 + `web/seg.so` Protobuf 与 `list.so` raw deflate XML 回退）及 Animeko（Bangumi 搜索 + 开放社区弹幕）五大公开弹幕源，不依赖任何第三方中转代理。\n- 支持五源隔离容错搜索、目标分集居中 50 集窗口切片、基于标题相似度/季号/集号的自动匹配三态分流（`Matched` / `Ambiguous` / `Unmatched`）以及单集拉取时间预算保护与均匀抽稀。\n- 全链路落实安全校验与脱敏：`episode_id` 与路径段白名单防注入、芒果动态 CDN 仅放行 `.hitv.com` / `.mgtv.com` 合法 HTTPS 域名（防 SSRF）、可选 `bilibili_cookie` 永不进入日志与错误文案，并输出严格转义且不超过 4 MiB 的标准 Bilibili XML。",
-          "runtime": "wasm",
-          "min_contract": "^3.0",
-          "capabilities": [
-            "danmaku_provider"
-          ],
-          "permissions_summary": {
-            "network": true,
-            "operations": [],
-            "paths": [],
-            "callbacks": []
-          },
-          "artifacts": [
-            {
-              "platform": "any",
-              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.4.7/kino-danmaku-public-0.1.0-any.kplugin",
-              "sha256": "9dc5e15f86549fd162901d7f7d0149e90a9935f0ac9644d8408fb4afdc3e13a8",
-              "size": 326387
             }
           ]
         }
@@ -2694,9 +2554,9 @@
     },
     {
       "id": "kino-online-js-runner",
-      "name": "在线频道 JS 运行器",
-      "summary": "在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密与 HTML 解析辅助及安全代理播放。",
-      "description": "在 WebAssembly 沙箱内运行管理员手动导入的在线频道解析脚本，支持纯公网域名审批、加解密与 HTML 解析辅助及安全代理播放。",
+      "name": "脚本频道",
+      "summary": "用脚本添加在线频道，兼容 Kino 脚本和未加密的 Forward 模块。",
+      "description": "用脚本添加在线频道，兼容 Kino 脚本和未加密的 Forward 模块。",
       "category": "media",
       "author": "Kino",
       "homepage": "https://github.com/cilibang123/Kino-Plugins",

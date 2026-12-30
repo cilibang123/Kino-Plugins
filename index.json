@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T19:30:40Z",
+  "generated_at": "2026-12-30T19:40:09Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -2218,6 +2218,48 @@
       ]
     },
     {
+      "id": "kino-danmaku",
+      "name": "弹幕",
+      "summary": "为影视和番剧匹配弹幕。自带腾讯视频、爱奇艺、芒果 TV、哔哩哔哩和 Animeko 五个来源，也可接入弹弹play。",
+      "description": "为影视和番剧匹配弹幕。自带腾讯视频、爱奇艺、芒果 TV、哔哩哔哩和 Animeko 五个来源，也可接入弹弹play。",
+      "category": "media",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
+      "source": null,
+      "license": "Proprietary",
+      "origin": "official",
+      "latest": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "prerelease": false,
+          "released_at": "2026-12-30T19:40:09Z",
+          "yanked": null,
+          "notes": "### 新增\n- 原“弹弹play”和“公共弹幕”两个插件合为一个“弹幕”插件，安装后即可使用腾讯视频、爱奇艺、芒果 TV、哔哩哔哩和 Animeko 五个来源。\n- 可填写弹弹play 接口地址（开放平台、自建或局域网均可）。填写后优先使用，没有结果或出错时改用其他来源。\n- 搜索结果标明来源平台，每集弹幕只取自所选平台。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "danmaku_provider",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.6.0/kino-danmaku-0.1.0-any.kplugin",
+              "sha256": "c8bd2989a988d9ae3dfd7b1c30e0345187a4058ee4584b23997ee0ab16770043",
+              "size": 420765
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kino-danmaku-dandanplay",
       "name": "弹弹play 兼容弹幕",
       "summary": "对接弹弹play 开放平台、自建 danmu_api 与各类 Dandanplay v2 兼容弹幕源，支持番剧搜索、文件指纹与文件名自动匹配及 JSON/XML 双格式弹幕拉取。",
@@ -2666,8 +2708,34 @@
         "size": 11286
       },
       "origin": "official",
-      "latest": "0.2.1",
+      "latest": "0.3.0",
       "versions": [
+        {
+          "version": "0.3.0",
+          "prerelease": false,
+          "released_at": "2026-12-30T19:40:09Z",
+          "yanked": null,
+          "notes": "### 新增\n- 可以添加多个脚本（最多 16 个，合计不超过 512 KiB），每个脚本是一个独立来源，参数和缓存互不影响。\n- 支持从网址导入脚本，并可一键更新。\n- 兼容未加密的 Forward 模块：分类、翻页、搜索、详情和多线路播放。依赖 TMDB 接口的模块暂不支持。\n- 脚本语法有误时，提示脚本名和行号。\n\n### 变更\n- 插件更名为“脚本频道”，需要重新填写一次脚本。",
+          "runtime": "wasm",
+          "min_contract": "^3.3",
+          "capabilities": [
+            "online_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.6.0/kino-online-js-runner-0.3.0-any.kplugin",
+              "sha256": "7d17bccf13156ce91f064eae661c98d1c59d3efa184bcc10c04d6ab57aeb999e",
+              "size": 1243168
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "prerelease": false,

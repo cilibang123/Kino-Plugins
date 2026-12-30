@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "versions": [
+    {
+      "version": "0.2.1",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按频道与播放分组展示。\n- 订阅地址改为表格逐行填写（名称、地址，最多 8 条），刷新间隔改为按分钟填写，内联 M3U 文本支持直接导入 `.m3u` / `.m3u8` / `.txt` 文件。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "online_channel"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-online-m3u-0.2.1-any.kplugin",
+          "sha256": "480775df8a4ad1358ae701c826f205ee53a1f0d5b05fc5c1ef61effec1ca6da1",
+          "size": 205768
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "prerelease": false,

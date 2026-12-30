@@ -9,8 +9,35 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.0",
+  "latest": "0.1.1",
   "versions": [
+    {
+      "version": "0.1.1",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 新增\n- 新增连接测试按钮，支持保存前直接检测接口连通性与鉴权配置。\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按连接与弹幕分组，按鉴权方式自动显隐对应输入项，超时字段带单位与上下限校验。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "danmaku_provider",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-danmaku-dandanplay-0.1.1-any.kplugin",
+          "sha256": "836d8e9cae82d0bd2730978e279e377463944cf922b9bcd8b552c90291bc3d6e",
+          "size": 195230
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "prerelease": false,

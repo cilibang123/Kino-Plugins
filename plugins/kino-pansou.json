@@ -9,8 +9,35 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.2",
+  "latest": "0.1.3",
   "versions": [
+    {
+      "version": "0.1.3",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按连接与筛选分组展示，关键状态与上次搜索收进左侧名片，搜索资源与连接测试独立呈现。\n- 网盘类型改为多选标签，限定频道与限定插件改为逐项添加的多选列表，返回上限与请求超时补充单位与范围限制。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "resource_source",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-pansou-0.1.3-any.kplugin",
+          "sha256": "859da1f93cdd5d6b49003b97b1cdda43882da396df09bc777529b8132285e31c",
+          "size": 325715
+        }
+      ]
+    },
     {
       "version": "0.1.2",
       "prerelease": false,

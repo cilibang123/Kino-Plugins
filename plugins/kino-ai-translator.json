@@ -9,8 +9,39 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "versions": [
+    {
+      "version": "0.2.1",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按接口、内容、检查、定时、记录分组展示，关键进度与统计收进左侧名片，常用动作归入菜单与测试按钮。\n- 新增模型来源切换（全站模型 / 自定义接口），按来源自动显隐对应配置项；五项翻译开关合并为「翻译内容」多选标签，提示词改为多行文本框；「关闭思考」「省去温度」改为正向开关「思考模式」（默认关闭）与「温度参数」（默认开启）。\n- 优化记录表与失败清单，出错状态标红、时间列统一放在末尾，测试连接与操作失败时明确标记错误。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "ai:complete",
+          "library:read",
+          "library:write"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-ai-translator-0.2.1-any.kplugin",
+          "sha256": "e141f6e7a1dfd60e6dfab61d1172e9b012b7d211f22b90cd2cd5ce24f5cc4c43",
+          "size": 384529
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "prerelease": false,

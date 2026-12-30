@@ -9,8 +9,39 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.2",
+  "latest": "0.1.3",
   "versions": [
+    {
+      "version": "0.1.3",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按简报、定时、动态、推送分组展示，入库、完成、在追与上次推送收进左侧名片，预览简报与清空统计归入右上角菜单。\n- 推送历史表时间列移至末尾，仅在查询异常时显示提醒横幅，统计窗口与明细上限补充单位与上下限。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read",
+          "notify:send",
+          "subscriptions:read"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-subscribe-digest-0.1.3-any.kplugin",
+          "sha256": "28f40d481a4bbd0bc4f901c6eb9b3ed50e70730247468c569e86c2553f239e76",
+          "size": 270174
+        }
+      ]
+    },
     {
       "version": "0.1.2",
       "prerelease": false,

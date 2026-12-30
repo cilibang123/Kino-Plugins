@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.1.0",
+  "latest": "0.1.1",
   "versions": [
+    {
+      "version": "0.1.1",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按来源与限制分组，五个平台开关合并为「弹幕来源」多选标签，数值设置补充单位与范围限制。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "danmaku_provider"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-danmaku-public-0.1.1-any.kplugin",
+          "sha256": "096416e6f4aa4352ecca1635746493bd671976bc0f9eb3f0471adc0e112b4fe4",
+          "size": 389072
+        }
+      ]
+    },
     {
       "version": "0.1.0",
       "prerelease": false,

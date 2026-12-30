@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "versions": [
+    {
+      "version": "0.2.1",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按脚本与限制分组；脚本内容和运行参数接入统一代码与 JSON 编辑框，支持直接导入 `.js` 和 `.json` 文件，数值项补充单位与上下限。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "online_channel"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-online-js-runner-0.2.1-any.kplugin",
+          "sha256": "158432275c6d1f8dd5e5584f8dfbb2ed9cc59dd78fa6a38154962c5e053edae0",
+          "size": 1202692
+        }
+      ]
+    },
     {
       "version": "0.2.0",
       "prerelease": false,

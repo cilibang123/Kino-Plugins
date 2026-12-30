@@ -9,8 +9,38 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "versions": [
+    {
+      "version": "1.0.3",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按站点、定时、通知分组展示，提供「立即签到」主动作。\n- 参与签到的 PT 站点改为直接从站点列表多选（未选时保持不处理），自定义签到路径改为表格逐行填写，移除不常用的时区偏移选项（固定北京时间）。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "scheduled_task"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "notify:send",
+          "sources.pt.list",
+          "sources:pt"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-pt-checkin-1.0.3-any.kplugin",
+          "sha256": "9ae8927739ef7da31392df7ea4159feacf8d0689e04fea198e83e56bc652928d",
+          "size": 168210
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "prerelease": false,

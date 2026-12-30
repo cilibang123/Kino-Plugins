@@ -9,8 +9,39 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "versions": [
+    {
+      "version": "1.0.3",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按账号、清理、定时、通知分组展示，提供「立即清理」主动作。\n- 目标 115 账号改为直接从已接入账号列表中多选（未选时保持不处理），保留期限补充单位、范围与零值含义。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "scheduled_task"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "notify:send",
+          "p115.accounts.list",
+          "p115.recyclebin.list",
+          "p115:recyclebin"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-p115-recyclebin-1.0.3-any.kplugin",
+          "sha256": "206736ee72eae3003ea44931e384280078edc2eb3133a38313cf86509382a322",
+          "size": 117072
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "prerelease": false,

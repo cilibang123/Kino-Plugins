@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T09:40:57Z",
+  "generated_at": "2026-12-30T18:55:44Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -119,8 +119,39 @@
         "size": 123438
       },
       "origin": "official",
-      "latest": "0.2.0",
+      "latest": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按接口、内容、检查、定时、记录分组展示，关键进度与统计收进左侧名片，常用动作归入菜单与测试按钮。\n- 新增模型来源切换（全站模型 / 自定义接口），按来源自动显隐对应配置项；五项翻译开关合并为「翻译内容」多选标签，提示词改为多行文本框；「关闭思考」「省去温度」改为正向开关「思考模式」（默认关闭）与「温度参数」（默认开启）。\n- 优化记录表与失败清单，出错状态标红、时间列统一放在末尾，测试连接与操作失败时明确标记错误。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "ai:complete",
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-ai-translator-0.2.1-any.kplugin",
+              "sha256": "e141f6e7a1dfd60e6dfab61d1172e9b012b7d211f22b90cd2cd5ce24f5cc4c43",
+              "size": 384529
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "prerelease": false,
@@ -2145,8 +2176,35 @@
       "source": null,
       "license": "Proprietary",
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增连接测试按钮，支持保存前直接检测接口连通性与鉴权配置。\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按连接与弹幕分组，按鉴权方式自动显隐对应输入项，超时字段带单位与上下限校验。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "danmaku_provider",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-danmaku-dandanplay-0.1.1-any.kplugin",
+              "sha256": "836d8e9cae82d0bd2730978e279e377463944cf922b9bcd8b552c90291bc3d6e",
+              "size": 195230
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -2186,8 +2244,34 @@
       "source": null,
       "license": "Proprietary",
       "origin": "official",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按来源与限制分组，五个平台开关合并为「弹幕来源」多选标签，数值设置补充单位与范围限制。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "danmaku_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-danmaku-public-0.1.1-any.kplugin",
+              "sha256": "096416e6f4aa4352ecca1635746493bd671976bc0f9eb3f0471adc0e112b4fe4",
+              "size": 389072
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "prerelease": false,
@@ -2232,8 +2316,38 @@
         "size": 111815
       },
       "origin": "official",
-      "latest": "0.1.2",
+      "latest": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按内容、定时、账号、待确认、记录分组展示，简介规则改用说明卡片，补齐左侧名片统计与「立即补全」主动作。\n- 优化待确认表与最近记录表，手动绑定入口紧跟待确认表，异常项标红、时间列移至末尾，操作失败时直接反馈错误。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "library:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-douban-cn-0.1.3-any.kplugin",
+              "sha256": "375e9acf8cc625e139c4d7ba49eacc8b7be0521ab536710e3225c50506535b88",
+              "size": 363126
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "prerelease": false,
@@ -2342,8 +2456,40 @@
         "size": 152298
       },
       "origin": "official",
-      "latest": "0.1.2",
+      "latest": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按账号、订阅、定时、连接、待确认、动态分组展示，概况与待确认计数收进左侧名片。\n- 豆瓣用户改为逐项添加的多选列表，默认电影库与剧集库改为直接从媒体库下拉选择，首次同步策略改用说明卡片。\n- 优化待确认表与最近动态表，原因列高亮标红、时间列移至末尾。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "library:read",
+              "notify:send",
+              "subscriptions:read",
+              "subscriptions:write"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-douban-wish-0.1.3-any.kplugin",
+              "sha256": "65c96c4db7a3101e35ec943e6b60ffee9d1ef1acae887da185c540f3901bbd27",
+              "size": 295596
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "prerelease": false,
@@ -2453,8 +2599,34 @@
       "source": null,
       "license": "Proprietary",
       "origin": "official",
-      "latest": "0.2.0",
+      "latest": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按脚本与限制分组；脚本内容和运行参数接入统一代码与 JSON 编辑框，支持直接导入 `.js` 和 `.json` 文件，数值项补充单位与上下限。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "online_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-online-js-runner-0.2.1-any.kplugin",
+              "sha256": "158432275c6d1f8dd5e5584f8dfbb2ed9cc59dd78fa6a38154962c5e053edae0",
+              "size": 1202692
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "prerelease": false,
@@ -2520,8 +2692,34 @@
       "source": null,
       "license": "Proprietary",
       "origin": "official",
-      "latest": "0.2.0",
+      "latest": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 新增\n- 补上图标。\n\n### 改进\n- 适配新版统一配置页，按频道与播放分组展示。\n- 订阅地址改为表格逐行填写（名称、地址，最多 8 条），刷新间隔改为按分钟填写，内联 M3U 文本支持直接导入 `.m3u` / `.m3u8` / `.txt` 文件。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "online_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-online-m3u-0.2.1-any.kplugin",
+              "sha256": "480775df8a4ad1358ae701c826f205ee53a1f0d5b05fc5c1ef61effec1ca6da1",
+              "size": 205768
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "prerelease": false,
@@ -2592,8 +2790,38 @@
         "size": 26821
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按账号、定时、通知分组展示，提供「立即签到」主动作。\n- 参与签到的 115 账号改为直接从已接入账号列表中多选（不选则默认全部），补充请求超时单位与上下限。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115:proxy"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-p115-checkin-1.0.3-any.kplugin",
+              "sha256": "dd19874fc2dbfbbbe73834d80f22de0aa5121228ed6b26d35743b05a11875995",
+              "size": 131364
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -2702,8 +2930,39 @@
         "size": 27579
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按账号、清理、定时、通知分组展示，提供「立即清理」主动作。\n- 目标 115 账号改为直接从已接入账号列表中多选（未选时保持不处理），保留期限补充单位、范围与零值含义。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.recyclebin.list",
+              "p115:recyclebin"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-p115-recyclebin-1.0.3-any.kplugin",
+              "sha256": "206736ee72eae3003ea44931e384280078edc2eb3133a38313cf86509382a322",
+              "size": 117072
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -2815,8 +3074,35 @@
         "size": 167347
       },
       "origin": "official",
-      "latest": "0.1.2",
+      "latest": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按连接与筛选分组展示，关键状态与上次搜索收进左侧名片，搜索资源与连接测试独立呈现。\n- 网盘类型改为多选标签，限定频道与限定插件改为逐项添加的多选列表，返回上限与请求超时补充单位与范围限制。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "resource_source",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-pansou-0.1.3-any.kplugin",
+              "sha256": "859da1f93cdd5d6b49003b97b1cdda43882da396df09bc777529b8132285e31c",
+              "size": 325715
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "prerelease": false,
@@ -2916,8 +3202,38 @@
         "size": 35790
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按站点、定时、通知分组展示，提供「立即签到」主动作。\n- 参与签到的 PT 站点改为直接从站点列表多选（未选时保持不处理），自定义签到路径改为表格逐行填写，移除不常用的时区偏移选项（固定北京时间）。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "notify:send",
+              "sources.pt.list",
+              "sources:pt"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-pt-checkin-1.0.3-any.kplugin",
+              "sha256": "9ae8927739ef7da31392df7ea4159feacf8d0689e04fea198e83e56bc652928d",
+              "size": 168210
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -3026,8 +3342,40 @@
         "size": 215675
       },
       "origin": "official",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
+        {
+          "version": "0.2.10",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按账号、搜索、签到、回调分组展示，账号数、积分、签到与解锁缓存收进左侧名片，提供「立即签到」主动作。\n- 账号列表异常或过期状态标红，新增账号按钮与表格收拢在同一区域，仅在需要处理或配置异常时显示提醒横幅。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send"
+            ],
+            "paths": [],
+            "callbacks": [
+              "oauth"
+            ]
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-re0-0.2.10-any.kplugin",
+              "sha256": "2ca36c7baa4e74f4329e9c39485b34c133ff1e04292b5ff0b9ce32fce787d48f",
+              "size": 512441
+            }
+          ]
+        },
         {
           "version": "0.2.9",
           "prerelease": false,
@@ -3206,8 +3554,39 @@
         "size": 153096
       },
       "origin": "official",
-      "latest": "0.1.2",
+      "latest": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按简报、定时、动态、推送分组展示，入库、完成、在追与上次推送收进左侧名片，预览简报与清空统计归入右上角菜单。\n- 推送历史表时间列移至末尾，仅在查询异常时显示提醒横幅，统计窗口与明细上限补充单位与上下限。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": false,
+            "operations": [
+              "library:read",
+              "notify:send",
+              "subscriptions:read"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-subscribe-digest-0.1.3-any.kplugin",
+              "sha256": "28f40d481a4bbd0bc4f901c6eb9b3ed50e70730247468c569e86c2553f239e76",
+              "size": 270174
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "prerelease": false,
@@ -3319,8 +3698,34 @@
         "size": 190123
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，归整接口设置与字段文案，精简说明文字。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-subtitle-assrt-1.0.3-any.kplugin",
+              "sha256": "04f1dbe5fd5cb05f853054dcbf7db0361c7f865a57dbc341b97f6fefb2c04a8e",
+              "size": 272837
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -3417,8 +3822,34 @@
         "size": 57302
       },
       "origin": "official",
-      "latest": "1.0.3",
+      "latest": "1.0.4",
       "versions": [
+        {
+          "version": "1.0.4",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，归整接口设置并统一字段名称与说明文字。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-subtitle-feiniu-1.0.4-any.kplugin",
+              "sha256": "e7e52b634e63ec4560755fc58b7b9270754ec23285114473c009de84a6b5bc04",
+              "size": 144723
+            }
+          ]
+        },
         {
           "version": "1.0.3",
           "prerelease": false,
@@ -3489,8 +3920,34 @@
         "size": 124527
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，归整接口设置并统一字段名称与说明文字。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "subtitle_provider"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-subtitle-xunlei-1.0.3-any.kplugin",
+              "sha256": "37e9fd8f28bcd91f58410a8902ee31f7cc09205be29fb3b80cfb741635295c4b",
+              "size": 204007
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -3587,8 +4044,41 @@
         "size": 17356
       },
       "origin": "official",
-      "latest": "0.1.3",
+      "latest": "0.1.4",
       "versions": [
+        {
+          "version": "0.1.4",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，按频道、资源、账号、定时分组展示，账号、代理、频道与资源数收进左侧名片，已登录时提供「立即采集」主动作，退出与取消登录归入菜单。\n- 频道列表回填失败项标红、最近采集时间列移至末尾，手动投离线返回错误时明确标记失败状态，保留期限补充单位与零值含义。",
+          "runtime": "exec",
+          "protocol": "kprc",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "resource_source",
+            "scheduled_task",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [
+              "notify:send",
+              "p115.accounts.list",
+              "p115.offline.submit"
+            ],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "linux-x86_64",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-tg-collector-0.1.4-linux-x86_64.kplugin",
+              "sha256": "f018046798f0e2bfd747260d9985acee1e1db5c20ed2dfff998fc20b97d564fb",
+              "size": 4795316
+            }
+          ]
+        },
         {
           "version": "0.1.3",
           "prerelease": false,
@@ -3739,8 +4229,35 @@
         "size": 85213
       },
       "origin": "official",
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": [
+        {
+          "version": "1.0.3",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 新增\n- 新增连接测试按钮，支持保存前直接检测接口地址连通性。\n\n### 改进\n- 适配新版统一配置页，精简接口设置名称与说明文字。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "segment_provider",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-theintrodb-1.0.3-any.kplugin",
+              "sha256": "3e9eaaf6ae99c5eb971758b35885fdd80742a5d0d864cf54ee701866ed4f6d98",
+              "size": 163235
+            }
+          ]
+        },
         {
           "version": "1.0.2",
           "prerelease": false,
@@ -3837,8 +4354,34 @@
         "size": 35021
       },
       "origin": "official",
-      "latest": "1.0.3",
+      "latest": "1.0.4",
       "versions": [
+        {
+          "version": "1.0.4",
+          "prerelease": false,
+          "released_at": "2026-12-30T18:55:43Z",
+          "yanked": null,
+          "notes": "### 改进\n- 适配新版统一配置页，归整全局鉴权请求头设置并精简字段说明。",
+          "runtime": "wasm",
+          "min_contract": "^3.2",
+          "capabilities": [
+            "notify_channel"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/webhook-1.0.4-any.kplugin",
+              "sha256": "07b08055fe8bae4e235f825114f1e557a209fbb0f378fdf2e7a01debe6e40a77",
+              "size": 114390
+            }
+          ]
+        },
         {
           "version": "1.0.3",
           "prerelease": false,

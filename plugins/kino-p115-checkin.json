@@ -9,8 +9,38 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "versions": [
+    {
+      "version": "1.0.3",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按账号、定时、通知分组展示，提供「立即签到」主动作。\n- 参与签到的 115 账号改为直接从已接入账号列表中多选（不选则默认全部），补充请求超时单位与上下限。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "scheduled_task"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "notify:send",
+          "p115.accounts.list",
+          "p115:proxy"
+        ],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-p115-checkin-1.0.3-any.kplugin",
+          "sha256": "dd19874fc2dbfbbbe73834d80f22de0aa5121228ed6b26d35743b05a11875995",
+          "size": 131364
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "prerelease": false,

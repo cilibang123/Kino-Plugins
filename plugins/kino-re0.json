@@ -9,8 +9,40 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "0.2.9",
+  "latest": "0.2.10",
   "versions": [
+    {
+      "version": "0.2.10",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，按账号、搜索、签到、回调分组展示，账号数、积分、签到与解锁缓存收进左侧名片，提供「立即签到」主动作。\n- 账号列表异常或过期状态标红，新增账号按钮与表格收拢在同一区域，仅在需要处理或配置异常时显示提醒横幅。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "resource_source",
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [
+          "notify:send"
+        ],
+        "paths": [],
+        "callbacks": [
+          "oauth"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-re0-0.2.10-any.kplugin",
+          "sha256": "2ca36c7baa4e74f4329e9c39485b34c133ff1e04292b5ff0b9ce32fce787d48f",
+          "size": 512441
+        }
+      ]
+    },
     {
       "version": "0.2.9",
       "prerelease": false,

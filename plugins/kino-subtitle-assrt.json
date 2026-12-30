@@ -9,8 +9,34 @@
   "source": null,
   "license": "Proprietary",
   "origin": "official",
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "versions": [
+    {
+      "version": "1.0.3",
+      "prerelease": false,
+      "released_at": "2026-12-30T18:55:43Z",
+      "yanked": null,
+      "notes": "### 改进\n- 适配新版统一配置页，归整接口设置与字段文案，精简说明文字。",
+      "runtime": "wasm",
+      "min_contract": "^3.2",
+      "capabilities": [
+        "subtitle_provider"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.5.0/kino-subtitle-assrt-1.0.3-any.kplugin",
+          "sha256": "04f1dbe5fd5cb05f853054dcbf7db0361c7f865a57dbc341b97f6fefb2c04a8e",
+          "size": 272837
+        }
+      ]
+    },
     {
       "version": "1.0.2",
       "prerelease": false,

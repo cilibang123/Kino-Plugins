@@ -1,0 +1,48 @@
+{
+  "id": "kino-strm-export",
+  "name": "STRM 单向导出",
+  "summary": "将已授权媒体库中的影片单向导出为标准 STRM 文件与带实测规格的 NFO，支持受限播放密钥直连、自定义 URL 模板、增量维护与骤降防误删保护。",
+  "description": "将已授权媒体库中的影片单向导出为标准 STRM 文件与带实测规格的 NFO，支持受限播放密钥直连、自定义 URL 模板、增量维护与骤降防误删保护。",
+  "category": "automation",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "prerelease": false,
+      "released_at": "2027-01-01T17:53:01Z",
+      "yanked": null,
+      "notes": "### 新增\n- 首发官方单向 STRM 导出纯 WASM 插件（`contract ^3.5`，零外部出站网络 `network = false`），仅通过宿主专用导出目录与授权绑定接口读写文件。\n- 支持受限播放密钥直连批签（含 `base_url_override` 覆盖与残缺相对路径拦截）和自定义 URL 模板（白名单占位符与 RFC 3986 分段编码）双导出模式。\n- 支持导出与合并 NFO：严格仅在宿主存在实测 `media_streams` 时生成或更新 `<fileinfo><streamdetails>`，无流信息时绝不猜测分辨率或触发探测；可选同步已登记外挂字幕与图像资产。\n- 支持监听 `library.item.arrived` / `library.item.deleted` 增量维护、`reconcile_export` 定时与手动全量对账、SHA-256 幂等跳过未变化文件、50 文件 / 50% 骤降防误删人工确认保护，以及 L1 声明式状态视图与导出样例预览。",
+      "runtime": "wasm",
+      "min_contract": "^3.5",
+      "capabilities": [
+        "scheduled_task",
+        "view"
+      ],
+      "permissions_summary": {
+        "network": false,
+        "operations": [
+          "library:read",
+          "library:read_assets",
+          "playback:issue_scoped_link"
+        ],
+        "paths": [
+          "export-output (rw)"
+        ],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.7.0/kino-strm-export-0.1.0-any.kplugin",
+          "sha256": "5a4603410eca363210ce27ae773c8ecae9ac0183387ff345c42f42730c1601e1",
+          "size": 175517
+        }
+      ]
+    }
+  ]
+}

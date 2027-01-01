@@ -952,7 +952,9 @@ describe("plugin icon asset validation", () => {
     const entry = makeValidCommunityEntry();
     entry.versions[1].permissions_summary.operations = [
       "library:read",
+      "library:read_assets",
       "library:write",
+      "playback:issue_scoped_link",
       "subscriptions:read",
       "subscriptions:write",
       "notify:send",
@@ -967,8 +969,10 @@ describe("plugin icon asset validation", () => {
     assert.deepEqual(v110.permissions_summary.operations, [
       "ai:complete",
       "library:read",
+      "library:read_assets",
       "library:write",
       "notify:send",
+      "playback:issue_scoped_link",
       "subscriptions:read",
       "subscriptions:write",
       "subtitles:read_text",

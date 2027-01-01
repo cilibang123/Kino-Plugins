@@ -68,9 +68,11 @@ const ALLOWED_CAPABILITIES = new Set([
 
 // Aligned with `crates/kino-plugin-contract/src/operations.rs` (`ALLOWED_HOST_OPERATIONS`).
 const ALLOWED_HOST_OPERATIONS = new Set([
-  // Coarse-grained Host API Scopes (Plan 106 Card 106-1')
+  // Coarse-grained Host API Scopes (Plan 106 Card 106-1', Plan 155 contract 3.5)
   "library:read",
+  "library:read_assets",
   "library:write",
+  "playback:issue_scoped_link",
   "subscriptions:read",
   "subscriptions:write",
   "organize:read",

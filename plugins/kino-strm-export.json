@@ -10,6 +10,11 @@
   "license": "Proprietary",
   "origin": "official",
   "latest": "0.1.0",
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-strm-export.svg",
+    "sha256": "273879df85ff230b640b0f78918cbbc2e2a97f45c648555535ea81f104962b91",
+    "size": 1054
+  },
   "versions": [
     {
       "version": "0.1.0",

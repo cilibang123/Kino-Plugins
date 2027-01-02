@@ -37,5 +37,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-chart.svg",
+    "sha256": "edb25516562278f215eece2ac746ecaa39fa79a035373a65a90e368acce229a4",
+    "size": 1330
+  }
 }

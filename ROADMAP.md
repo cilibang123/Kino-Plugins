@@ -2,7 +2,9 @@
 
 本文件记录 Kino 官方插件的规划与发布节奏。所有官方插件源码统一在私有主仓库 `sdk/` 下闭源维护（仅使用 Rust WASM 或编译型原生 `exec` 二进制，确保契约零漂移且不泄露源码），通过本仓库 `cilibang123/Kino-Plugins` 的发布流水线完成 Ed25519 签名、GitHub Release 二进制分发以及 `index.json` / `index.json.sig` 自动发布（适用[官方插件专有许可](LICENSE-OFFICIAL-PLUGINS.md)）。未来 R18 独立姐妹产品 **Momo** 将另建独立仓库 `Momo-Plugins`，不在本仓混放。
 
-## 第一批（随插件中心二期与插件市场首批上架 · 11 款）
+## 第一批（随插件中心二期与插件市场首批上架 · 10 款）
+
+原 Bark 通知插件（`bark`）已收回为 Kino 主程序内置通知渠道，无需再单独安装插件。
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
@@ -13,7 +15,6 @@
 | `kino-subtitle-assrt` | 射手网字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 对接射手网（assrt.net）在线搜索、配额探测与字幕下载 |
 | `kino-subtitle-xunlei` | 迅雷字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 对接迅雷字幕接口在线搜索与外挂字幕下载，免令牌开箱即用 |
 | `kino-subtitle-feiniu` | 飞牛字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 通过在线字幕接口搜索与下载外挂字幕 |
-| `bark` | Bark 通知 | WASM 沙箱（`any`） | `notify_channel` | 通过 Bark 推送通知至 iOS / macOS 设备，支持图片与跳转链接 |
 | `webhook` | 通用 Webhook 通知 | WASM 沙箱（`any`） | `notify_channel` | 支持自定义模板、可选 HMAC-SHA256 签名与 Emby `library.new` 兼容推送（MoviePilot 表单 `data` / 纯 JSON）的通用 HTTP Webhook 通知渠道 |
 | `kino-re0` | RE0 资源 | WASM 沙箱（`any`） | `resource_source` / `scheduled_task` / `view` | 接入 RE0 多模式网盘资源搜索，支持积分上限保护、防重复解锁记录与每日定时自动签到 |
 | `kino-tg-collector` | Telegram 资源采集器 | 原生常驻（`exec` / `kprc`） | `resource_source` / `view` | 基于 MTProto 长连接实时采集频道分享与磁力资源，内置 HTTP CONNECT 代理桥接 |
@@ -28,23 +29,13 @@
 | `kino-douban-wish` | 豆瓣想看自动订阅 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 定时或手动同步豆瓣公开「想看」收藏并自动创建 Kino 订阅，歧义或未收录条目支持在视图一键触发原生订阅 |
 | `kino-subscribe-digest` | 订阅追更与入库日报 | WASM 沙箱（`any`） | `scheduled_task` / `view` | 监听媒体入库、订阅满足与下载完成领域事件，按滚动时间窗定时或手动推送中文追更入库日报，并在视图支持预览、立即发送与一键跳转影片详情 |
 
-## 第三批（平台榜单 · 12 款）
+## 第三批（平台榜单 · 2 款）
 
-只读平台公开榜单，不需要登录。装上后，发现页左上角多一个来源，设置 › 订阅 › 订阅源里可以按榜单勾选。
+只读平台公开榜单，不需要登录。原 11 家外网榜单插件已合并为「全平台榜单」（`kino-chart`，需 Kino 插件接口 3.6），安装后默认开启全部 11 家平台，可在插件配置页按需开关各平台并即时生效；TMDb 榜单复用主程序本地 TMDb 配置，继续保持独立。
 
 | 插件 ID | 名称 | 运行形态 | 核心能力 | 说明 |
 | --- | --- | --- | --- | --- |
-| `kino-chart-tencent` | 腾讯视频榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、电视剧、综艺与动漫热搜榜 |
-| `kino-chart-iqiyi` | 爱奇艺榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、电视剧、综艺与动漫风云榜 |
-| `kino-chart-youku` | 优酷榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、电视剧与综艺频道页的精选排行榜 |
-| `kino-chart-bilibili` | B 站榜单 | WASM 沙箱（`any`） | `chart_source` | 番剧、国创、电影、电视剧、纪录片与综艺榜单 |
-| `kino-chart-mango` | 芒果 TV 榜单 | WASM 沙箱（`any`） | `chart_source` | 热播剧集、王牌节目与全网热播电影 |
-| `kino-chart-maoyan` | 猫眼榜单 | WASM 沙箱（`any`） | `chart_source` | 电影票房榜与全网剧集热度榜 |
-| `kino-chart-douban` | 豆瓣榜单 | WASM 沙箱（`any`） | `chart_source` | 电影、剧集、动画、纪录片与综艺共 29 个榜单及片库筛选，附带豆瓣编号与评分 |
-| `kino-chart-netflix` | Netflix 榜单 | WASM 沙箱（`any`） | `chart_source` | 全球每周 Top 10，分英语与非英语 |
-| `kino-chart-imdb` | IMDb 榜单 | WASM 沙箱（`any`） | `chart_source` | 热门电影、热门剧集与电影 Top 250 |
-| `kino-chart-bangumi` | Bangumi 番剧榜单 | WASM 沙箱（`any`） | `chart_source` | 本季在播番剧清单与评分 |
-| `kino-chart-calendar` | 观影日历榜单 | WASM 沙箱（`any`） | `chart_source` | 已上线的电影数字版与国内平台上线榜单 |
+| `kino-chart` | 全平台榜单 | WASM 沙箱（`any`） | `chart_source` | 合并豆瓣、B 站、腾讯视频、爱奇艺、优酷、芒果 TV、猫眼、Netflix、IMDb、Bangumi 与观影日历共 11 家外网榜单（513 张榜单），保留各平台图标、片库筛选与订阅源能力，可在配置页按需开关各平台 |
 | `kino-chart-tmdb` | TMDb 榜单 | WASM 沙箱（`any`） | `chart_source` | 复用主程序的 TMDb 数据，提供热门、高分与即将上映 |
 
 ## 第四批（在线频道 · 2 款）

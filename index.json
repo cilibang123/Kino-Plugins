@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T17:54:24Z",
+  "generated_at": "2027-01-02T04:07:24Z",
   "signed": true,
   "key_id": "63d605b71d11da68",
   "repository": "https://github.com/cilibang123/Kino-Plugins",
@@ -3533,6 +3533,48 @@
               "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.0.2/kino-re0-0.2.5-any.kplugin",
               "sha256": "9ce42eff9837aa177df545e067c355e2c99332ddf3e3b2d95e016a8f355562a9",
               "size": 504337
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kino-segments",
+      "name": "片头片尾",
+      "summary": "整合 TheIntroDB、IntroDB 与 TODB 三个片头片尾来源，按需开关并自动兜底，观影时自动跳过片头片尾。",
+      "description": "整合 TheIntroDB、IntroDB 与 TODB 三个片头片尾来源，按需开关并自动兜底，观影时自动跳过片头片尾。",
+      "category": "media",
+      "author": "Kino",
+      "homepage": "https://github.com/cilibang123/Kino-Plugins",
+      "source": null,
+      "license": "Proprietary",
+      "origin": "official",
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "released_at": "2027-01-02T04:07:24Z",
+          "yanked": null,
+          "notes": "### 新增\n- 整合 TheIntroDB、IntroDB 与 TODB 三个片头片尾来源为单个官方插件，默认全部开启并按顺序自动兜底。\n- 支持在插件配置「来源」页按需独立开关各数据源，并在「接口」页自定义镜像地址与 TODB 访问密钥。\n- 内置统一连接测试按钮，支持保存前直接检测所有已开启来源的接口连通性。",
+          "runtime": "wasm",
+          "min_contract": "^3.7",
+          "capabilities": [
+            "segment_provider",
+            "view"
+          ],
+          "permissions_summary": {
+            "network": true,
+            "operations": [],
+            "paths": [],
+            "callbacks": []
+          },
+          "artifacts": [
+            {
+              "platform": "any",
+              "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.8.0/kino-segments-1.0.0-any.kplugin",
+              "sha256": "9086e3dac514a7bec869b40fd9ebd94ff654b79b720864718c72af817a1eeef9",
+              "size": 139376
             }
           ]
         }

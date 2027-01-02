@@ -1,0 +1,41 @@
+{
+  "id": "kino-chart",
+  "name": "全平台榜单",
+  "summary": "将豆瓣、B 站、腾讯视频、爱奇艺、优酷、芒果 TV、猫眼、Netflix、IMDb、Bangumi 与观影日历共 11 家外网榜单合为单个插件，按需开关各平台。",
+  "description": "将豆瓣、B 站、腾讯视频、爱奇艺、优酷、芒果 TV、猫眼、Netflix、IMDb、Bangumi 与观影日历共 11 家外网榜单合为单个插件，按需开关各平台。",
+  "category": "chart",
+  "author": "Kino",
+  "homepage": "https://github.com/cilibang123/Kino-Plugins",
+  "source": null,
+  "license": "Proprietary",
+  "origin": "official",
+  "latest": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "prerelease": false,
+      "released_at": "2027-01-02T04:10:55Z",
+      "yanked": null,
+      "notes": "- 首个 11 合 1 官方外网榜单合集版本，基于插件合同 `^3.6` 的 `[[provides.chart-sources]]` 多来源能力构建。\n- 完整整合豆瓣、B 站、腾讯视频、爱奇艺、优酷、芒果 TV、猫眼、Netflix、IMDb、Bangumi 与观影日历共 11 家平台、513 张榜单，并保留各平台原有图标与片库浏览能力。\n- 配置页按「国内平台」与「海外日历」两页提供 11 个默认开启的平台布尔开关，保存配置后即时生效。",
+      "runtime": "wasm",
+      "min_contract": "^3.6",
+      "capabilities": [
+        "chart_source"
+      ],
+      "permissions_summary": {
+        "network": true,
+        "operations": [],
+        "paths": [],
+        "callbacks": []
+      },
+      "artifacts": [
+        {
+          "platform": "any",
+          "url": "https://github.com/cilibang123/Kino-Plugins/releases/download/plugins-v2.9.0/kino-chart-1.0.0-any.kplugin",
+          "sha256": "39762c34cb6860d47ac763761d6b13c700e7d3e21014895ed7c91f0494976c3e",
+          "size": 871158
+        }
+      ]
+    }
+  ]
+}

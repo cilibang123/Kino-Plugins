@@ -9,7 +9,7 @@
 | `kino-p115-checkin` | 115 账号签到 | WASM 沙箱（`any`） | `scheduled_task` | 通过主程序受控代理执行 115 账号每日幂等签到、积分回查与异常通知 |
 | `kino-p115-recyclebin` | 115 回收站清空 | WASM 沙箱（`any`） | `scheduled_task` | 按保留天数定时或手动清理 115 回收站，出厂默认预演模式防误删 |
 | `kino-pt-checkin` | PT 站点签到 | WASM 沙箱（`any`） | `scheduled_task` | 通过主程序受控站点代理执行 PT 站点每日签到与保活（支持 NexusPHP / M-Team） |
-| `kino-theintrodb` | TheIntroDB 片头片尾 | WASM 沙箱（`any`） | `segment_provider` | 联网查询剧集片头、回顾、片尾与预告时间戳，助力播放器自动跳过 |
+| `kino-segments` | 片头片尾 | WASM 沙箱（`any`） | `segment_provider` / `view` | 整合 TheIntroDB、IntroDB 与 TODB 三个片头片尾来源（已取代原 `kino-theintrodb`），默认全开、可按需开关并按序自动兜底，支持统一连接测试 |
 | `kino-subtitle-assrt` | 射手网字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 对接射手网（assrt.net）在线搜索、配额探测与字幕下载 |
 | `kino-subtitle-xunlei` | 迅雷字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 对接迅雷字幕接口在线搜索与外挂字幕下载，免令牌开箱即用 |
 | `kino-subtitle-feiniu` | 飞牛字幕源 | WASM 沙箱（`any`） | `subtitle_provider` | 通过在线字幕接口搜索与下载外挂字幕 |

@@ -38,5 +38,10 @@
         }
       ]
     }
-  ]
+  ],
+  "icon": {
+    "url": "https://raw.githubusercontent.com/cilibang123/Kino-Plugins/main/icons/kino-segments.png",
+    "sha256": "32d70e7014b973121b0b948676ed5aa91fb133b928cb18e722ebeb146971bf72",
+    "size": 49591
+  }
 }

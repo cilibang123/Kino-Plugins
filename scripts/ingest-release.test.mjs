@@ -652,6 +652,57 @@ display-name = "任务"
     );
   });
 
+  it("parseManifestForIngest recognizes plural multi-provider provides sections (contract 3.6/3.7)", () => {
+    const segManifest = parseManifestForIngest(`[plugin]
+id = "kino-segments"
+name = "片头片尾"
+version = "1.0.0"
+description = "整合三家片头片尾来源"
+publisher = "Kino"
+contract = "^3.7"
+runtime = "wasm"
+
+[permissions]
+network = true
+paths = []
+
+[[provides.segment-providers]]
+key = "theintrodb"
+display-name = "TheIntroDB"
+enabled-by = "enable_theintrodb"
+
+[[provides.segment-providers]]
+key = "introdb"
+display-name = "IntroDB"
+enabled-by = "enable_introdb"
+
+[provides.view]
+display-name = "片头片尾"
+`);
+    assert.deepEqual(segManifest.capabilities, ["segment_provider", "view"]);
+    assert.equal(segManifest.category, "media");
+    assert.equal(segManifest.contract, "^3.7");
+
+    const chartManifest = parseManifestForIngest(`[plugin]
+id = "kino-chart"
+name = "榜单"
+version = "1.0.0"
+description = "合体榜单"
+publisher = "Kino"
+contract = "^3.6"
+runtime = "wasm"
+
+[permissions]
+network = true
+
+[[provides.chart-sources]]
+key = "douban"
+display-name = "豆瓣"
+`);
+    assert.deepEqual(chartManifest.capabilities, ["chart_source"]);
+    assert.equal(chartManifest.category, "chart");
+  });
+
   it("parseManifestForIngest rejects invalid runtime/protocol/arch combinations", () => {
     assert.throws(
       () =>

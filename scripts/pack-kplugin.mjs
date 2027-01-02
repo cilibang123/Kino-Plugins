@@ -58,10 +58,12 @@ const KNOWN_PROVIDES_SECTIONS = Object.freeze([
   "provides.online-channel",
   "provides.scheduled-task",
   "provides.segment-provider",
+  "provides.segment-providers",
   "provides.subtitle-provider",
   "provides.danmaku-provider",
   "provides.resource-source",
   "provides.chart-source",
+  "provides.chart-sources",
   "provides.view",
 ]);
 

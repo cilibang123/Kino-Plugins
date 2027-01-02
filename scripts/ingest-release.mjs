@@ -36,10 +36,12 @@ const PROVIDE_SECTION_TO_CAPABILITY = Object.freeze({
   "provides.online-channel": "online_channel",
   "provides.scheduled-task": "scheduled_task",
   "provides.segment-provider": "segment_provider",
+  "provides.segment-providers": "segment_provider",
   "provides.subtitle-provider": "subtitle_provider",
   "provides.danmaku-provider": "danmaku_provider",
   "provides.resource-source": "resource_source",
   "provides.chart-source": "chart_source",
+  "provides.chart-sources": "chart_source",
   "provides.view": "view",
 });
 
@@ -281,10 +283,13 @@ export function parseManifestForIngest(manifestBytes) {
     platform = arch;
   }
 
-  const capabilities = Object.entries(PROVIDE_SECTION_TO_CAPABILITY)
-    .filter(([secName]) => sections.has(secName) || arrayTables.has(secName))
-    .map(([, capName]) => capName)
-    .sort(compareUtf8Bytes);
+  const capabilities = [
+    ...new Set(
+      Object.entries(PROVIDE_SECTION_TO_CAPABILITY)
+        .filter(([secName]) => sections.has(secName) || arrayTables.has(secName))
+        .map(([, capName]) => capName),
+    ),
+  ].sort(compareUtf8Bytes);
   if (capabilities.length === 0) {
     throw new Error(
       `kino-plugin.toml 必须至少声明一种能力节（${Object.keys(PROVIDE_SECTION_TO_CAPABILITY)
